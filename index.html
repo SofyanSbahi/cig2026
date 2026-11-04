@@ -224,6 +224,79 @@
   footer .container{display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center;}
   footer a{text-decoration:none; color:#CBCBC8;}
 
+  /* ===== EXTENSION (deadline) ===== */
+  .deadline-banner{
+    background:linear-gradient(90deg, #C8611E 0%, var(--signal-amber) 50%, #C8611E 100%);
+    background-size:200% 100%; animation:bannerShift 8s linear infinite;
+    color:#20140a; border-bottom:1px solid rgba(0,0,0,.08);
+  }
+  @keyframes bannerShift{ from{background-position:0 0;} to{background-position:200% 0;} }
+  .deadline-inner{display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; padding:9px 28px; max-width:1120px; margin:0 auto; text-align:center;}
+  .deadline-badge{
+    font-family:var(--mono); font-size:11.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+    background:var(--strata-blue-deep); color:#fff; padding:4px 10px; border-radius:20px;
+    display:inline-flex; align-items:center; gap:7px;
+  }
+  .deadline-badge .dot{width:7px; height:7px; border-radius:50%; background:var(--signal-amber); animation:pulseDot 1.4s ease-in-out infinite;}
+  @keyframes pulseDot{ 0%,100%{opacity:1; transform:scale(1);} 50%{opacity:.35; transform:scale(.7);} }
+  .deadline-text{font-size:14.5px; font-weight:500;}
+  .deadline-text strong{font-weight:700; font-size:15.5px;}
+  .deadline-text s, .ext-old s{opacity:.6; text-decoration-thickness:2px; white-space:nowrap;}
+  .deadline-text strong{white-space:nowrap;}
+  .deadline-link{font-weight:700; font-size:14px; text-decoration:underline; text-underline-offset:3px; white-space:nowrap;}
+
+  .ext-callout{
+    position:relative; display:flex; align-items:stretch; gap:0; margin:6px 0 28px;
+    background:var(--white); border:1px solid rgba(232,153,58,.55);
+    box-shadow:0 14px 40px -24px rgba(200,97,30,.7); overflow:hidden; max-width:560px;
+  }
+  .ext-callout::before{content:""; width:6px; flex:none; background:repeating-linear-gradient(180deg, var(--signal-amber) 0 10px, var(--strata-blue) 10px 20px);}
+  .ext-date{
+    flex:none; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:14px 20px; background:var(--strata-blue-deep); color:#fff; min-width:112px;
+  }
+  .ext-date .dd{font-family:var(--display); font-size:44px; line-height:1; font-weight:700; color:var(--signal-amber);}
+  .ext-date .mm{font-family:var(--mono); font-size:12px; letter-spacing:.14em; text-transform:uppercase; margin-top:4px;}
+  .ext-body{padding:14px 18px; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  .ext-tag{font-family:var(--mono); font-size:11.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#C8611E; display:flex; align-items:center; gap:8px;}
+  .ext-tag .dot{width:8px; height:8px; border-radius:50%; background:#C8611E; animation:pulseDot 1.4s ease-in-out infinite;}
+  .ext-title{font-family:var(--display); font-size:19px; font-weight:600; color:var(--strata-blue-deep); line-height:1.25;}
+  .ext-old{font-size:13.5px; color:var(--ink-soft);}
+  .ext-countdown{
+    display:inline-block; margin-top:4px; align-self:flex-start; font-family:var(--mono); font-size:12.5px; font-weight:600;
+    background:rgba(232,153,58,.16); color:#8A4A12; padding:3px 10px; border-radius:20px;
+  }
+  .ext-countdown:empty{display:none;}
+
+  .core-band.hot{position:relative; font-weight:600; box-shadow:inset 0 0 0 2px #fff; animation:hotGlow 2.2s ease-in-out infinite;}
+  @keyframes hotGlow{ 0%,100%{filter:brightness(1);} 50%{filter:brightness(1.12);} }
+  .core-band .new{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; background:#fff; color:#C8611E; padding:1px 6px; border-radius:10px; margin-inline-start:8px;}
+
+  .cta-ribbon{
+    display:flex; align-items:center; gap:10px; margin:-30px -30px 22px; padding:12px 30px;
+    background:var(--signal-amber); color:#20140a; font-weight:600; font-size:14px;
+  }
+  .cta-ribbon .big{font-family:var(--display); font-size:18px; font-weight:700;}
+  li.hl{color:var(--ink) !important; background:rgba(232,153,58,.14); border-inline-start:3px solid var(--signal-amber); padding:6px 10px; margin-inline-start:-20px; list-style:none;}
+
+  /* ===== CIRCULAR (FR / EN) ===== */
+  .circular-btns{display:flex; justify-content:center; gap:16px; flex-wrap:wrap;}
+  .circ-btn{
+    display:flex; align-items:center; gap:14px; min-width:250px; padding:16px 22px; text-decoration:none;
+    background:var(--white); border:1.5px solid var(--strata-blue); color:var(--strata-blue-deep);
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .circ-btn:hover{transform:translateY(-2px); box-shadow:0 12px 30px -18px rgba(7,58,86,.6);}
+  .circ-btn.primary{background:var(--strata-blue); color:#fff;}
+  .circ-btn .lang-chip{font-family:var(--mono); font-weight:700; font-size:13px; padding:6px 9px; border-radius:2px; background:var(--signal-amber); color:#20140a;}
+  .circ-btn .lbl{display:flex; flex-direction:column; text-align:start; line-height:1.3;}
+  .circ-btn .lbl b{font-size:15px;}
+  .circ-btn .lbl small{font-family:var(--mono); font-size:11.5px; opacity:.75; letter-spacing:.04em;}
+
+  @media (prefers-reduced-motion: reduce){
+    .deadline-banner, .deadline-badge .dot, .ext-tag .dot, .core-band.hot{animation:none;}
+  }
+
   @media (max-width: 880px){
     nav.links{display:none;}
     .navmobile-toggle{display:block;}
@@ -232,12 +305,25 @@
     .about-grid, .tracks, .theme-grid, .program-days, .practical-grid, .split, .contact-grid{grid-template-columns:1fr;}
     .datesample{flex-direction:column;}
     .cta-card{position:static;}
+    .deadline-inner{padding:8px 16px; gap:8px;}
+    .deadline-text{font-size:13px;}
+    .deadline-link{display:none;}
+    .ext-date .dd{font-size:36px;}
+    .ext-title{font-size:16.5px;}
+    .circ-btn{min-width:0; width:100%;}
   }
 </style>
 </head>
 <body>
 
 <header class="site">
+  <div class="deadline-banner" role="status">
+    <div class="deadline-inner">
+      <span class="deadline-badge"><span class="dot"></span><span data-i18n="ext_badge">Prolongation</span></span>
+      <span class="deadline-text" data-i18n="ext_banner">Date limite de soumission des résumés prolongée : <s>31 octobre</s> → <strong>24 novembre 2026</strong></span>
+      <a href="#submission" class="deadline-link" data-i18n="ext_banner_cta">Soumettre maintenant →</a>
+    </div>
+  </div>
   <div class="navwrap">
     <a href="#top" class="brand">
       <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -256,12 +342,7 @@
       <a href="#practical" data-i18n="nav_practical">Infos pratiques</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
 
-<a href="https://drive.google.com/file/d/1eFulcLIYiZZLi-k975_H78ZOW6Ghav3g/view?usp=sharing"
-   target="_blank"
-   rel="noopener noreferrer"
-   data-i18n="nav_circular">
-   Circulaire
-</a>
+<a href="#circular" data-i18n="nav_circular">Circulaire</a>
 
     </nav>
     <div class="navactions">
@@ -290,6 +371,15 @@
           <span data-i18n="hero_meta_date">📅 18–20 décembre 2026</span>
           <span data-i18n="hero_meta_place">📍 Faculté des Sciences, Agadir, Maroc</span>
         </div>
+        <a href="#submission" class="ext-callout" style="text-decoration:none;">
+          <div class="ext-date"><span class="dd">24</span><span class="mm" data-i18n="ext_month">Nov. 2026</span></div>
+          <div class="ext-body">
+            <span class="ext-tag"><span class="dot"></span><span data-i18n="ext_tag">Date limite prolongée</span></span>
+            <span class="ext-title" data-i18n="ext_title">Soumission des résumés ouverte jusqu'au 24 novembre 2026</span>
+            <span class="ext-old" data-i18n="ext_old">Ancienne date : <s>31 octobre 2026</s></span>
+            <span class="ext-countdown" id="extCountdown"></span>
+          </div>
+        </a>
         <div class="hero-cta">
           <a href="#submission" class="btn btn-primary" data-i18n="hero_cta_submit">Soumettre un résumé</a>
           <a href="#registration" class="btn btn-outline" data-i18n="hero_cta_register">S'inscrire au congrès</a>
@@ -352,13 +442,16 @@
       </p>
     </div>
 
-    <a href="https://drive.google.com/file/d/1eFulcLIYiZZLi-k975_H78ZOW6Ghav3g/view?usp=sharing"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="btn btn-primary"
-       data-i18n="circular_button">
-       📄 Télécharger la circulaire
-    </a>
+    <div class="circular-btns">
+      <a href="https://drive.google.com/file/d/1DyPJuJNBUwEtWMmrHYiiOpAMWnCPEHUN/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="circ-btn primary">
+        <span class="lang-chip">FR</span>
+        <span class="lbl"><b data-i18n="circular_btn_fr">Circulaire en français</b><small>PDF · Google Drive ↗</small></span>
+      </a>
+      <a href="https://drive.google.com/file/d/1FZwC_d2TPU5EqbAsXQ8b6wB_QLoi3Coy/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="circ-btn">
+        <span class="lang-chip">EN</span>
+        <span class="lbl"><b data-i18n="circular_btn_en">Circulaire en anglais</b><small>PDF · Google Drive ↗</small></span>
+      </a>
+    </div>
 
   </div>
 </section>
@@ -391,28 +484,29 @@
 </tr>
 </thead>
         <tbody>
-          <tr><td>Pr. Mohamed ABIOUI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Mohamed AIT HADDOU</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Ahmed ALGOUTI</td><td>Faculté des Sciences Semlalia, Marrakech</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Ali AYDDA</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Abouchouaib BELAHMIRA</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Mhamed Alaeddine BELFOUL</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Othmane BOUALLA</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Youssef BOUCHRITI</td><td>ISPITS, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Said BOUTALEB</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Khalid EL KHALIDI</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Ahmed FADILI</td><td>EST Khénifra, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Fatiha HADACH</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Belkacem KABBACHI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Fouad KHIRI</td><td>CRMEF, Inzegane, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Frédéric LEONE</td><td>Université Montpellier 3</td><td>France</td><td>
-<tr><td>Pr. Khalid MEHDI</td><td>Faculté Polydisciplinaire de Khouribga, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Saliha NAJIB</td><td>Faculté Polydisciplinaire de Khouribga, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Mohammed OUCHCHEN</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Sofyan SBAHI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Abdelhalim TABIT</td><td>Faculté des Sciences Semlalia, Marrakech</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Abderrahmane WANAIM</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td><td>
-<tr><td>Pr. Bendahhou ZOURARAH</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td><td>
+          <tr><td>Pr. Mohamed ABIOUI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Mohamed AIT HADDOU</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Abdelhaq AIT LAHNA</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Ahmed ALGOUTI</td><td>Faculté des Sciences Semlalia, Marrakech</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Ali AYDDA</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Abouchouaib BELAHMIRA</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Mhamed Alaeddine BELFOUL</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Othmane BOUALLA</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Youssef BOUCHRITI</td><td>ISPITS, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Said BOUTALEB</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Khalid EL KHALIDI</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Ahmed FADILI</td><td>EST Khénifra, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Fatiha HADACH</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Belkacem KABBACHI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Fouad KHIRI</td><td>CRMEF, Inzegane, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Frédéric LEONE</td><td>Université Montpellier 3</td><td>France</td></tr>
+<tr><td>Pr. Khalid MEHDI</td><td>Faculté Polydisciplinaire de Khouribga, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Saliha NAJIB</td><td>Faculté Polydisciplinaire de Khouribga, Université Sultan Moulay Slimane</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Mohammed OUCHCHEN</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Sofyan SBAHI</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Abdelhalim TABIT</td><td>Faculté des Sciences Semlalia, Marrakech</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Abderrahmane WANAIM</td><td>Faculté des Sciences, Université Ibnou Zohr, Agadir</td><td>Morocco / Maroc</td></tr>
+<tr><td>Pr. Bendahhou ZOURARAH</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Morocco / Maroc</td></tr>
         </tbody>
       </table>
       <h4 style="margin-top:40px;margin-bottom:12px;"
@@ -444,10 +538,15 @@
     <tr><td>Pr. Abderrahmane WANAIM</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Mlaid ACHKOUR (Doctorante)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Fatiha AIT-OUBANALI (Doctorante)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
+    <tr><td>Dr. Mohamed BOUZERDA</td><td>Faculté des Sciences, Université Chouaib Doukkali</td><td>Maroc</td></tr>
     <tr><td>Hamid ELACHGAR (Doctorant)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Hassan EL-BAGHDADY (Doctorant)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
+    <tr><td>Rachid ELMOUMEN (Doctorant)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Abdelhaq HABIBI (Doctorant)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
+    <tr><td>Ahmed HARAT (Doctorant)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Dr. Ijjou IDOUMSKINE</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
+    <tr><td>Dr. Abderrahim IHITASSEN</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
+    <tr><td>Dr. Mustapha IKIRRI</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Dr. Marieme JABBOUR</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
     <tr><td>Safae ZAHID (Doctorante)</td><td>Faculté des Sciences, Université Ibn Zohr, Agadir</td><td>Maroc</td></tr>
 
@@ -469,8 +568,9 @@
         </div>
       </div>
       <div class="cta-card">
+        <div class="cta-ribbon">⏳ <span data-i18n="ext_ribbon">Prolongé jusqu'au <span class="big">24 novembre 2026</span></span></div>
         <h4 data-i18n="submission_cta_title">Prêt à soumettre ?</h4>
-        <p data-i18n="submission_cta_body">Remplissez le formulaire en ligne (Google Forms) avant le 31 october 2026. Vous recevrez un accusé de réception automatique.</p>
+        <p data-i18n="submission_cta_body">Remplissez le formulaire en ligne (Google Forms) avant le 24 novembre 2026. Vous recevrez un accusé de réception automatique.</p>
         <a href="https://forms.gle/6nCihsfYU8zcDyDx8"
    target="_blank"
    rel="noopener noreferrer"
@@ -624,7 +724,20 @@ fr: {
 circular_eyebrow:"Document officiel",
 circular_title:"Circulaire du Congrès CIG 2026",
 circular_text:"Téléchargez la circulaire officielle contenant les informations détaillées relatives au congrès, aux thématiques, aux modalités de soumission, aux inscriptions et aux excursions scientifiques.",
-circular_button:"📄 Télécharger la circulaire",
+circular_btn_fr:"Circulaire en français",
+circular_btn_en:"Circulaire en anglais",
+nav_circular:"Circulaire",
+
+ext_badge:"Prolongation",
+ext_banner:"Date limite de soumission des résumés prolongée : <s>31 octobre</s> → <strong>24 novembre 2026</strong>",
+ext_banner_cta:"Soumettre maintenant →",
+ext_month:"Nov. 2026",
+ext_tag:"Date limite prolongée",
+ext_title:"Soumission des résumés ouverte jusqu'au 24 novembre 2026",
+ext_old:"Ancienne date : <s>31 octobre 2026</s>",
+ext_ribbon:"Prolongé jusqu'au <span class=\"big\">24 novembre 2026</span>",
+ext_countdown:"⏳ Plus que {n} jours",
+ext_countdown_one:"⏳ Dernier jour !",
 
   nav_about:"À propos", nav_themes:"Thématiques", nav_program:"Programme", nav_committees:"Comités",
   nav_submission:"Soumission", nav_registration:"Inscription", nav_practical:"Infos pratiques", nav_contact:"Contact",
@@ -712,11 +825,11 @@ Changement climatique, résilience environnementale et gestion durable des resso
     "Contenu : contexte, objectifs, méthodologie, résultats, conclusion.",
     "3 à 5 mots-clés.",
     "Type de communication : orale ou poster.",
-    "Date limite : Octobre 31, 2026 — Notification : Novembre 16, 2026.",
+    "<strong>Date limite (prolongée) : 24 novembre 2026</strong> <s>31 octobre 2026</s> — Notification : 16 novembre 2026.",
     "Important : chaque soumission est considérée comme indépendante et fait l’objet d’un règlement (frais d’inscription) distinct."
   ],
   submission_cta_title:"Prêt à soumettre ?",
-  submission_cta_body:"Remplissez le formulaire en ligne (Google Forms) avant le 31 octobre 2026. Vous recevrez un accusé de réception automatique.",
+  submission_cta_body:"Remplissez le formulaire en ligne (Google Forms) avant le <strong>24 novembre 2026</strong> (date prolongée). Vous recevrez un accusé de réception automatique.",
   submission_cta_btn:"Accéder au formulaire de soumission ↗",
   registration_eyebrow:"Participer", registration_title:"Inscription au congrès",
   registration_fees_title:"Catégories et tarifs",
@@ -730,8 +843,9 @@ Changement climatique, résilience environnementale et gestion durable des resso
   ],
   bankBox:"<strong>Nom du compte :</strong> Association Océan de Spéléologie Safi<br>\
 <strong>Banque :</strong> Crédit Agricole du Maroc<br>\
-<strong>RIB :</strong> 250 590 067204005651010201<br>\
-<strong>SWIFT :</strong> CNCAMAMR<br>\
+<strong>RIB :</strong> 225590067204005651010201<br>\
+<strong>SWIFT :</strong> CNCAMAMRXXX<br>\
+<strong>IBAN:</strong> MA64225590067204005651010201<br>\
 <strong>Date limite d'inscription :</strong> 15 novembre 2026",
   registration_cta_title:"Réservez votre place",
   registration_cta_body:"Inscription avant le 15 novembre 2026. Paiement uniquement par virement bancaire.",
@@ -758,13 +872,25 @@ Changement climatique, résilience environnementale et gestion durable des resso
   contact_form_name:"Nom complet", contact_form_email:"Email", contact_form_message:"Message", contact_form_send:"Envoyer le message",
   footer_text:"© 2026 CIG — Laboratoire GEG, Faculté des Sciences d'Agadir, Université Ibnou Zohr.",
   footer_tagline:"Site réalisé et maintenu bénévolement par le Comité d’Organisation du CIG 2026.",
-  dates:[["Ouverture soumissions","14 Sep. 2026"],["Fin des soumissions","31 Oct. 2026"],["Notification","16 Nov. 2026"],["Fin inscriptions","31 Oct. 2026"],["Congrès","18-20 Dec. 2026"]]
+  dates:[["Ouverture soumissions","14 Sep. 2026"],["Fin des soumissions","24 Nov. 2026",1],["Notification","16 Nov. 2026"],["Fin inscriptions","31 Oct. 2026"],["Congrès","18-20 Dec. 2026"]]
 },
 en: {
 circular_eyebrow:"Official Document",
 circular_title:"CIG 2026 Congress Circular",
 circular_text:"Download the official circular containing detailed information about the congress, themes, submission guidelines, registration procedures and scientific excursions.",
-circular_button:"📄 Download Circular",
+circular_btn_fr:"Circular in French",
+circular_btn_en:"Circular in English",
+
+ext_badge:"Extended",
+ext_banner:"Abstract submission deadline extended: <s>October 31</s> → <strong>November 24, 2026</strong>",
+ext_banner_cta:"Submit now →",
+ext_month:"Nov. 2026",
+ext_tag:"Deadline extended",
+ext_title:"Abstract submission open until November 24, 2026",
+ext_old:"Previous deadline: <s>October 31, 2026</s>",
+ext_ribbon:"Extended until <span class=\"big\">November 24, 2026</span>",
+ext_countdown:"⏳ Only {n} days left",
+ext_countdown_one:"⏳ Last day!",
 
   nav_about:"About", nav_themes:"Themes", nav_program:"Program", nav_committees:"Committees",
   nav_submission:"Submission", nav_registration:"Registration", nav_practical:"Practical Info", nav_contact:"Contact", nav_circular:"Circular",
@@ -848,11 +974,11 @@ Climate change, environmental resilience and sustainable resource management.
     "Content: background, objectives, methodology, results, conclusion.",
     "3 to 5 keywords.",
     "Presentation type: oral or poster.",
-    "Deadline: October 31, 2026 — Notification: November 16, 2026.",
+    "<strong>Deadline (extended): November 24, 2026</strong> <s>October 31, 2026</s> — Notification: November 16, 2026.",
     "Please note that each submission is treated independently and requires a separate registration/payment fee."
   ],
   submission_cta_title:"Ready to submit?",
-  submission_cta_body:"Fill out the online form (Google Forms) before Ocotober 31, 2026. You'll receive an automatic acknowledgment.",
+  submission_cta_body:"Fill out the online form (Google Forms) before <strong>November 24, 2026</strong> (extended deadline). You'll receive an automatic acknowledgment.",
   submission_cta_btn:"Go to submission form ↗",
   registration_eyebrow:"Take part", registration_title:"Conference Registration",
   registration_fees_title:"Categories and Fees",
@@ -866,8 +992,9 @@ Climate change, environmental resilience and sustainable resource management.
   ],
   bankBox:"<strong>Account Name:</strong> Association Océan de Spéléologie Safi<br>\
 <strong>Bank:</strong> Crédit Agricole du Maroc<br>\
-<strong>IBAN/RIB:</strong> 250 590 067204005651010201<br>\
-<strong>SWIFT Code:</strong> CNCAMAMR<br>\
+<strong>RIB:</strong> 225590067204005651010201<br>\
+<strong>SWIFT Code:</strong> CNCAMAMRXXX<br>\
+<strong>IBAN:</strong> MA64225590067204005651010201<br>\
 <strong>Registration Deadline:</strong> November 15, 2026",
   registration_cta_title:"Reserve your spot",
   registration_cta_body:"Register before November 15, 2026. Payment by bank transfer only.",
@@ -894,14 +1021,26 @@ Climate change, environmental resilience and sustainable resource management.
   contact_form_name:"Full name", contact_form_email:"Email", contact_form_message:"Message", contact_form_send:"Send message",
   footer_text:"© 2026 ICG — GEG Laboratory, Faculty of Science of Agadir, Ibnou Zohr University.",
   footer_tagline:"Website designed, developed and hosted on a voluntary basis by the CIG 2026 Organizing Committee.",
-  dates:[["Submissions open","Sep. 14, 2026"],["Submission deadline","Oct. 31, 2026"],["Notification","Nov. 16, 2026"],["Registration deadline","Oct. 31, 2026"],["Conference","Dec. 18-20, 2026"]]
+  dates:[["Submissions open","Sep. 14, 2026"],["Submission deadline","Nov. 24, 2026",1],["Notification","Nov. 16, 2026"],["Registration deadline","Oct. 31, 2026"],["Conference","Dec. 18-20, 2026"]]
 },
 ar: {
 
 circular_eyebrow:"وثيقة رسمية",
 circular_title:"الدورية الرسمية لمؤتمر CIG 2026",
 circular_text:"قم بتحميل الدورية الرسمية التي تتضمن جميع المعلومات المتعلقة بالمؤتمر والمحاور العلمية وشروط المشاركة والتسجيل والرحلات العلمية.",
-circular_button:"📄 تحميل الدورية",
+circular_btn_fr:"الدورية باللغة الفرنسية",
+circular_btn_en:"الدورية باللغة الإنجليزية",
+
+ext_badge:"تمديد",
+ext_banner:"تمديد آخر أجل لتقديم الملخصات: <s>31 أكتوبر</s> ← <strong>24 نونبر 2026</strong>",
+ext_banner_cta:"قدّم ملخصك الآن ←",
+ext_month:"نونبر 2026",
+ext_tag:"تم تمديد الأجل",
+ext_title:"تقديم الملخصات مفتوح إلى غاية 24 نونبر 2026",
+ext_old:"الأجل السابق: <s>31 أكتوبر 2026</s>",
+ext_ribbon:"تم التمديد إلى غاية <span class=\"big\">24 نونبر 2026</span>",
+ext_countdown:"⏳ تبقى {n} يومًا فقط",
+ext_countdown_one:"⏳ اليوم الأخير!",
 
   nav_about:"حول المؤتمر", nav_themes:"المحاور", nav_program:"البرنامج", nav_committees:"اللجان",
   nav_submission:"تقديم الملخصات", nav_registration:"التسجيل", nav_practical:"معلومات عملية", nav_contact:"اتصل بنا", nav_circular:"الدورية",
@@ -985,12 +1124,12 @@ themes:[
     "المحتوى: السياق، الأهداف، المنهجية، النتائج، الخلاصة.",
     "من 3 إلى 5 كلمات مفتاحية.",
     "نوع العرض: شفوي أو ملصق.",
-    "آخر أجل: 31 أكتوبر 2026 — الإعلان عن النتائج: 16 نونبر 2026.",
+    "<strong>آخر أجل (بعد التمديد): 24 نونبر 2026</strong> <s>31 أكتوبر 2026</s> — الإعلان عن النتائج: 16 نونبر 2026.",
     "هام: يعتبر كل ملخص مقدَّم مستقلاً عن غيره، ويخضع لرسوم تسجيل/أداء منفصلة."
 
   ],
   submission_cta_title:"جاهز لتقديم ملخصك؟",
-  submission_cta_body:"املأ الاستمارة الإلكترونية (Google Forms) قبل 31 أكتوبر 2026. ستتوصل بإشعار استلام تلقائي.",
+  submission_cta_body:"املأ الاستمارة الإلكترونية (Google Forms) قبل <strong>24 نونبر 2026</strong> (بعد التمديد). ستتوصل بإشعار استلام تلقائي.",
   submission_cta_btn:"الانتقال إلى استمارة التقديم ↗",
   registration_eyebrow:"المشاركة", registration_title:"التسجيل في المؤتمر",
   registration_fees_title:"الفئات والرسوم",
@@ -1004,8 +1143,9 @@ themes:[
   ],
   bankBox:"<strong>اسم الحساب:</strong> جمعية علم الكهوف البحرية آسفي<br>\
 <strong>البنك:</strong> القرض الفلاحي للمغرب (Crédit Agricole du Maroc)<br>\
-<strong>RIB:</strong> 250590067204005651010201<br>\
-<strong>SWIFT:</strong> CNCAMAMR<br>\
+<strong>RIB:</strong> 225590067204005651010201<br>\
+<strong>SWIFT:</strong> CNCAMAMRXXX<br>\
+<strong>IBAN:</strong> MA64225590067204005651010201<br>\
 <strong>آخر أجل للتسجيل:</strong> 15 نونبر 2026",
 
   registration_cta_title:"احجز مكانك",
@@ -1033,7 +1173,7 @@ themes:[
   contact_form_name:"الاسم الكامل", contact_form_email:"البريد الإلكتروني", contact_form_message:"الرسالة", contact_form_send:"إرسال الرسالة",
   footer_text:"© 2026 CIG — مختبر GEG، كلية العلوم بأكادير، جامعة ابن زهر.",
   footer_tagline:"تم تصميم الموقع وتطويره واستضافته بشكل تطوعي من طرف اللجنة المنظمة لمؤتمر CIG 2026.",
-  dates:[["فتح التقديم","14 شتنبر 2026"],["آخر أجل للتقديم","31 أكتوبر 2026"],["الإعلان عن النتائج","16 نونبر 2026"],["آخر أجل للتسجيل","31 أكتوبر 2026"],["المؤتمر","18–20 دجنبر 2026"]]
+  dates:[["فتح التقديم","14 شتنبر 2026"],["آخر أجل للتقديم","24 نونبر 2026",1],["الإعلان عن النتائج","16 نونبر 2026"],["آخر أجل للتسجيل","31 أكتوبر 2026"],["المؤتمر","18–20 دجنبر 2026"]]
 }
 };
 
@@ -1051,7 +1191,14 @@ function render(lang){
 
   // dates core sample
   const core = document.getElementById("datesCore");
-  core.innerHTML = t.dates.map((d,i)=>`<div class="core-band" style="background:${bandColors[i]}"><span>${d[0]}</span><span class="d">${d[1]}</span></div>`).join("");
+  core.innerHTML = t.dates.map((d,i)=> d[2]
+    ? `<div class="core-band hot" style="background:#C8611E"><span>${d[0]}<span class="new">${t.ext_badge}</span></span><span class="d">${d[1]}</span></div>`
+    : `<div class="core-band" style="background:${bandColors[i]}"><span>${d[0]}</span><span class="d">${d[1]}</span></div>`).join("");
+
+  // countdown to the extended deadline (24 Nov 2026, end of day, Morocco time)
+  const left = Math.ceil((new Date("2026-11-24T23:59:59+01:00") - new Date()) / 86400000);
+  const cd = document.getElementById("extCountdown");
+  cd.textContent = left > 1 ? t.ext_countdown.replace("{n}", left) : (left === 1 ? t.ext_countdown_one : "");
 
   // objectives
   document.getElementById("aboutObjectives").innerHTML = t.objectives.map(o=>`<li>${o}</li>`).join("");
@@ -1070,7 +1217,7 @@ function render(lang){
     </div>`).join("");
 
   // submission list
-  document.getElementById("submissionList").innerHTML = t.submissionList.map(li=>`<li>${li}</li>`).join("");
+  document.getElementById("submissionList").innerHTML = t.submissionList.map(li=>`<li${li.includes("<s>")?' class="hl"':''}>${li}</li>`).join("");
 
   // fees table
   document.getElementById("feesTable").innerHTML = t.fees.map(f=>`<tr><td>${f[0]}</td><td style="text-align:${lang==='ar'?'left':'right'}; font-family:var(--mono)">${f[1]}</td></tr>`).join("");
