@@ -56,7 +56,7 @@ body.video #ctl,body.video #ui,body.video #hint{display:none}body.video #cap,bod
 #tip .r{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:4px;display:flex;gap:6px;align-items:center}
 #tip .r i{width:8px;height:8px;border-radius:50%}
 #tip .tt{font-weight:600;color:#fff}#tip .w{color:#a9bccf;margin-top:4px}#tip .kc{color:#e9d9a6;margin-top:5px}#tip .go{margin-top:6px;color:#7fc8f0;font-weight:600}
-body.video:not(.loop) #tip{display:none}body.loop #tip{transition:none;zoom:1.55}
+body.video:not(.loop) #tip{display:none}body.loop #tip{transition:none;max-width:460px;font-size:19.5px;padding:15px 19px;border-radius:16px}body.loop #tip .r{font-size:15px}body.loop #tip .r i{width:12px;height:12px}
 .ar{font-family:"Noto Sans Arabic",sans-serif;font-weight:600}
 #endcard{position:fixed;inset:0;z-index:8;display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:radial-gradient(ellipse at center,rgba(7,18,31,.72),rgba(5,13,24,.94));opacity:0;text-align:center}
 body.video:not(.loop) #endcard{display:flex}
@@ -198,9 +198,11 @@ function draw(){
   // clusters labels
   const lAl=clamp((t-T.clusters[0])/1800);
   if(lAl>0){cx.textAlign='center';['IA','FA','EM'].forEach(k=>{if(!axOn[k])return;const ids=TALKS.map((x,i)=>i).filter(i=>TALKS[i].axis===k);
-    const mx=ids.reduce((s,i)=>s+PD[i].x,0)/ids.length,my=Math.min(...ids.map(i=>PD[i].y))-26;
-    cx.fillStyle=AX[k].c;cx.globalAlpha=lAl*.95;cx.font=`600 ${W<600?11:14}px "IBM Plex Sans",system-ui,sans-serif`;
-    const lab=W<760?{IA:'IA',FA:'FONDAMENTALES',EM:'EMPLOI'}[k]:AX[k].n.toUpperCase();cx.fillText(lab+'  ·  '+ids.length,mx,my);cx.globalAlpha=1})}
+    const mx=ids.reduce((s,i)=>s+PD[i].x,0)/ids.length,my=Math.max(VIDEO?44:0,Math.min(...ids.map(i=>PD[i].y))-(VIDEO?34:26));
+    cx.fillStyle=AX[k].c;cx.globalAlpha=lAl*.95;cx.font=`${VIDEO?700:600} ${VIDEO?28:W<600?11:14}px "IBM Plex Sans",system-ui,sans-serif`;
+    const lab=(W<760?{IA:'IA',FA:'FONDAMENTALES',EM:'EMPLOI'}[k]:AX[k].n.toUpperCase())+'  ·  '+ids.length;
+    if(VIDEO){cx.lineJoin='round';cx.lineWidth=7;cx.strokeStyle='rgba(5,13,24,.85)';cx.strokeText(lab,mx,my)}
+    cx.fillText(lab,mx,my);cx.globalAlpha=1})}
   // stars
   const tw=LOOP?(tNow/LDUR)*Math.PI*2*8:t/500;
   for(let i=0;i<N;i++){const s=ST[i],p=PD[i],ts=T.morph[0]+i*130,q=ease(clamp((t-ts)/3200));
