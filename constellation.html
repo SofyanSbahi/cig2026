@@ -78,7 +78,7 @@ body.explore #hint{opacity:1}
 <div id="figs"></div><div id="fade"></div>
 <div id="endcard"><div class="meta">Agadir · 18–20 décembre 2026 · Format hybride</div><div class="big">CIG 2026</div>
 <div class="sub">Congrès International sur les Géosciences — Les Sciences de la Terre à l’ère de l’Intelligence Artificielle</div>
-<div class="band"><img src="media/logos/universite-ibnou-zohr.jpg" class="w" alt="Université Ibnou Zohr"><img src="media/logos/faculte-sciences-agadir.jpg" class="w" alt="Faculté des Sciences d'Agadir"><img src="media/logos/laboratoire-geg.png" alt="Laboratoire GEG"><img src="media/logos/aos-safi.jpg" alt="Association Océan de Spéléologie Safi"><img src="media/logos/cnrst.png" alt="CNRST"></div>
+<div class="band"><img src="media/logos/universite-ibnou-zohr.jpg" class="w" alt="Université Ibnou Zohr"><img src="media/logos/faculte-sciences-agadir.jpg" class="w" alt="Faculté des Sciences d'Agadir"><img src="media/logos/laboratoire-geg.png" alt="Laboratoire GEG"><img src="media/logos/aos-safi.jpg" alt="Association Océan de Spéléologie Safi"></div>
 <div class="org">Organisé par le Laboratoire Géosciences, Environnement et Géomatique (GEG), Faculté des Sciences, Université Ibnou Zohr, en collaboration avec l’Association Océan de Spéléologie de Safi (AOS)</div></div>
 <div id="qr"><img src="media/qr-programme.svg" alt="QR code du programme"><div><b>Programme & résumés</b><span>Program & abstracts<br><span class="ar">البرنامج والملخصات</span></span></div></div>
 <div id="ui">
@@ -196,7 +196,7 @@ function draw(){
       cx.beginPath();cx.moveTo(PD[sel].x,PD[sel].y);cx.lineTo(PD[j].x,PD[j].y);cx.stroke();cx.globalAlpha=1})}
   if(explore)placeTip();
   // clusters labels
-  const lAl=clamp((t-T.clusters[0])/1800);
+  const lAl=clamp((t-T.clusters[0])/1800)*(VIDEO&&!LOOP?1-clamp((t-ENDC+600)/900):1);
   if(lAl>0){cx.textAlign='center';['IA','FA','EM'].forEach(k=>{if(!axOn[k])return;const ids=TALKS.map((x,i)=>i).filter(i=>TALKS[i].axis===k);
     const mx=ids.reduce((s,i)=>s+PD[i].x,0)/ids.length,my=Math.max(VIDEO?44:0,Math.min(...ids.map(i=>PD[i].y))-(VIDEO?34:26));
     cx.fillStyle=AX[k].c;cx.globalAlpha=lAl*.95;cx.font=`${VIDEO?700:600} ${VIDEO?28:W<600?11:14}px "IBM Plex Sans",system-ui,sans-serif`;
