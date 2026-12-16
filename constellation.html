@@ -29,7 +29,8 @@ body.explore #ui{opacity:1;pointer-events:auto}
 .chip.off{opacity:.38}
 #ctl{position:fixed;right:14px;bottom:14px;display:flex;gap:8px;z-index:5}
 #ctl button{border:1px solid var(--line);background:rgba(7,18,31,.7);color:var(--ink);padding:9px 13px;border-radius:10px;font-size:13px;cursor:pointer;backdrop-filter:blur(6px)}
-body.video #ctl,body.video #ui{display:none}
+body.video #ctl,body.video #ui,body.video #hint{display:none}body.video #cap,body.video #figs{transition:none}
+#fade{position:fixed;inset:0;background:#000;opacity:0;pointer-events:none;z-index:9}
 #card{position:fixed;z-index:6;background:rgba(10,24,41,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 14px 50px #000a;display:none;overflow:auto}
 @media(min-width:760px){#card{right:18px;top:74px;width:380px;max-height:calc(100vh - 150px)}}
 @media(max-width:759px){#card{left:8px;right:8px;bottom:8px;max-height:58vh}}
@@ -51,7 +52,7 @@ body.explore #hint{opacity:1}
 <body>
 <canvas id="c"></canvas>
 <div id="cap"></div>
-<div id="figs"></div>
+<div id="figs"></div><div id="fade"></div>
 <div id="ui">
   <div class="brand">CIG 2026<small>Constellation scientifique</small></div>
   <input id="q" type="search" placeholder="Rechercher un auteur, un mot-clé, un lieu…" autocomplete="off">
@@ -180,12 +181,20 @@ function draw(){
     if(isel||nb){cx.strokeStyle='#fff';cx.lineWidth=isel?2:1.2;cx.beginPath();cx.arc(x,y,r+5,0,7);cx.stroke()}
     cx.globalAlpha=1}
   // captions & figures
+  if(VIDEO){videoOverlay(t);return}
   if(!explore){let ci=0;CAPS.forEach((c,k)=>{if(t>=c.t)ci=k});setCap(ci);$('#figs').style.opacity=(t>T.clusters[0]+1500&&t<T.end)?1:0}
   if(!explore&&t>=T.end){enterExplore()}
 }
+// Mode vidéo : sous-titres et fondus calculés image par image (capture déterministe)
+const VDUR=48000;
+function videoOverlay(t){let ci=0;CAPS.forEach((c,k)=>{if(t>=c.t&&c.h)ci=k});const c=CAPS[ci],nx=CAPS.slice(ci+1).find(x=>x.h);
+  const el=$('#cap');if(capIdx!==ci){capIdx=ci;el.innerHTML=`<div class="k">${c.k}</div>${c.h}`}
+  let o=clamp((t-c.t-250)/900);if(nx)o*=clamp((nx.t-t)/450);el.style.opacity=o;
+  $('#figs').style.opacity=clamp((t-T.clusters[0]-1500)/1000);
+  $('#fade').style.opacity=clamp((t-(VDUR-1600))/1500)}
 function on(i){return axOn[TALKS[i].axis]}
 function enterExplore(){if(VIDEO){tNow=T.clusters[0]+1;return}explore=true;document.body.classList.add('explore');$('#figs').style.opacity=0;setCap(CAPS.length-1);capIdx=-1;$('#cap').style.opacity=0;tNow=99999;playing=false;draw()}
-function loop(ts){if(!last)last=ts;const dt=ts-last;last=ts;if(playing&&!explore){tNow+=dt;if(VIDEO&&tNow>T.end+2500)tNow=0}draw();requestAnimationFrame(loop)}
+function loop(ts){if(!last)last=ts;const dt=ts-last;last=ts;if(playing&&!explore){tNow+=dt;if(VIDEO&&tNow>VDUR+500)tNow=0}draw();requestAnimationFrame(loop)}
 
 /* ---------- card ---------- */
 function when(t){if(t.type==='poster')return'<b>Poster</b> · session posters<br><span style="color:var(--mute)">Pauses café des 18 et 19 déc.</span>';
