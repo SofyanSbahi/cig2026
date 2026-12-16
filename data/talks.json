@@ -10,12 +10,14 @@
   "title": "AI-BASED HUMAN DETECTION AND AGENT-BASED TSUNAMI EVACUATION SIMULATION: AN INTEGRATED APPROACH IN SAÏDIA, MOROCCO",
   "authors": "Salma BOUDIAF, Frédéric LEONE, Bendahhou ZOURARAH, Samira MELLAS, Khalid EL KHALIDI, Mathieu PEROCHE and Noé CARLES",
   "keywords": [
-   "Groundwater potential mapping",
-   "Machine learning",
-   "Fuzzy logic",
-   "CART and SVM",
-   "Ksob Basin"
-  ]
+   "Tsunami",
+   "Vision par ordinateur",
+   "YOLO–SAHI",
+   "Simulation multi-agents",
+   "Saïdia"
+  ],
+  "page": 26,
+  "abstract": "Les zones côtières marocaines sont exposées à différentes sources tsunamigènes, tandis que l’urbanisation littorale et la fréquentation saisonnière accentuent la vulnérabilité des populations. À Saïdia, station balnéaire de la façade méditerranéenne du Maroc, la faible altitude et la concentration des usages en bord de mer rendent l’évacuation particulièrement problématique. Cette étude propose une approche intégrée associant détection automatique des personnes, analyse géospatiale et systèmes multi-agents (SMA) afin d’estimer l’exposition humaine et d’explorer les conditions d’évacuation face au risque de tsunami. La fréquentation des plages et de la corniche est estimée à partir de 39 images acquises sur le terrain, à l’aide de modèles de vision par ordinateur de la famille YOLO associés à la méthode SAHI (Slicing Aided Hyper Inference). Les effectifs détectés alimentent un modèle d’évacuation à base d’agents développé sous GAMA (GIS Agent-based Modeling Architecture). Celui- ci intègre le réseau routier, les bâtiments, la zone à évacuer et les sites refuges, ainsi que différents moyens d’alerte. Les simulations représentent les déplacements individuels et les possibilités de mise en sécurité selon le temps disponible avant l’arrivée du tsunami. Les premiers essais permettent de relier l’estimation de la fréquentation humaine aux trajectoires d’évacuation simulées. Dans un scénario exploratoire de 3296 agents, avec sirènes et diffusion cellulaire activées et un délai hypothétique de 27 minutes avant l’arrivée du tsunami, 2270 agents (68,9 %) atteignent un refuge, 675 (20,5 %) quittent la zone à évacuer sans rejoindre de refuge et 351 (10,6 %) y demeurent. Ces résultats indiquent qu’une partie de la population reste exposée malgré l’activation des dispositifs d’alerte et soulignent l’importance de l’accessibilité des zones refuges. Le couplage entre intelligence artificielle, systèmes d’information géographique et simulation multi-agents constitue un cadre d’analyse de l’exposition humaine et des dynamiques d’évacuation. La consolidation des comptages et l’analyse de sensibilité des scénarios permettront d’affiner l’identification des secteurs critiques et les stratégies de prévention adaptées au littoral de Saïdia."
  },
  {
   "id": "c002",
@@ -33,7 +35,9 @@
    "remote sensing",
    "hydrodynamic modelling",
    "Loukkos basin"
-  ]
+  ],
+  "page": 31,
+  "abstract": "Flood hazard maps are essential for land-use planning and disaster preparedness. However, they are often based on descriptions of the river channel and floodplain that may become outdated. Major floods can modify sediment deposits, local topography and flow paths, potentially changing how water spreads during subsequent events. These processes raise important questions for flood hazard assessment in the Loukkos basin, northern Morocco. This research, currently at an early stage, aims to investigate whether taking account of changes in flood plain conditions can improve the spatial assessment of inundation. The proposed approach brings together remote sensing, geographic information systems (GIS), hydrodynamic modelling and artificial intelligence. The work will first examine multi-temporal satellite images alongside available topographic and hydro meteorological data to describe relevant changes in the river corridor. Where suitable data exist, two- dimensional hydraulic simulations will be used to compare inundation patterns under consistent flow scenarios. Machine-learning methods will then be evaluated as a means of exploring the relationships between environmental indicators and spatial variations in flood hazard. Particular attention will be paid to uncertainties associated with terrain information, model assumptions and availability of observations for validation. The expected contribution is a clearer understanding of how evolving floodplain characteristics may influence inundation patteNs, together with a methodological basis for improving future flood hazard mapping and risk management in the Loukkos basin."
  },
  {
   "id": "c003",
@@ -51,7 +55,9 @@
    "Susceptibility maps",
    "Statistical methods",
    "Random Forest"
-  ]
+  ],
+  "page": 32,
+  "abstract": "This study aims to assess Collapse Dolines susceptibility in the Sahel-Doukkala region using statistical models (Analytical hierarchy process (AHP), Shannon entropy (SE), and weight of evidence (WOE)) and machine learning (Random Forest). A collapse dolines inventory map and several conditioning factors, such as slope, lithology, distance to faults, and drainage axes, were used to develop susceptibility maps. Validation using the AUC curve showed accuracy rates ranging from 62% to 74%, confirming the reliability of the results. The maps revealed that 30% of the area studied is highly susceptible to collapse, particularly in the regions of Sahel (between Oualidia, El Jadida, and Zemamra), characterized by limestone lithology and gentle slopes. On the other hand, the least vulnerable areas are on the Doukkala plain, far from faults and drainage axes, where the geology is more stable. The methods used have specific advantages: Random Forest offers high accuracy, although it requires large amounts of data, while statistical methods (AHP, WOE, SE) are simpler and more practical. These susceptibility maps provide essential information for natural hazard management and land-use planning, enabling vulnerable areas to be anticipated and appropriate decisions to be taken to minimize their impact on the environment."
  },
  {
   "id": "c004",
@@ -69,7 +75,9 @@
    "Analytic Hierarchy Process (AHP)",
    "Abda",
    "Morocco"
-  ]
+  ],
+  "page": 86,
+  "abstract": "Karst regions correspond to geomorphological environments that generally develop in caAminerbonate rocks, particularly limestone, through dissolution processes. The study area, the Abda region, is located in the western part of the Moroccan Meseta. From a geomorphological perspective, it is characterized by the presence of several surface karst features, particularly sinkhole collapses. These features represent a major potential hazard to infrastructure and land-use planning. The Analytic Hierarchy Process (AHP) is one of the most comprehensive and widely used methods for multicriteria decision-making. In this study, Using a GIS platform, the issue of sinkhole collapses in the Abda region was structured within a hierarchical frame by integrating eight environmental and topographic factors and assigning relative weights to each: lithology (29%), drainage density (21%), curvature (15%), distance to faults (12%), slope (9%), elevation (6%), Topographic Wetness Index (TWI) (4%), and Normalized Difference Vegetation Index (NDVI) (4%). The Consistency Ratio (CR) derived from the pairwise comparison matrix was 0.07, indicating an acceptable level of consistency in the judgments assigned to the selected factors. The resulting susceptibility map reveals that high to very high susceptibility zones are mainly concentrated along the southern coastal area and in the southeastern part of the study region, where soluble formations are exposed. In contrast, low to very low susceptibility zones are predominantly distributed across the inland areas of the Abda region, where Quaternary alluvial deposits are present."
  },
  {
   "id": "c005",
@@ -82,12 +90,15 @@
   "title": "ÉVALUATION COMPARATIVE DE MODÈLES DE DEEP LEARNING POUR L’ANALYSE DE LA SUSCEPTIBILITÉ AUX GLISSEMENTS DE TERRAIN LE LONG DE L’AUTOROUTE A5, AU NORD DU MAROC",
   "authors": "Amine ABOUAAL, Driss SADKAOUI, Hamza AIT-ICHOU, Brahim BENZOUGAGH, Hanane NAJEM et Mounir AKAZZIM.",
   "keywords": [
-   "Seismic damage mapping",
-   "Urban morphology",
-   "Momepy",
-   "OpenStreetMap",
-   "Machine learning"
-  ]
+   "Glissements de terrain",
+   "Susceptibilité",
+   "Autoroute A5",
+   "Nord du Maroc",
+   "Deep Learning",
+   "Réseaux de neurones multicouches"
+  ],
+  "page": 36,
+  "abstract": "Les glissements de terrain représentent une menace importante pour les infrastructures routières, en particulier dans les régions montagneuses caractérisées par une géologie complexe et un relief accidenté. Dans le nord du Maroc, les conditions lithologiques, topographiques et hydrologiques, associées aux modifications anthropiques des versants, contribuent à la prédisposition aux instabilités de terrain. Cette étude vise à cartographier la susceptibilité aux glissements de terrain le long d’un tronçon de 34,41 km de l’autoroute A5, en évaluant comparativement les performances de quatre architectures de Deep Learning. L’étude s’appuie sur un inventaire de 144 échantillons, comprenant 72 points de glissement de terrain identifiés à partir d’observations de terrain et de l’interprétation d’images satellitaires, ainsi que 72 points de non-glissement. Onze facteurs de prédisposition, représentant les caractéristiques topographiques, hydrologiques, géologiques, environnementales et anthropiques, ont été intégrés dans une base de données géospatiale harmonisée. Quatre architectures de réseaux de neurones multicouches (MLP) ont été développées sous PyTorch : Res-MLP, Dense-MLP, MB-MLP (Multi-Branch MLP) et Prog-MLP (Progressive MLP). Les échantillons ont été répartis de manière stratifiée en deux sous- ensembles, destinés à l’entraînement (70 %) et au test (30 %). Les performances des modèles ont été évaluées à l’aide de plusieurs indicateurs complémentaires : l’exactitude (Accuracy), la précision (Precision), le rappel (Recall), le score F1 et l’aire sous la courbe ROC (ROC-AUC). Les résultats de l’évaluation comparative révèlent des différences de performances entre les quatre architectures. Prog- MLP obtient la meilleure AUC moyenne (0,8692), suivi de Res-MLP (0,8424), Dense-MLP (0,8200) et MB-MLP (0,8050). Ces résultats indiquent une meilleure capacité discriminante moyenne de Prog-MLP par rapport aux autres architectures évaluées. La cartographie obtenue met en évidence une concentration des zones à forte susceptibilité dans les secteurs caractérisés par des formations marneuses et argileuses, des sédiments meubles et la proximité des aménagements routiers. Cette étude souligne l’intérêt des architectures de Deep Learning pour l’évaluation de la susceptibilité aux glissements de terrain le long des infrastructures routières. Parmi les quatre modèles étudiés, Prog-MLP présente la meilleure performance moyenne en termes d’AUC. Les cartes de susceptibilité produites constituent ainsi un outil d’aide à l’identification des secteurs potentiellement instables et peuvent contribuer à la planification des mesures de surveillance et de prévention le long de l’autoroute A5."
  },
  {
   "id": "c006",
@@ -106,7 +117,9 @@
    "Intermontane basin",
    "Paleoenvironment",
    "Paleoecology"
-  ]
+  ],
+  "page": 45,
+  "abstract": "Ichnological data serve as a valuable tool for reconstructing the paleogeographic, paleoecological, and biochronological framework of upper Carboniferous-Permian red-bed continental deposits. The Senhaja Basin, a late-orogenic Variscan basin, is located in the easternmost part of the Jebilet Massif within the Moroccan Western Meseta. It unconformably overlies a basement that underwent intense deformation during multiple phases of the Variscan Orogeny. Recent field investigations have led to the first discovery of a diverse ichnofaunal assemblage in this basin. The ichnofossils identified include: (1) invertebrate traces such as Arenicolites, Paleohelcura tridactyla, Scoyenia gracilis, Palaeophycus tubularis, and Palaeophycus striatus; and (2) vertebrate footprints attributed to Hyloidichnus bifurcatus and Batrachichnus salamandroides. These findings provide crucial insights into the paleoenvironmental and paleoecological conditions prevailing during the deposition of these sediments. The ichnological assemblage, in conjunction with sedimentological facies analysis, suggests deposition within a fluvial system characterized by a transition from high-energy channel environments to lower-energy settings, including crevasse splays and floodplains. The presence of vertebrate and invertebrate trace fossils further refines the paleoenvironment, reinforcing its correlation with other upper Carboniferous-Permian successions in the Moroccan Meseta. These findings highlight the significance of ichnological data in refining basin evolution models and contribute to a broader understanding of late-Variscan paleogeography in North Africa."
  },
  {
   "id": "c007",
@@ -124,7 +137,9 @@
    "GIS",
    "Remote sensing",
    "Geohazards"
-  ]
+  ],
+  "page": 49,
+  "abstract": "Water erosion represents a major environmental hazard in semi-arid mountain regions, where the combined effects of climatic variability, complex topography, and erodible geological formations contribute to land degradation. Identifying erosion-prone areas is therefore essential for understanding spatial erosion patterns and supporting sustainable watershed management. This study aims to assess the spatial distribution of water erosion in the Ourika watershed, located in the High Atlas of Marrakech, Morocco, using the Gavrilović Erosion Potential Method (EPM) integrated with Geographic Information Systems (GIS) and Sentinel-2 satellite data. The approach combines climatic, topographic, lithological, and vegetation-related parameters to estimate annual erosion rates and identify areas exhibiting different levels of erosion intensity. The results reveal marked spatial variability, with an estimated mean annual soil loss of 4,320 m³ km⁻² year⁻¹. While low erosion intensity predominates across much of the watershed, localized erosion hotspots are mainly concentrated in the northern and northwestern sectors, where susceptible lithological formations, topographic conditions, and limited vegetation protection contribute to increased erosion intensity. The spatial patterns derived from the model were further examined through field observations and satellite imagery, showing qualitative agreement with visible erosion features. These findings highlight the heterogeneous spatial distribution of water erosion in semi-arid mountain environments and demonstrate the potential of integrating EPM with geospatial technologies to identify priority areas for soil conservation and erosion hazard management."
  },
  {
   "id": "c008",
@@ -142,7 +157,9 @@
    "lineament",
    "horizontal gradient",
    "Euler deconvolution"
-  ]
+  ],
+  "page": 57,
+  "abstract": "This study presents the results of a lineament analysis of the eastern Rif, based on the processing of aeromagnetic data, with the aim of identifying faults that may control groundwater circulation and emergence within the study area. For this purpose, several filtering techniques, including the horizontal gradient, upward continuation, and Euler deconvolution method, were applied. The results identified four principal structural trends: N-S, NNE-SSW to NE-SW, WNW- ESE to NW-SE and ENE-WSW to E-S. The major faults are mainly oriented N-S and NNE-SSW to NE-SW. Additional previously unidentified faults were also highlighted, showing a significant concentration along the WNW- ESE to NW-SE and ENE-WSW to E-W directions. Depth estimates derived from Euler solutions reached up to 4194 m. The structural map of the study area, based on magnetic lineaments, reveals fault systems that may facilitate the circulation of thermal water towards the surface. Consequently, these structures may contribute to the development of thermal springs, as illustrated by the Châabi thermal spring."
  },
  {
   "id": "c009",
@@ -160,7 +177,9 @@
    "Hydrogeochemistry",
    "Structural control",
    "Stable isotopes"
-  ]
+  ],
+  "page": 41,
+  "abstract": "The hydrothermal system of the South Rifian Ridges (SRR) in northern Morocco manifests through the Outita (OT) and Bab Tiouka (BT) thermal springs, located along the Outita–Bab Tiouka tectonic corridor. This study aims to characterize the control exerted by tectonic structures on hydrothermal fluid circulation and to evaluate the influence of local hydrogeological settings at discharge points on the evolution of their geothermal signature. A multidisciplinary approach combining geology, gravimetry, geochemistry, and geothermal studies shows that deep fluid circulation is guided by two deep fault networks oriented NE–SW and E– W, inherited from the Hercynian orogeny and reactivated during Alpine deformation. Stable isotope compositions (δ18O and δ2H) indicate a meteoric origin for the waters, with recharge occurring in the Western Meseta domain at altitudes between 500 and 900 meters. Following infiltration along Miocene and Plio-Quaternary NE–SW faults, the fluids are heated at depth under a high geothermal gradient of 42 °C/km. Deep lateral flows are impounded by E–W thrusts associated with impermeable Triassic clays; this lithological barrier forces the vertical upwelling of fluids at the intersection of the two fault systems. The geochemical signatures of the waters (major elements, trace elements, and rare earth elements) confirm initial circulation within common reservoirs and comparable lithologies. However, local hydrogeological conditions at the discharge points significantly modify the geochemical signature acquired in the deep reservoirs. At Outita, the spring emerges from a karst aquifer hosted in highly fractured limestone; this facilitates continuous mixing with low-mineralization surface waters and ensures the temporal stability of the hydrochemical signature. Conversely, at Bab Tiouka, the impermeable marly setting leads to slow flow and intense water-rock interactions. The observed temporal variations result from the episodic mobilization of highly mineralized interstitial waters, triggered by tectonic stresses and local fluid pressures, without altering the thermal regime."
  },
  {
   "id": "c010",
@@ -178,7 +197,9 @@
    "Pull-apart system",
    "Berrechid and Rommani Khémisset basin",
    "Morocco"
-  ]
+  ],
+  "page": 42,
+  "abstract": "The dynamics governing the ascent and surface emplacement of Triassic Central Atlantic Magmatic Province (CAMP) basalts above intracontinental basin floors during the early stages of Atlantic rifting remain the subject of ongoing debate. Within this framework, the Northwestern Meseta of Morocco occupies a strategic geological position between the Atlantic passive margin and the Middle and High Atlas orogenic belts in northwest Africa. This study presents an interpretation of airborne aeromagnetic data and extensive field data from the Berrechid and Rommani-Khémisset TriassicLiassic basins, aiming to elucidate the magmatic activity and fracturing interactions during the Mesozoic rift. Our structural interpretation highlights the dominant role of faulting and associated magmatism in controlling the structural architecture of the study area within a NW-SE extensional tectonic regime. Upward continuation of magnetic data shows that the Central Atlantic Magmatic Province (CAMP) basaltic signature is largely confined to the sedimentary basins and attenuates with depth, except at two distinct localities that mark probable magma-feeding zones in the Berrechid and Rommani-Khémisset Triassic basins. These anomalies occur at the intersection of NE-SW-trending normal faults and NW-SE- trending transfer strike-slip faults, defining structurally controlled pathways for magma ascent during Triassic rifting. Their interaction generated localized pull-apart like zones that facilitated magma emplacement and surface extrusion, consistent with aeromagnetic patterns and field observations. These findings highlight the critical role of fault interactions in governing the initiation and emplacement of the Central Atlantic Magmatic Province (CAMP), while offering new structural constraints on its tectono-magmatic evolution within the Triassic basins."
  },
  {
   "id": "c011",
@@ -196,7 +217,9 @@
    "Middle–Late Jurassic",
    "trace fossils",
    "Central High Atlas"
-  ]
+  ],
+  "page": 43,
+  "abstract": "The Jurassic and Cretaceous continental formations in the High Atlas of Morocco are well including extensive red-bed deposits, are renowned for their abundant vertebrate and invertebrate body fossils as well as trace fossils. The M’semrir region represents one of the main synclines of the Central High Atlas, where these red beds are clearly exposed. Recent field investigations in this area have yielded a rich new ichnoassemblage from the Middle Jurassic Guettioua Formation. Vertebrate tracks within various morphotypes; notably theropod tracks, are referred to the ichnotaxa cf. Changpeipus, cf. Carmelopodus, cf. Kayentapus, and Grallatoridae indet., stegosaurs or sauropods, and small lepidosauromorphs (lizard- like tracks). Moreover, the invertebrate ichnofauna is represented by a highly diverse set of trace fossils, including Skolithos, Diplocraterion, Arenicolites, Cruziana, Rhizocorallium, Palaeophycus, Planolites, Cochlichnus, and Spongeliomorpha, as well as arthropod and limulid walking traces. These new findings significantly enhance our understanding of the continental ecosystems during the Middle-? Late Jurassic. Most notably, the occurrence of lizard tracks represents the first record of its kind in Africa and only the third occurrence reported worldwide. This diverse ichnofauna is characteristic of a strictly continental environment with alternating wet and dry conditions, and provides valuable data on the palaeobiodiversity, spatial distribution, and trophic organization of these continental communities, enabling a more refined reconstruction of the palaeoecosystems during this critical evolutionary period."
  },
  {
   "id": "c012",
@@ -214,7 +237,9 @@
    "iron oxides",
    "remote sensing",
    "mineral exploration"
-  ]
+  ],
+  "page": 44,
+  "abstract": "Hydrothermal alteration mapping is a fundamental step in mineral exploration, particularly in geologically complex terrains. This study evaluates the capability of Landsat 9 multispectral imagery for detecting hydrothermal alteration zones in the Tata region of the southeastern Anti-Atlas, Morocco. A remote sensing workflow combining Principal Component Analysis (PCA), spectral band ratios, and mineralogical spectral indices was implemented to enhance the discrimination of iron oxide and hydrothermal alteration signatures. In particular, band ratios such as 4/2 and (3+6)/(4+5), together with the composite index (4/2)*((4+6)/5), were applied to enhance spectral contrasts associated with iron oxide-rich zones, gossans, and potentially mineralized areas. In addition, directional filtering techniques were applied to extract structural lineaments that may control mineralization. The remotely sensed results were validated through field investigations. PCA proved effective in enhancing diagnostic spectral responses while reducing data redundancy, whereas the applied spectral ratios and indices highlighted several iron oxide-rich outcrops and alteration targets. Field observations confirmed the presence of polymetallic mineralization, particularly copper-bearing occurrences (malachite and chalcopyrite), lead mineralization (galena), and iron oxides, within the identified targets. The findings demonstrate that Landsat 9 imagery, combined with appropriate image processing techniques, provides a reliable and cost-effective approach for hydrothermal alteration mapping and supports mineral exploration in structurally complex and difficult-to-access areas."
  },
  {
   "id": "c013",
@@ -232,7 +257,9 @@
    "Remote sensing",
    "Ekman transport",
    "Canary Current"
-  ]
+  ],
+  "page": 48,
+  "abstract": "Canary Current upwelling sustains productive ecosystems, yet nearshore phytoplankton variability along the Souss–Massa coast is poorly quantified from space, and the detectability of local anthropogenic effects is unknown. We examined how wind-driven upwelling and modelled nutrients are associated with chlorophyll-a (Chl-a) variability at Tifnit–Douira, and whether the satellite record shows a detectable change after a seawater reverse-osmosis (SWRO) plant began operating in March 2022. We combined monthly Copernicus Marine Chl-a (4 km, 1997–2026; 300 m OLCI for comparison), IBIreanalysis surface nutrients and ERA5 winds. An Ekman-based upwelling index was derived from monthly winds. Deseasonalised anomalies were correlated (lags 0– 2 months; block-bootstrap 95% CI), partial correlation tested persistence after adjustment for modelled nitrate, and a before–after impact– reference contrast was compared descriptively (Mann–Whitney). Mean Chl-a (± SD) was six times higher inshore (2.59 ± 1.31 mg m-3) than offshore (0.42 ± 0.25). Chla anomalies were positively associated with upwelling-index anomalies (inshore r = 0.37, 95% CI 0.29– 0.45; offshore r = 0.44), most strongly in winter (r = 0.47) and weakly in summer (r = 0.15). The association persisted after nitrate adjustment (r = 0.40; partial r = 0.29). Nearshore Chl-a was 1.85-fold lower in the 4 km product than in 300 m OLCI, a product difference rather than a bias estimate. No clear post-2022 change in the impact/reference ratio was detected (p = 0.092). Upwelling-favourable wind is a significant, season-dependent correlate of Chl-a. The absence of a detected signal does not mean absence of impact: 4 km surface Chl-a cannot resolve localised brine effects or measure salinity, and the post-operation record is short (54 months). Direct in situ measurements (salinity, nutrients, Chl-a, phytoplankton composition) along a gradient from the outfall, with continued satellite monitoring, are needed to evaluate the plant’s potential effects."
  },
  {
   "id": "c014",
@@ -250,7 +277,9 @@
    "Coastal vulnerability",
    "sediment dynamics",
    "Morocco"
-  ]
+  ],
+  "page": 51,
+  "abstract": "This study presents the first integrated assessment combining long-term shoreline analysis (1985–2025) and future projections under sea-level rise scenarios along the Doukkala coast between the Oum Er-Rbia River mouth (Azemmour) and Jorf Lasfar, located on Moroccan Atlantic coast. Shoreline dynamics were quantified using Landsat imagery in Google Earth Engine. The sea-level trend was derived from satellite altimetry. Vulnerability was assessed with the classical Coastal Vulnerability Index (CVI). Future shoreline change was projected under different IPCC SSP scenarios (AR6) to assess coastal vulnerability at the study sites through 2100. Results indicate significant retreat affects 20% of the coastline. The northern side of the river mouth rates increased, with erosion reaching −3.5 m/yr. The river mouth sector showed a significant accumulation of sediment forming a sandspit that entirely closed the inlet, connecting the river with the Atlantic Ocean. On the other side, Haouzia beach is also retreating. Satellite altimetry shows a sea-level rise of 3.4 ± 0.2 mm/yr (1993–2025). Under AR6 projections, sea level would rise by 0.50 m (SSP2- 4.5) to 0.71 m (SSP5-8.5) between 2025 and 2100, and the Bruun rule predicts median retreats of 45– 58 m at Haouzia and 92–106 m north of the river mouth. The classical CVI ranks 43% of the coastline as highly to very highly vulnerable. This study highlights the vulnerability of the coastline and future changes along the Doukkala coast. Its findings support sustainable coastal management and the planning of adaptation measures."
  },
  {
   "id": "c015",
@@ -268,7 +297,9 @@
    "Mineralogy",
    "Paragenesis",
    "Copper"
-  ]
+  ],
+  "page": 63,
+  "abstract": "The Issougrid area, in the central Anti-Atlas of Morocco, hosts mineral occurrences within volcanic and volcaniclastic formations. Previous investigations using ASTER remote sensing and airborne gamma- ray spectrometry identified this area as favorable for mineral exploration, whereas aeromagnetic data revealed regional NE–SW to ENE–WSW structural trends. This study examines the mineralogical composition, modes of occurrence, and textural relationships of the mineralization to constrain its relative evolution. The approach combines field observations, macroscopic examination, petrography, and reflected-light microscopy of polished sections. Field observations show that mineralization occurs as veins, veinlets, and fracture fillings, with local disseminations in the host rocks. Gangue minerals consist mainly of quartz, barite, and carbonates, chiefly calcite. The sulfide assemblage comprises chalcopyrite, pyrite, galena, and sphalerite, locally accompanied by bornite. Additional copper-bearing phases include chalcocite, covellite, cuprite, malachite, and azurite; iron oxides and hydroxides are also present within the mineralized structures. Textural relationships support a proposed three-stage relative paragenetic sequence. The first stage comprises an early sulfide assemblage associated with hydrothermal gangue. The second involves successive opening and filling of fractures by quartz, barite, and carbonates, locally forming stockwork- like vein networks. The third records late-stage secondary alteration, interpreted as predominantly supergene, and is marked by secondary copper minerals and ferruginous products. Covellite locally replaces chalcopyrite, indicating that it formed later than chalcopyrite in these occurrences. However, the precise paragenetic position and origin of chalcocite remain uncertain, and the crystallization order among the early sulfides is not fully constrained. These results indicate a close spatial relationship between mineralization and host-rock fracturing and provide a mineralogical and relative chronological framework for understanding the Issougrid mineralized system."
  },
  {
   "id": "c016",
@@ -287,7 +318,9 @@
    "Hydrothermal alteration",
    "Tizert",
    "Morocco"
-  ]
+  ],
+  "page": 65,
+  "abstract": "This study presents a hyperspectral remote sensing approach for mapping hydrothermal alteration in the Tizert region, Western Anti-Atlas, Morocco, through a comparative assessment of PRISMA and EMIT satellite hyperspectral data in an arid geological setting. The Level-2 hyperspectral datasets from both sensors were processed after removing atmospheric absorption bands. The preprocessing workflow included reflectance normalization, spectral smile correction, illumination correction accounting for cross-track effects, and spectral smoothing. Continuum removal was subsequently applied to enhance diagnostic mineral absorption features and improve the identification of spectrally diagnostic absorption characteristics. Mineralogical mapping was performed using the Spectral Angle Mapper (SAM) classification algorithm and reference spectral signatures from the USGS spectral library. The analysis targeted minerals associated with hydrothermal alteration, including epidote; iron oxides and hydroxides, mainly goethite and hematite; and carbonate-rich zones characterized by dolomite. The comparative analysis considered the ability of both sensors to identify these mineralogical signatures and delineate their spatial distribution, providing a basis for assessing their usefulness in geological mapping and mineral exploration. Field observations and petrographic examination of thin sections provided independent validation of the remote sensing results and helped establish the geological context of the identified mineral assemblages. In the Imi N'Tyart area, goethite was observed as a cementing material within sandstones, whereas dolomite was associated with breccias containing calcite. Hematite was identified in association with iron ore and mudstones in the Islane area. At Ait Ibourk, epidote occurs as an amygdale-filling mineral within basaltic volcanic rocks. These field and petrographic observations support the mineralogical interpretations derived from hyperspectral mapping and demonstrate the importance of integrating satellite remote sensing, field investigations, and petrographic analysis for reliable mineralogical characterization and geological interpretation in complex arid terrains. Overall, this integrated approach strengthens geological interpretation of alteration minerals and supports more informed regional targeting during future mineral exploration campaigns activities."
  },
  {
   "id": "c017",
@@ -307,7 +340,9 @@
    "RQD",
    "RMR89",
    "Western Anti-Atlas"
-  ]
+  ],
+  "page": 68,
+  "abstract": "The Western Anti-Atlas of Morocco hosts significant copper mineralization, predominantly within Lower Cambrian carbonate formations. The dolomitic and limestone lithologies are susceptible to dissolution, particularly where fluid circulation is facilitated by fracture networks. This study investigates the interplay between lithology, fracturing, fluid circulation, and karstification, and its implications for rock-mass geomechanical quality. Observations from outcrops, trenches, and diamond drill cores reveal multidirectional fracturing, dissolution features, fracture enlargement, and karst structures. The intersection of multiple discontinuity sets locally generates structural configurations potentially conducive to wedge sliding. These geological observations are evaluated against geotechnical data, with particular emphasis on Rock Quality Designation (RQD) and Rock Mass Rating (RMR89). The results indicate pronounced rock- mass degradation within karstified zones, where RQD values fall below 25% and RMR89 values below 30. This approach highlights the combined influence of lithological and structural controls and dissolution processes on the geomechanical heterogeneity of carbonate formations, providing a preliminary contribution to their geomechanical characterization in the Western Anti-Atlas."
  },
  {
   "id": "c018",
@@ -325,7 +360,9 @@
    "Safi Atlantic Port",
    "Coastal circulation",
    "Marine geosciences"
-  ]
+  ],
+  "page": 69,
+  "abstract": "Safi Atlantic Port is a major maritime infrastructure on the Moroccan Atlantic coast, where tides, wind and oceanic forcing control water circulation and influence port operability and environmental quality. This study aims to characterize the hydrodynamic functioning of the port and adjacent coastal zone and to assess the usefulness of numerical modeling for sustainable port management. A two-dimensional hydrodynamic model was developed using MIKE 21, based on the depthaveraged Saint-Venant equations. The computational domain includes the port basin and surrounding coastal waters, with a flexible mesh refined near port structures. Tides, wind and oceanic boundary conditions were imposed as the main forcing mechanisms. Model calibration and validation were performed using available in situ hydrodynamic observations. The simulations reproduce the spatial variability of current velocities and water levels under contrasting hydrodynamic conditions. They identify sectors of reduced circulation inside the port basin, where water renewal may be limited, as well as zones influenced by the geometry of breakwaters and access channels. These patterns provide a first basis for evaluating the hydrodynamic response of the port to existing and future developments. The results confirm the relevance of MIKE 21 as a decision-support tool for coastal and port geoscience applications. The developed framework can support future studies coupling wave propagation, sediment transport and environmental indicators in order to improve the resilience and sustainable management of Safi Atlantic Port."
  },
  {
   "id": "c019",
@@ -367,7 +404,9 @@
    "Morocco): Environmental significance of facies and geodynamic implications of sedimentary sequences. Proceedings of the Geologists' Association",
    "137(3)",
    "101185. https://doi.org/10.1016/j.pgeola.2026.101185"
-  ]
+  ],
+  "page": 85,
+  "abstract": "The Quaternary deposits of the Agadir–Essaouira Basin provide a valuable archive of sea-level fluctuations, palaeoenvironmental changes, and the geomorphological evolution of Morocco’s Atlantic margin. In the literature, many pioneering studies research has identified successive marine and continental formations, including stepped marine terraces, coastal aeolianites, and fluvial terraces. Stratigraphic and geomorphological investigations, combined with radiometric dating, have progressively refined the chronology of the principal palaeoshorelines. El-Gharbaoui et al. [1] and Balescu et al. [2] made significant contributions to the chronological framework of the Agadir coastal formations, proposing an age of approximately 275 ka for the Harounian stage and confirming an age of around 1 20 ka for the Ouljian stage, thereby correlating it with the Last Interglacial (Marine Isotope Stage 5e). Weisrock [3] subsequently documented Middle and Late Pleistocene palaeoshorelines, alongside evidence of Holocene coastal environments. Uranium-thorium (U/Th) dating, optically stimulated luminescence (OSL and IRSL), and aminochronology have further improved correlations between coastal deposits. Studies of the Souss Basin fluvial terraces, particularly the Soltanian terrace, have enhanced our understanding of alluvial dynamics and alternating phases of aggradation and incision. Research on the Tiguert coastal cave [4] has also elucidated the interplay between marine and continental processes during the Late Quaternary. Overall, the available evidence highlights the combined influence of climate, eustatic sea-level changes, and tectonic uplift on landscape evolution along the Western High Atlas [5]. However, correlations with the Essaouira sector and the chronology of continental deposits remain insufficiently constrained and warrant further investigation. The objective of this contribution is to present a bibliographic synthesis of previous research on the Quaternary of the Agadir-Essaouira Basin, outline the work to be undertaken as part of the doctoral thesis (A.A.), and explain the rationale behind this research. Ongoing work will focus on obtaining additional radiometric dates to establish a refined chronological framework for the marine levels across the study area."
  },
  {
   "id": "c020",
@@ -385,7 +424,9 @@
    "multi-sensor remote sensing",
    "hydrothermal alteration",
    "structural control"
-  ]
+  ],
+  "page": 34,
+  "abstract": "In Morocco's eastern Anti-Atlas, Mouzaref aligns numerous vein-hosted copper occurrences along inherited structures. The Cu-Pb-Zn ankerite veins are hosted in the ferruginous sandstones of the 1st Bani Formation, whose iron-oxide response mimics that of mineralised gossans: satellite imagery alone becomes ambiguous. This study maps lithology, structure and hydrothermal alteration across about 45 × 30 km of the district by combining four sensors. Applied to Landsat-8 OLI, false-colour composites, principal component analysis (PC2-PC3-PC4) and the minimum noise fraction transformation (MNF3- MNF4-MNF5) separate the Ordovician units, 1st Bani, Ktaoua and 2nd Bani, from the Silurian black shales and the Devonian limestones. Sentinel-2 band ratios outline gossans, phyllic, propylitic and advanced argillic alteration; PRISMA and EMIT refine this mineralogy by resolving the diagnostic SWIR absorption features, sericite Al-OH at 2200 nm, gossan Fe-OH at 2265 nm, chlorite-carbonate Mg-OH at 2330 nm, kaolinite at 2160 nm, together with ferric iron near 900 nm. Directional filtering extracts a hierarchical lineament network whose densest ENE-WSW corridors carry the ankerite veins. Eight lithological checkpoints and six structural stations validate these products in the field: the lineaments correspond to striated fault planes striking N45 to N65 and dipping 65-85°, occupied by ankerite veins. A structural-hydrothermal model, a fault corridor, a massive ankerite-quartz-chalcopyrite vein and a chloritic halo, accounts for this architecture, referred to a Cu-Pb-Zn hydrothermal episode at about 175-151 Ma. Built on openly available imagery and unsupervised transformations, the workflow yields a homogeneous, reproducible geospatial database, usable by machine-learning approaches at district scale. Field validation nevertheless remains indispensable: until it is checked, a lineament is only an image discontinuity, and a spectral response only a mineral group."
  },
  {
   "id": "c021",
@@ -403,7 +444,9 @@
    "Momepy",
    "OpenStreetMap",
    "Machine learning"
-  ]
+  ],
+  "page": 37,
+  "abstract": "The 6 February 2023 earthquakes (Mw 7.8 and 7.5) caused widespread destruction in Kahramanmaraş, Türkiye. This study assesses whether urban form, derived from open data only, helps explain the spatial pattern of building damage. Building damage was first mapped city-wide from a published AI-derived, building-level assessment based on satellite imagery (Microsoft, 9 February 2023; intact/damaged). Building footprints and the street network were extracted from OpenStreetMap and processed with the Python library Momepy to compute a morphological tessellation and shape, density and network indicators (elongation, convexity, coverage ratio, neighbour and inter-building distance, shared walls, closeness). Clustering of contextual variables defined urban morphotypes. Indicators were related to damage using correlation measures (Spearman, Kendall, point-biserial, mutual information), per- indicator logistic fragility curves and a cross-validated Random Forest classifier. Damage concentrates in the dense city centre and along main roads. Nine morphotypes were identified, from a compact historic core to loose industrial and suburban peripheries. Global associations with damage are weak (|ρ| ≤ 0.11); shared walls is the only indicator positively associated with damage. The Random Forest reaches an AUROC of 0.62, indicating real but partial predictive information. Fragility curves suggest threshold effects for built-up density and convexity. Urban morphology, cheap and available everywhere, can complement but not replace structural data (age, materials, height), site effects and ground-motion intensity in seismic damage assessment. The approach could be transferred to exposed Moroccan towns, such as those affected by the 2023 Al Haouz earthquake."
  },
  {
   "id": "c022",
@@ -421,7 +464,9 @@
    "Geographic Information Systems (GIS)",
    "Land Use/Land Cover Change",
    "Sustainable Urban Planning"
-  ]
+  ],
+  "page": 47,
+  "abstract": "Urban expansion is a major driver of land-use and land-cover change, particularly in arid environments where rapid urban development creates significant challenges for sustainable territorial planning. In the southern provinces of Morocco, understanding urban growth is essential for improving land management and supporting sustainable urban development. This study analyses the spatio-temporal evolution of urban expansion in Laayoune, Morocco, over the period 1984–2024, using multi-temporal Landsat satellite imagery, remote sensing and Geographic Information Systems (GIS). Satellite image processing was conducted using Google Earth Engine, while GIS software was employed for spatial analysis and cartographic production. Spectral indices, including the Normalized Difference Built-up Index (NDBI) and the Normalized Difference Vegetation Index (NDVI), supported the identification and analysis of built-up areas and vegetation patterns. Furthermore, a supervised classification approach based on the Random Forest algorithm was applied to generate land-use and land-cover maps for five reference years (1984, 1994, 2004, 2014 and 2024). Change detection techniques were subsequently used to quantify urban expansion and assess land-cover dynamics. The results reveal a substantial increase in the built-up area of Laayoune, from 4.57 km² in 1984 to 11.30 km² in 1994, 21.40 km² in 2004, 32.60 km² in 2014 and 83.60 km² in 2024. Overall, the urban area increased by approximately 79.03 km² over the study period, representing an expansion of approximately 1,729.3% compared with its initial extent. These findings highlight the significant acceleration of urban growth, particularly during the last decade. The classification accuracy was evaluated using independent reference samples and standard accuracy assessment metrics. [Classification accuracy results to be added]. This study demonstrates the effectiveness of integrating multi-temporal remote sensing, the Random Forest algorithm and GIS for monitoring long-term urban expansion in arid environments. The findings provide valuable spatial information to support sustainable urban planning and territorial management in Laayoune and the southern provinces of Morocco."
  },
  {
   "id": "c023",
@@ -439,7 +484,9 @@
    "Urban environment",
    "Environmental balance",
    "Sustainable development"
-  ]
+  ],
+  "page": 50,
+  "abstract": "Greater Tunis has experienced increasing urban pressure driven by population growth, internal migration, and the concentration of economic and service activities. This study examines the main drivers and manifestations of urban pressure, assesses its environmental implications, and considers the challenges it creates for sustainable urban development. The study adopts a descriptive and analytical approach to examine patterns of urban expansion and their relationship with land use, infrastructure, natural resources, and environmentally sensitive areas in Greater Tunis. Urban growth has been marked by rapid and uneven spatial expansion, suburban growth, and the conversion of agricultural land. These processes are associated with worsening traffic congestion, pollution, increasing pressure on waste and wastewater management, and degradation of wetlands, sebkhas, and coastal environments. They also reveal growing spatial and environmental imbalances. The continuation of urban expansion without effective and balanced planning risks intensifying environmental and social pressures. Integrated urban planning and environmental management are therefore essential to protect sensitive ecosystems, improve quality of life, and promote more balanced and sustainable development in Greater Tunis."
  },
  {
   "id": "c024",
@@ -457,7 +504,9 @@
    "environmental management",
    "sustainability",
    "valorization"
-  ]
+  ],
+  "page": 53,
+  "abstract": "The Imouzzer Ida Ou Tanane region belongs to the Western High Atlas, which took shape during the Mesozoic Era (Jurassic and Cretaceous periods). Tectonic pressures caused the land to fold, resulting in the formation of deep valleys, tilted landforms (cuestas), and limestone plateaus. Within these plateaus, -dolines-or sinkholes-have developed, such as the one known locally as \"Ifred\". Located on the iggui el behar plateau- approximately 06 km from the center of Imouzzer Ida Ou Tanane and at an altitude of 1,530 meters above sea level ,this site is characterized by geological formations consisting of sandstone, dark red clay, and solid limestone (ranging in color from yellow or gray to brown), as well as calcareous clay. These formations date back to the Jurassic period, specifically the Upper Jurassic. Climatically, the area falls within a semi-arid zone, featuring vegetation such as the dwarf fan palm (Chamaerops humilis), Quercus ilex, and Tetraclinis articulata well-adapted to arid conditions and rocky soil. These geological characteristics and the specific conditions of the plateau’s formation led to the development of this exokarstic (surface karst) landform, shaped by the gradual subsidence and dissolution of rock caused by the accumulation of precipitation. However, human intervention has altered the site’s appearance; the surface was paved to improve water collection and ensure that the stored water remains available for a longer period. As a component of the region’s natural heritage a geological and geomorphological site of scientific, cultural, socio-economic, and aesthetic value it is essential to protect this site and ensure its sustainability through various forms of valorization by local stakeholders and the resident population. This study aims to highlight the importance of preserving this geological and geomorphological site in the Imouzzer Ida Ou Tanane area, recognizing it as a natural resource and heritage asset that requires protection and development to ensure its long-term viability. Through fieldwork including direct on-site observation—and the analysis of satellite imagery (Landsat), we conclude that the daya historically retained collected precipitation for an extended period throughout the year, despite the inherent variability and irregularity of rainfall. However, human intervention by the local population over the last twenty years has contributed to its degradation and disrupted its natural function."
  },
  {
   "id": "c025",
@@ -475,7 +524,9 @@
    "ALOS PALSAR DEM",
    "Lineament Density Modeling",
    "Rabat- Tiflet Faults Zone"
-  ]
+  ],
+  "page": 58,
+  "abstract": "In the Paleozoic basement of the Northwestern Moroccan Meseta, the Rabat-Tiflet Fault Zone (RTFZ), forming part of the North Mesetian Shear Zone (NMSZ), represents a sutural crustal boundary separating the Mesetian domain to the south from the Caledonian Sehoul Block to the north. Structural characterization of this corridor is hindered by Ceno-Mesozoic cover, subdued topography, and land cover. To overcome these constraints, this study establishes an integrated geospatial modeling workflow based on multi-source remote sensing data: Synthetic Aperture Radar (Sentinel-1A SAR, VH/VV polarization), passive multispectral optical imagery (Landsat VNIR/SWIR bands), and Digital Elevation Models (ALOS PALSAR DEM, 12.5 m resolution). The geospatial processing protocol relies on multidirectional visual photo-interpretation to extract surface morpho-structural lineaments while eliminating anthropogenic noise. Combining directional spectral filtering, Principal Component Analysis (PCA), and multi-azimuth topographic hillshading enhances structural discontinuity detection across the region. The extracted lineaments were compiled within a Geographic Information System (GIS) to compute directional statistical distributions and model spatial lineament length density.Integrated multi-sensor mapping reveals a highly dense fault network. Directional statistical evaluations identify three dominant fault sets: a primary NE–SW to ENE–WSW family aligned with the Variscan shear trend of the NMSZ, a secondary transverse NW–SE to WNW–ESE family dissecting the basement into blocks associated with the Triassic Khemisset Basin, and a subordinate N–S to NNE– SSW set reflecting late-stage tectonic readjustments around the Sidi Bettache Basin (sensu stricto). Lineament density modeling demonstrates major spatial concentration of deformation along the Bou Regreg corridor and axial RTFZ, capturing intense fracturing and tectonic lensing associated with dextral transpressional shearing. In conclusion, combining Sentinel-1A SAR's sensitivity to surface roughness, Landsat's litho-spectral discrimination, and ALOS PALSAR DEM's topographic fidelity minimizes structural mapping subjectivity. This workflow delivers a robust, scalable geospatial tool for basement tectonic modeling, georesource exploration, and environmental land management in complex Paleozoic suture zones."
  },
  {
   "id": "c026",
@@ -495,7 +546,9 @@
    "Recharge processes",
    "Mountain– piedmont aquifer",
    "Semi-arid environments"
-  ]
+  ],
+  "page": 61,
+  "abstract": "Groundwater circulation in semi-arid mountain–piedmont environments is governed by complex interactions between recharge processes, geological structures, and subsurface flow dynamics. Understanding these interactions is essential for improving the conceptualization of aquifer systems and supporting sustainable groundwater resource management. In this context, stable isotopes of water provide valuable natural tracers for investigating groundwater origin, recharge conditions, and potential hydraulic connections between different hydrogeological compartments. This study presents an isotope-based approach to investigating groundwater circulation within a semi- arid mountain–piedmont system. Groundwater samples collected across the study area are characterized using oxygen-18 (δ¹⁸O) and deuterium (δ²H), determined by Cavity Ring-Down Spectroscopy (CRDS). Isotopic compositions are interpreted through an integrated analytical framework combining δ²H–δ¹⁸O relationships, comparisons with Global and Local Meteoric Water Lines (GMWL and LMWL), and deuterium-excess analysis. Particular attention is given to the spatial distribution of isotopic signatures and their potential implications for understanding recharge mechanisms, groundwater flow pathways, and hydrogeological connectivity along the mountain–piedmont transition. The combined interpretation of these indicators provides a framework for distinguishing possible hydrological processes and refining the conceptual understanding of groundwater circulation. This approach highlights the relevance of stable water isotopes as complementary tools for hydrogeological investigations in semi-arid environments, where identifying groundwater circulation mechanisms remains fundamental to effective aquifer management."
  },
  {
   "id": "c027",
@@ -513,7 +566,9 @@
    "Morocco",
    "Invertebrate ichnofaunas",
    "Ichnology"
-  ]
+  ],
+  "page": 70,
+  "abstract": "We present a comprehensive ichnological and sedimentological analysis of Famennian (Late Devonian) deposits from the Tafilalet basins in the eastern Anti-Atlas of Morocco. The Tafilalt Platform represents an innershelf setting within an epicontinental sea and is characterized by condensed successions of predominantly grey and red, cephalopod-rich limestones. Laterally, these deposits grade into shales intercalated with nodular limestones in the shallow Tafilalt Basin. Sedimentation took place on a gently northward-dipping platform surface. Famennian platform deposits reach a thickness of up to 50 m, although they are commonly condensed to only a few metres and may contain stratigraphic hiatuses. Condensation is particularly pronounced in cephalopod-rich limestones deposited in areas that were previously shallow or even emerged, but generally decreases in the late Famennian. Successions along the marginal and southern parts of the Tafilalt Platform record relatively continuous sedimentation, suggesting persistent subtidal conditions. Clastic input is negligible in the central and northern parts of the platform but increases southward, where sediments were derived from older deposits exposed farther south. Famennian marine assemblages are locally highly diverse and include stenohaline organisms, such as echinoderms and cephalopods, alongside a diverse invertebrate and vertebrate ichnofauna. More than 100 trace-fossil specimens from multiple localities within the Famennian deposits of the Tafilalet basins were examined. The traces are preserved as concave and/or convex hypichnial and epichnial structures. The assemblage comprises 15 listed ichnotaxonomic entries, including Arenicolites isp., Asteriacites spp., Crescentichnus antarcticus, Cruziana isp., Diplichnites isp., Diplocraterion isp., Lockeia isp., Oravaichnium isp., Protovirgularia isp., Rusophycus isp., Selenichnites hundalensis, Sinusichnus sinuosus, Thalassinoides paradoxicus, Treptichnus isp., and Undichna britannica. These trace fossils are primarily characteristic of the Skolithos and Cruziana ichnofacies. When considered alongside evidence of oxygenation and bathymetric variations, the ichnoassemblages indicate generally well-oxygenated marine conditions spanning shallow to relatively deeper settings. The depositional environments were influenced by fluctuating hydrodynamic energy, ranging from low- to high-energy conditions, as well as by sea-level fluctuations."
  },
  {
   "id": "c028",
@@ -531,7 +586,9 @@
    "Geotechnical investigations",
    "subsurface characterization",
    "Ouarzazate"
-  ]
+  ],
+  "page": 72,
+  "abstract": "1 Laboratory of Geosciences, Environment and Geomatics (LGEG), Department of Geology, Faculty of Sciences, Ibnou Zohr University, BP 8106 Cité Dakhla, Agadir, Morocco 2 Department of Environmental Engineering, Superior School of Technology of Khenifra, Sultan Moulay Slimane University, Morocco. * Email: hamid.elachgar.71@edu.uiz.ac.ma Ouarzazate, in southeastern Morocco, is built on Mio-Pliocene continental deposits of the Aït Kandoula Formation. Fractured, gypsiferous and overconsolidated reddish clays dominate these deposits and cause recurrent damage to buildings and infrastructure. This study characterizes the subsurface of a site in northern Ouarzazate and tests whether geotechnical parameters can be estimated from resistivity data. Four 2D electrical resistivity tomography (ERT) profiles, each 475 m long with 96 electrodes at 5 m spacing, were acquired with a Wenner-Schlumberger array. They were inverted in RES2DINV and combined into a 3D resistivity model in Voxler. Interpretation was constrained by two 80 m boreholes (BH01, BH02), a 20 m Ménard pressuremeter borehole (SP01) with six laboratory samples, and conductivity measurements on four pore-water samples. Cohesion, friction angle, plasticity index and water content were estimated with the Jusoh and Osman (2017) equations and compared with measurements. Inversions converged (RMS = 2.9–4.5%) and show five electrostratigraphic units. The thickest, between 3 and 25 m depth, is a conductive horizon (< 5 Ω·m, locally < 1 Ω·m) of fractured gypsiferous clays holding saline water (EC = 9.62– 13.50 mS/cm). Archie’s equation gives a bulk resistivity of about 5 Ω·m, consistent with ERT. Below 1 m, the clays are highly plastic (PI up to 69.2%) and active (Ac =1.29–1.43). Pressuremeter ratios (EM/Pl = 20.9–48.4) indicate heavy overconsolidation, with a weak fractured interval at 10.5 m (Cu = 579 kPa). The empirical equations overestimate water content (83 to over 140% predicted, 9–15% measured), underestimate the plasticity of the most plastic clays and return nearly uniform cohesion (≈ 22 kPa) and friction angle (≈ 14°). The upper clays form a hard, highly plastic and active unit with a high swelling risk for shallow foundations. Without local calibration, resistivity-based empirical equations should be limited to qualitative geotechnical zoning in semi-arid settings."
  },
  {
   "id": "c029",
@@ -550,7 +607,9 @@
    "travertine",
    "palaeocascades",
    "torrential rainfall events"
-  ]
+  ],
+  "page": 73,
+  "abstract": "South of Tiout village, the alluvial deposits of Oued Tiout crop out as cliffs along its western bank. Along a 2 km north–south transect, they display a succession of facies ranging from Cambrian carbonates to a limestone megabreccia, followed by a complex conglomeratic unit. The mega-breccia, composed of angular limestone blocks ranging from 10 cm to over 10 m, records gravitational collapses associated with tectonic activity along an E-W fault, with limited transport of the clasts. The conglomeratic complex comprises a carbonate-rich layer interpreted as lacustrine (FT2), overlain by a facies containing volcanic clasts and vacuolar travertine blocks, potentially derived from ancient waterfall deposits (FT3). The overlying facies record a succession of torrential (FT4) and fluvial (FT5) deposits, followed by pedogenic carbonate formations associated with channel incision (FT6). This sedimentary succession documents the geomorphological evolution of Oued Tiout, marked by tectonic collapse of carbonate plateaus, a lacustrine phase, episodes of torrential and fluvial sedimentation, and subsequent incision of the drainage network. This evolution is part of the neotectonic and hydroclimatic development of the Souss Basin, a Neogene–Quaternary depression bordered by the High Atlas and Anti-Atlas Mountains."
  },
  {
   "id": "c030",
@@ -563,12 +622,14 @@
   "title": "ÉVIDENCES MINÉRALISANTES HERCYNIENNES DE L’OUZELLARH ORIENTAL, MAROC : CARTOGRAPHIE ET IDENTIFICATION PAR SIG ET TÉLÉDÉTECTION",
   "authors": "Latifa ABOULKASIM et Abdelfattah ABOULFARAJ.",
   "keywords": [
-   "Hydraulic erosion",
-   "Soil erosion susceptibility",
-   "MIF–GIS approach",
-   "Clay mineralogy",
-   "Amizmiz watershed"
-  ]
+   "Haut Atlas Occidental",
+   "Ouzellarh",
+   "Altération hydrothermale",
+   "Télédétection",
+   "ASTER- Sentinel-2A"
+  ],
+  "page": 75,
+  "abstract": "Le Massif Ancien du Haut Atlas, en particulier le promontoire d’Ouzellarh, renferme d’importantes occurrences polymétalliques et aurifères, contrôlées par de grandes structures tectoniques dont les failles de Tizi n’Test, d’Ourika-Taddart, de Meltsene et de Setti Fatma, mais les travaux antérieurs divergent quant à l’âge et à la genèse des événements hydrothermaux responsables de ces minéralisations. Cette étude vise donc à exploiter la complémentarité des capteurs ASTER et Sentinel-2A pour cartographier l’étendue et l’intensité des altérations hydrothermales (silicatée, ferrique, phyllique et à minéraux hydroxylés), à caractériser les signatures spectrales des assemblages minéraux associés, à les corréler avec les données lithologiques, pétrographiques et géochimiques, et à proposer un modèle géologique précisant la phase minéralisante et l’évolution des fluides. Nous avons associé le traitement d’images satellitaires et analyses de laboratoire : les données Sentinel-2A (haute résolution spatiale) et ASTER (haute résolution spectrale, domaines VNIR, SWIR et TIR) ont été prétraitées avec les logiciels SNAP et ENVI 5.3 (corrections atmosphériques et radiométriques, rééchantillonnage et fusion), puis traitées par composites colorés, rapports de bandes, analyse en composantes principales, fraction de bruit minimale et analyse en composantes indépendantes. Les résultats ont été validés par des campagnes de terrain, l’étude pétrographique de lames minces, la diffraction des rayons X (DRX) et la microscopie électronique à balayage couplée à la spectrométrie à dispersion d’énergie (MEB/EDX). L’altération silicatée est bien discriminée dans les granites de Meltsene et de Timzrit ainsi que dans les gneiss et migmatites de l’Ourika, l’altération ferrique (hématite, goethite) est cartographiée dans les formations cambriennes, le Groupe de Ouarzazate et les turbidites de Saghro, et les minéraux hydroxylés (Al-OH, Mg-OH) sont identifiés dans la granodiorite, le granite de Meltsene et les gneiss. L’étude pétrographique et géochimique confirme des assemblages d’altération à albite, orthose, quartz, biotite, muscovite, actinote, illite et smectite, et révèle des sulfures et oxydes (galène, pyrite, chalcopyrite, hématite) scellant les microfissures et fractures. La corrélation entre cartographie spectrale, données de terrain et analyses attribue la circulation principale des fluides hydrothermaux minéralisants à l’Édiacarien. L’intégration des données multispectrales ASTER et Sentinel-2A aux analyses minéralogiques (DRX, MEB/EDX) s’avère ainsi efficace pour caractériser l’altération hydrothermale en milieu montagneux complexe : elle fournit une cartographie précise des minéraux d’altération, éclaire la genèse des minéralisations édiacariennes du Haut Atlas Occidental et constitue un guide précieux pour la prospection minière régionale."
  },
  {
   "id": "c031",
@@ -586,7 +647,9 @@
    "MIF–GIS approach",
    "Clay mineralogy",
    "Amizmiz watershed"
-  ]
+  ],
+  "page": 76,
+  "abstract": "In the Western High Atlas of Morocco, soil loss caused by hydraulic erosion is a serious environmental issue that has led to the degradation of arable land and the transport of large sediment loads into surface waters, resulting in significant flood damage and reservoir siltation. This study aims to identify areas vulnerable to hydraulic erosion in the Amizmiz watershed to support effective natural resource management. The methodology is based on the multi-influencing factor (MIF) approach combined with remote sensing and Geographic Information System (GIS) data. The resulting erodibility map indicates that areas with low and very low erosion potential represent 13% and 6% of the watershed, respectively, mainly located in the downstream and eastern parts. In contrast, 62% of the basin is classified as moderate risk, while 19% corresponds to high-risk zones, primarily concentrated in the axial and western parts. The model validation using the ROC curve yielded an AUC value of 0.78, indicating a satisfactory predictive performance of the MIF model. Furthermore, the robustness of the model was strongly supported by a mineralogical validation of clay fractions. The results reveal a pronounced dominance of smectite minerals known for their shrink swell behavior in areas identified as highly vulnerable to erosion. Notably, smectite contents exceed 70% in the most friable and highly erodible formations, providing strong evidence of the reliability and physical consistency of the modeled erosion susceptibility zones."
  },
  {
   "id": "c032",
@@ -602,7 +665,9 @@
    "Lineaments",
    "multi-sensor",
    "confusion matrix"
-  ]
+  ],
+  "page": 80,
+  "abstract": "Structural mapping is essential for understanding orogenic kinematics, as it controls fluid circulation and the formation of economically valuable mineral zones. In the Bou Azzer inlier (Anti-Atlas, Morocco), shaped by the Pan-African and Hercynian orogenies, faults and shear zones strongly control Co-Ni-As mineralization, which is structurally hosted along NW-SE and NE-SW trending faults. Accurate mapping of these structures therefore directly supports exploration targeting. This study evaluates and compares three remote sensing datasets—PRISMA 2D, ALOS PALSAR DEM, and ASTER 1T for the automatic extraction of structural lineaments in this complex setting. The methodology combines atmospheric correction, principal component analysis, and directional filtering, followed by automated lineament extraction with the LINE algorithm and validation against regional geological maps and field observations using a confusion-matrix approach in ArcMap 10.8. Rose diagram analysis reveals two dominant orientations, NE-SW and ESE-WNW, consistent with reference maps. Statistical comparison shows that PRISMA achieves the best performance (F1 = 0.62), ahead of ASTER (F1 = 0.51) and ALOS PALSAR DEM (F1 = 0.38). These results demonstrate that hyperspectral data offer a clear advantage for structural lineament mapping and, consequently, for guiding Co-Ni-As exploration in Precambrian inliers."
  },
  {
   "id": "c033",
@@ -620,7 +685,9 @@
    "educational potential",
    "degradation risk",
    "Agadir Ida Ou Tanane"
-  ]
+  ],
+  "page": 89,
+  "abstract": "The coastal and inland geosites of Agadir Ida Ou Tanane provide opportunities for Earth science education, but their use must account for their fragility and exposure to degradation. This study compares the educational potential and degradation risk of 20 geosites to support their sustainable management and to guide educational Planning. A literature review, field observations in 2024–2026 and descriptive site records were combined with a weighted multicriteria assessment based on Brilha (2016) and adapted by Aoulad Sidi Mhend et al. (2023). Educational potential was assessed using twelve criteria and degradation risk using five; both scores are expressed on a four-point Scale. Educational potential scores ranged from 3.15 to 3.80. The Anza dinosaur tracksite, the Paradise Valley anticline and gorges, and Win Timdouine Cave had the highest scores (3.80). Degradation risk ranged from 1.60 to 3.15 and was highest at the Cap Ghir caves (3.15), driven by marine coastal dynamics, wave erosion and cliff instability. At Anza, high educational potential (3.80) coincided with a risk score of 2.90, linked to intense tourist pressure, trampling and rapid urbanisation along the coast. Educational value should be considered alongside site vulnerability. Guided georoutes, visitor awareness and regular monitoring of exposed sites can help reconcile knowledge sharing with geoheritage conservation."
  },
  {
   "id": "c034",
@@ -638,7 +705,9 @@
    "Fuzzy logic",
    "CART and SVM",
    "Ksob Basin"
-  ]
+  ],
+  "page": 28,
+  "abstract": "The study area corresponds to the Ksob Basin, located in the coastal region of central Morocco. This study aims to map groundwater potential (GWP) in a region where groundwater resources play a vital role in water supply. However, low recharge rates and strong spatial and temporal variability make it difficult to identify areas favorable for groundwater occurrence and storage. The methodology combines geological, structural, topographic, hydrological, and hydrogeological data to characterize the factors influencing groundwater potential. These factors were incorporated using the CART (Classification and Regression Tree) and SVM (Support Vector Machine) algorithms. The resulting predictions were then combined using a fuzzy logic approach to produce an integrated groundwater potential map. The CART and SVM models showed good discriminatory performance, with AUC values of 0.90 and 0.89, respectively, based on the validation samples. The integrated map reveals a heterogeneous distribution of groundwater potential, with high to very high potential zones in the Essaouira–Agerd sector and around Neknafa, Iguenaoune, Aïn Zelt, Meskala, and Bizdad. This approach provides a spatial decision-support tool for prioritizing areas for further exploration and supporting groundwater resource management in semi-arid environments."
  },
  {
   "id": "c035",
@@ -656,7 +725,9 @@
    "Extreme Learning Machine",
    "Drâa Basin",
    "GIS"
-  ]
+  ],
+  "page": 29,
+  "abstract": "Groundwater sustains domestic water supply and agriculture in arid regions, where identifying favourable groundwater zones is essential for resource planning. This study compares the Analytic Hierarchy Process (AHP) and Extreme Learning Machine (ELM) for groundwater potential mapping in the Upper–Middle Drâa Basin, southeastern Morocco, covering approximately 23,000 km². The originality of this study lies in comparing AHP and ELM across the basin to identify where expert judgement and borehole discharge data lead to similar or contrasting groundwater potential maps. The AHP approach was implemented within a Geographic Information System using multi-source geospatial information, including Sentinel- 2 imagery and an ASTER digital elevation model, to integrate factors influencing recharge favourability. ELM incorporated sixteen environmental predictors describing topography, hydroclimatic conditions, drainage, geological structures, and land use. A dataset of 1,715 boreholes, with geographic coordinates and pumping-test discharge measurements compiled from the Drâa–Oued Noun Hydraulic Basin Agency for 2015–2024, supported discharge-based groundwater potential classification. ELM was developed using a 70% training and 30% test split. The AHP map identified favourable zones mainly within low-gradient alluvial plains and along principal drainage networks, while surrounding highlands exhibited lower potential. Borehole observations showed discharges ranging from approximately 1.5 L s⁻¹ in peripheral sectors to more than 6 L s⁻¹ in central sectors, supporting this broad spatial pattern. ELM achieved training and test accuracies of 86.5% and 54.9%, respectively, with a test Cohen’s kappa of 0.323, a macro-averaged F1-score of 0.547, and a macro ROC-AUC of 0.711. Soil moisture had the highest relative predictor importance (20.9%), followed by curvature (14.0%), slope (8.9%), and elevation (8.2%). The comparison highlights differences between expert-based recharge favourability and discharge-based groundwater potential predictions. The ELM training–test gap indicates limited generalisation, requiring caution when interpreting its map. A common validation framework is needed to establish the relative predictive performance of the two approaches. These results provide preliminary guidance for further hydrogeological investigation in the basin."
  },
  {
   "id": "c036",
@@ -674,7 +745,9 @@
    "streamflow forecasting",
    "Upper Drâa Basin",
    "arid climate"
-  ]
+  ],
+  "page": 33,
+  "abstract": "Daily hydrological modeling is a major challenge for water-resource management, particularly for streamflow forecasting in arid climates. Artificial intelligence methods offer new perspectives, but their application in the Upper Drâa Basin (UDB), Morocco, remains limited. In this study, we compared seven deep learning approaches (Baseline, Linear, Dense, CNN, RNN, LSTM, and an improved two- layer recurrent LSTM with L2 regularization and dropout) using data from nine stations in the basin. The stations were spatially divided by sites: five for training, two for validation and two which were never seen during the learning phase for the test, in order to assess spatial generalization ability. To evaluate sensitivity to initialization, each model was trained using five random seeds, resulting in 35 training runs. Performance was assessed using RMSE, MAE, NSE, and R². The improved LSTM achieved the best results across all three datasets. On the test set, the mean of its five predictions yielded an RMSE of 0.27, an MAE of 0.13, and an NSE of 0.83, with very low variability across seeds (RMSE = 0.27 ± 0.004). Among the initial architectures, CNN performed best (NSE = 0.77). In contrast, the standard LSTM and RNN were unstable (RMSE = 0.43 ± 0.19 and 0.40 ± 0. 21, respectively). A ranking based on a single training run would have incorrectly identified the standard LSTM as the best model. These results show that repeated training and regularization are essential for obtaining reliable streamflow forecasts in this arid context. Further validation on additional stations and time periods is required."
  },
  {
   "id": "c037",
@@ -695,7 +768,9 @@
    "Random Forest",
    "fouling classification",
    "hybrid modeling"
-  ]
+  ],
+  "page": 35,
+  "abstract": "Reverse osmosis (RO) desalination is a key technology for addressing increasing water scarcity, yet its performance is strongly affected by membrane fouling, which leads to flux decline, higher energy consumption, and reduced membrane lifetime. This study combines a systematic literature review with the construction and analysis of a structured database derived from 72 published studies on machine learning applications for RO membrane fouling prediction. The extracted information was harmonized to investigate relationships among feed water characteristics, fouling mechanisms, operational conditions, membrane performance indicators, and machine learning algorithms. The analysis reveals that fouling is a highly nonlinear phenomenon governed by interactions between water quality, operating conditions, membrane properties, and deposition mechanisms. Artificial Neural Networks (ANN), Random Forest, Support Vector Machines (SVM), Long Short-Term Memory (LSTM), and XGBoost were identified as the most frequently used algorithms. Pressure, flow rate, temperature, conductivity, and pH were the dominant input variables, while permeate flux, salt rejection, transmembrane pressure, and energy consumption were the most common prediction targets. To demonstrate the potential of the compiled dataset, a Random Forest classifier was developed for fouling-type classification. The model achieved an accuracy of 76.21%, a balanced accuracy of 77.15%, and a macro F1-score of 71.89%, confirming the feasibility of multiclass fouling classification using commonly reported operational variables. The study also highlights key limitations of current data-driven approaches, including data dependency, limited interpretability, and poor transferability across operating conditions. These findings suggest that hybrid physics-guided machine learning approaches represent a promising direction for improving the robustness, physical consistency, and explainability of future fouling prediction models."
  },
  {
   "id": "c038",
@@ -713,7 +788,9 @@
    "GIS",
    "Stream sediment geochemistry",
    "Anti- Atlas"
-  ]
+  ],
+  "page": 38,
+  "abstract": "Copper is essential for electrical infrastructure, renewable energy, and modern technologies. The Moroccan Anti-Atlas hosts important copper mineralization, but identifying new targets remains challenging because of its complex geology. Mineral spatial modeling (MSM) helps locate favorable zones and guide exploration while reducing uncertainty and costs. This study is anticipated to model copper mineralization in the Ouarzazate-Tizgui region of the eastern AntiAtlas Mountains of Morocco, using machine learning (ML) models. This study combines stream sediment geochemistry, geological data, Landsat 9 imagery, and variables derived from the digital terrain model (DTM). 1,339 stream sediment samples were classified into 80 copper anomalies and 1,259 background samples. To address class imbalance, an expert-guided dataset of 80 anomalies and 205 background samples was prepared. Five algorithms Random Forest (RF), XGBoost, Support Vector Machine (SVM), K-Nearest Neighbors (KNN), and Logistic Regression (LR) were trained using 21 geological, structural, terrain, and remote sensing predictors and evaluated through five-fold cross-validation. RF and XGBoost provide the most stable predictive results. The maps obtained by the machine learning models indicate that areas of copper potential are located primarily along NE-SW fault corridors, altered volcanic formations, and structures related to intrusions. Such maps can help select areas for mapping and sampling, but predictions in neighboring regions still require geological checks. A weighted ensemble of the five ML models was also used to produce a final copper mineralization map. These findings demonstrate that geological interpretation and advanced GIS-based spatial modeling can be combined to guide copper exploration in the eastern Anti-Atlas."
  },
  {
   "id": "c039",
@@ -731,7 +808,9 @@
    "ERT",
    "Aquifer characterization",
    "Morocco"
-  ]
+  ],
+  "page": 78,
+  "abstract": "Groundwater is under growing pressure in Morocco, and electrical geophysics is widely used for aquifer reconnaissance. This systematic review (PRISMA 2020) traces the shift from one-dimensional vertical electrical soundings (VES) to two-dimensional electrical resistivity tomography (ERT), their combinations with other techniques and their hydrogeological purposes. Methods: Following a rigorous two-database screening protocol (Scopus and Web of Science), 74 peerreviewed studies were retained from an initial pool of 207 records for quantitative and qualitative analysis, combining bibliometric mapping, and geographic information system (GIS)-based spatial assessment. The results reveal two distinct publication periods. From 1988 to 2007, VES was the only electrical technique used. ERT appeared in 2008 and, until 2016, was mostly used alone, mainly for seawater intrusion, leachate contamination, and spring characterization. Since 2017, ERT has been combined with very low frequency (VLF) methods, VES, and other geophysical techniques. In total, 29 studies used VES alone, 19 used ERT alone, 7 used both VES and ERT, and 19 combined them with other techniques. Applications are dominated by aquifer geometry (28 studies), seawater intrusion (20), and aquifer systems (15), whereas hydraulic parameter estimation remains rare. The main hotspots are the Gharb– Mamora (15 studies), Sahel–Doukkala (7), Middle Atlas (4), and Bou Areg (4) regions, whereas the Haouz, Bahira, Essaouira, and Souss areas are less documented. Borehole calibration was used in 69 of the 74 studies (93%). In Morocco, electrical geophysics has moved from 1D soundings to 2D images and multimethod use. It is still mostly a one-time survey of aquifer shape and salinity. Future work should combine machine learning and deep learning with borehole data and repeated surveys to process large resistivity datasets, speed up inversion, and estimate uncertainty, especially in poorly studied regions. This bibliographic synthesis enriches the literature and supports aquifer characterization strategies."
  },
  {
   "id": "c040",
@@ -744,8 +823,15 @@
   "title": "DYNAMIQUE SPATIO-TEMPORELLE DE L'EXPLOITATION DU GYPSE DANS LE COULOIR D'ARGANA (MAROC) : ÉVALUATION GÉOSPATIALE DES IMPACTS GÉOENVIRONNEMENTAUX PAR TÉLÉDÉTECTION ET SIG (2000-2024)",
   "authors": "Tariq JARMOUNI, Mohamed AIT HADDOU et Belkacem KABBACHI.",
   "keywords": [
-   "Fri Cave - Fossil bones - Taxonomie -Photogrammétrie 3D - Safi"
-  ]
+   "Gypse",
+   "dynamique spatio-temporelle",
+   "télédétection",
+   "SIG",
+   "impacts géoenvironnementaux",
+   "couloir d’Argana"
+  ],
+  "page": 82,
+  "abstract": "Cette étude vise à analyser l'évolution de l'exploitation du gypse dans le couloir d'Argana au Maroc sur une période de 24 ans et évaluer ses impacts géo-environnementaux. La démarche s'appuie sur une approche spatio-temporelle combinant la télédétection et SIG. Une base de données a été créée à partir d'une série d'images satellitaires : ASTER, Landsat 7 ETM+ (2000), Landsat 8 OLI (2017) et Sentinel- 2A (2024), ces images utilisant pour une cartographie minéralogique des formations gypseuses et un suivi des changements d'occupation du sol fondé sur une classification supervisée des indices spectraux (NDVI, BSI, MNDWI). Les changements ont été quantifiés par les taux de transformation globale (Tg) et d'évolution annuelle (Tc) selon la méthode de la FAO. Les résultats révèlent une progression spatiale significative des zones d'extraction et des sols nus, dont les superficies respectives ont atteint 0,07 % et 2,76 % de la zone d'étude en 2024. Inversement, une régression notable des forêts dégradées (ramenées à 89,07 % de la surface totale) et des surfaces en eau (0,12 %) a été enregistrée. La robustesse de ces classifications est confirmée par des indices de validation élevés (Kappa > 0,86). La matrice de transition corrobore ces observations en mettant en évidence la conversion directe de formations végétales en zones d'exploitation. In fine, cette dynamique extractive à proximité des sites d’exploitation engendre des impacts géo-environnementaux critiques : dégradation pédologique, fragmentation des habitats, altération topographique et exacerbation des risques naturels, tels que les glissements de terrain."
  },
  {
   "id": "c041",
@@ -763,7 +849,9 @@
    "multitemporal analysis",
    "Google Earth Engine",
    "Middle Atlas"
-  ]
+  ],
+  "page": 30,
+  "abstract": "This study proposes a multitemporal approach to investigate potential hydrothermal alteration in the Moroccan Middle Atlas using Sentinel-2 imagery and Google Earth Engine. The objective is to assess the persistence of surface spectral anomalies and examine their spatial relationships with lithological units and geological structures. The proposed workflow combines Sentinel-2 surface reflectance imagery acquired during comparable dry-season periods over several years. Cloud, shadow, water, and vegetation masking will precede seasonal composite generation. Spectral band ratios will be evaluated to identify responses potentially associated with iron oxides and hydroxyl-bearing materials. Anomaly recurrence will be assessed across seasons, accounting for valid observation coverage and sensitivity to selection thresholds. Comparison with geological maps will support the interpretation of persistent anomalies and the selection of areas for field investigation. The analysis will produce seasonal anomaly maps, a map of temporal persistence, and a spatial comparison with the geological framework. These outputs will allow assessment of whether multitemporal selection reduces dependence on individual acquisition periods and identify recurrent targets for investigating potential alteration. The comparison will also examine how candidate zones vary with lithology and proximity to mapped structures. The proposed study will evaluate the usefulness of multitemporal Sentinel-2 observations for preliminary hydrothermal alteration mapping. Interpretation will account for possible contributions from unaltered lithologies, weathering, and surface cover. Candidate zones will provide a basis for targeted field observations and mineralogical analyses needed to establish the nature and origin of the spectral anomalies."
  },
  {
   "id": "c042",
@@ -781,7 +869,9 @@
    "Morocco",
    "Drought",
    "GWQI"
-  ]
+  ],
+  "page": 62,
+  "abstract": "The economic development of the Doukkala Plain, Moroccan semi-arid region, is mainly based on agriculture requires an increasingly important mobilization of water resources. These resources, known by their overexploitation, are related to the expansion of anthropic activities and the persistence of the years of drought. This study aims to evaluate the hydrogeological, chemical, and physical quality of the Doukkala Plaine aquifer. The pH, electrical conductivity, and temperature of groundwater were measured in situ for 132 water points during May 2017. These samples were analyzed for their major elements. The hydrochemical analysis reveals the dominance of sodium and potassium chloride, potassium sulfate, sodium sulfate, calcium chloride, and calcium magnesite sulfate facies. It also shows that the electrical conductivity, nitrate content, and total hardness of the groundwater exceeded 1500 µS/cm, 50 mg/L, and 150 mg/L (standards recommended by the World Health Organization), respectively, indicating its undrinkable water. More than 80% of the samples are also doubtful to unsuitable for irrigation according to the American Salinity Diagram of Wilcox and Riverside. The groundwater is saline and characterized by very high hardness and Groundwater quality index (GWQI) (GWQI values range from 40.97 to 418.47, the poor-quality category 100<GWQI< 200 is the majority), particularly in the center and downstream of the plain areas with evaporite-rich bedrock in which the groundwater is contaminated by wastewater, septic tank and fertilizer discharges."
  },
  {
   "id": "c043",
@@ -800,7 +890,9 @@
    "Landslides",
    "Geomorphology",
    "Al Hoceima"
-  ]
+  ],
+  "page": 71,
+  "abstract": "Geographic information systems (GIS) play an important role in visualizing geological, hydrological, and geotechnical data as thematic layers that are easy to analyze and interpret at the local or regional scale. Based on multi-source data, this study defines the hydro-geotechnical hazards affecting the coastal slopes of Al Hoceima (northern Morocco). The site is characterized by weathered schists of the Internal Rif, overlain by clays and silts of low to medium plasticity, whose physico-mechanical parameters vary with depth and location. By combining these characteristics with morphological and hydrological data, we assess the degree of soil erodibility and identify unstable zones in each sector of the cliff, in order to provide a geotechnical zoning useful for future urbanization projects and the construction of engineering structures."
  },
  {
   "id": "c044",
@@ -818,7 +910,9 @@
    "backscatter change detection",
    "slope threshold",
    "Akka subwatershed"
-  ]
+  ],
+  "page": 77,
+  "abstract": "Flash floods are considered one of the main hazards occurring in dryland ecosystems because heavy rainfall can lead to quick flooding. Creating the appropriate flood inventories is difficult, especially in cases where there is little ground data available. This study discusses the development of new framework for creating the flood inventory based on Sentinel-1 SAR images using Google Earth Engine (GEE). The impact of slope constraints on the spatial extent of the resulting flood masks was assessed. The study was conducted for the Akka sub-watershed located in southwest Morocco after the flash flood that occurred in September 2024. For both of two observation periods (pre-flood period: 20 August – 7 September 2024; during-flood period: 8–23 September 2024) three Sentinel-1 VV images were processed and analyzed. Median composites were created and smoothed using a 30-meter focal median filter. Flood-prone areas were delineated with the help of a backscatter difference threshold (ΔVV >1.5 dB). Three slope constraints (S<5° (S5), S<10° (S10), and S< 20° (S20)) were applied. The resulting flood masks were evaluated against 38 reference flood polygons manually digitized in Google Earth Pro based on field observations and interpretation of flood-affected areas. Mean polygon-level reference flood coverage increased from 16.43% for S5 to 19.80% for S10 and 20.67% for S20. Pixel-level reference flood coverage increased from 2 1.04% for S5 to 24.52% for S10 and 24.71% for S20. Among the three tested slope scenarios, S 20 achieved the highest reference flood coverage at both evaluation levels. However, its improvement over S 10 was marginal, corresponding to only one additional detected reference pixel (0.19 percentage points). These findings demonstrate that slope constraints influence the spatial coverage of Sentinel-1-derived flood masks and highlight the importance of evaluating alternative thresholds against independently prepared reference flood data."
  },
  {
   "id": "c045",
@@ -836,7 +930,9 @@
    "Gamma-Ray Spectrometric",
    "High Atlas",
    "Morocco"
-  ]
+  ],
+  "page": 81,
+  "abstract": "The Eocene Tamazert (Tamazeght) alkaline-carbonatite complex is an elliptical intrusive structure, elongated SW–NE, located along the northern margin of the central High Atlas of Morocco. It consists of pyroxenites and a gabbroic-to-monzonitic-syenitic series, later intruded by carbonatite, lamprophyre, phonolite-trachyte, and foid-bearing pegmatite dykes. Although its surface geology is relatively well characterized, the complex's magnetic and radiometric responses remain unknown. To address this, high-resolution aeromagnetic data were processed and enhanced using a multi-filter approach, including the total horizontal derivative and improved logistic function. Simultaneously, gamma-ray spectrometric data were processed to produce mono-element concentration maps (K, eTh, eU), the F-parameter, and ternary RGB composites. Integration of the results with existing geological maps permitted lithological discrimination and delineation of radioelement-enriched zones. The magnetic data reveal a set of ENE to NE–SW lineaments that align with regional fault systems, and define four elongate, NE-trending, high-amplitude magnetic bodies within the Tamazert complex. The radiometric data highlight a prominent NE-trending corridor enriched in eU and eTh, spatially coincident with syenite, foid-syenite, malignite, monzonite, and carbonatitic breccia, lithologies known to host REE and Nb mineralization. These signatures also sharply define the contact between the complex and the surrounding lowradioactivity country rocks and highlight the principal exploration targets. The ENE to NE-trending magnetic and radiometric signatures, combined with the sigmoidal geometry of the complex, points to emplacement within a pull-apart basin structurally controlled by the reactivation of deep-seated sinistral strike-slip faults. The strongest radiometric anomalies occur near Tafraout and Issali Igban, supporting a high potential for primary U–Th–REE mineralization. Overall, this combined magnetic and radiometric characterization refines the understanding of the subsurface structure of the Tamazert complex and identifies U- and Th-enriched zones that requires a detailed follow-up by ground investigation."
  },
  {
   "id": "c046",
@@ -854,7 +950,9 @@
    "Temperature",
    "High Atlas",
    "Validation"
-  ]
+  ],
+  "page": 90,
+  "abstract": "Gridded climate datasets are increasingly used in mountain hydrology and climate-impact studies, yet their reliability can vary considerably in complex terrain. This study evaluates five gridded products— ERA5-Land, TerraClimate, CHIRPS, CHIRTS, and PERSIANN CCS-CDR—for precipitation and temperature over the Rheraya and Ourika catchments in Morocco’s High Atlas. The assessment uses nine ground-station records located from 925 to above 2,600 m a.s.l.: five for precipitation (2000–2020) and four for temperature (2007–2012). Products are compared at daily, monthly, and annual timescales, except TerraClimate, which is not available at daily resolution and is therefore tested at monthly and annual scales only. Performance is quantified using the correlation coefficient, root mean square error (RMSE), mean absolute error (MAE), and bias. ERA5-Land shows the strongest overall agreement for temperature, with correlation coefficients ranging from 0.92 to 0.99 and annual RMSE of 2.3–4.7 °C; its daily precipitation RMSE is 2.1–4.8 mm. TerraClimate also performs well for temperature, with monthly biases below 2 °C, and for monthly precipitation (correlation coefficients of 0.55–0.77). However, substantial precipitation biases are found in some products: CHIRPS overestimates precipitation by as much as 110%, whereas PERSIANN CCS-CDR underestimates it by up to 34%. CHIRTS exhibits notable temperature biases, particularly at high elevations. Overall, product performance generally declines with elevation, highlighting the difficulty of representing mountain climate variability. These results demonstrate that gridded datasets should be validated locally and, where necessary, bias-corrected before being used in hydrological modelling, water-resource management, or climate-impact assessments in the High Atlas."
  },
  {
   "id": "c047",
@@ -872,7 +970,9 @@
    "magnetic lineaments",
    "Afouzar",
    "Anti-Atlas"
-  ]
+  ],
+  "page": 91,
+  "abstract": "Located along the eastern margin of the Tagragra de Tata inlier in the western Anti-Atlas of Morocco, the Afouzar area exposes a Paleoproterozoic basement overlain by Neoproterozoic and Paleozoic formations. Its complex structural setting and metallogenic potential motivate further investigation of subsurface structures. This study aims to characterize the deep structural framework from aeromagnetic data and assess its relevance to mineral exploration. Residual magnetic anomaly data were reduced to the pole (RTP), and Tilt Angle (TA) filtering was applied to enhance magnetic discontinuities and delineate lineaments. The TA method was also used to estimate magnetic-source depths; these estimates are considered first-order approximations. The TA interpretation highlights major magnetic discontinuities that are consistent with lithological contacts, faults, and deep-seated structural boundaries. Estimated source depths range approximately from 0.4 to 2 km. Shallow sources (<0.4 km) are widespread, whereas deeper sources (> 1.2 km) are more localized, revealing vertical heterogeneity in the magnetized basement. Together, these results support an interpretation of a structurally heterogeneous and compartmentalized basement in Afouzar, within a region shaped by successive tectonic events. The mapped discontinuities provide regional structural constraints that may help prioritize areas for future mineral exploration and direct further geological and geophysical investigations. However, the magnetic interpretation alone does not confirm the presence of mineralization."
  },
  {
   "id": "c048",
@@ -890,7 +990,9 @@
    "Climate variability",
    "Hydrograph recession",
    "Chiker Polje"
-  ]
+  ],
+  "page": 79,
+  "abstract": "Karst aquifers constitute strategic freshwater resources in semi-arid regions, where their functioning is closely linked to climatic conditions and recharge processes. Their dual-porosity structure, characterized by highly transmissive conduits and a fissured matrix responsible for groundwater storage and delayed release, results in complex and highly variable hydrological responses. In a context marked by recurrent droughts and irregular precipitation, understanding their hydrodynamic functioning is essential for the sustainable management of groundwater resources. Located southwest of Taza in the Moroccan Middle Atlas, the Chiker Polje is an endorheic karst depression developed in Liassic carbonate formations. This hydrogeological unit is considered an important recharge area of the Ras El Ma karst system. However, the processes governing its hydrological response and its sensitivity to climatic fluctuations remain insufficiently characterized. This study adopts an integrated approach based on the analysis of the catchment's physiographic characteristics, precipitation records and long-term discharge data from the Ras El Ma spring. Particular attention is given to discharge variability, rainfall–discharge relationships, recession dynamics and the response time of the system. The integration of topographic, geological and hydrographic data within a GIS environment provides a spatial and structural framework for interpreting hydrological observations. Furthermore, a comparative analysis of dry and wet hydrological years is undertaken to assess the system's sensitivity to climatic variability and recurrent drought conditions. This approach aims to provide a better understanding of the hydrological response of the karst system to climatic forcing, highlight the interactions between rapid flow and groundwater storage, and characterize its sensitivity to hydroclimatic variability. The findings are expected to contribute to a better understanding of karst aquifer functioning in semi-arid environments and provide a scientific basis for the sustainable management of groundwater resources."
  },
  {
   "id": "c049",
@@ -912,7 +1014,9 @@
    "Semi-arid environments",
    "Errachidia",
    "Morocco"
-  ]
+  ],
+  "page": 56,
+  "abstract": "Geological heritage preserves evidence of Earth's evolution but faces increasing threats from natural processes and human activities, particularly in semi-arid environments. Assessing geosite degradation remains challenging due to conceptual overlaps between fragility, sensitivity, vulnerability, and risk. This research aims to develop an integrated assessment framework for identifying and evaluating the main factors contributing to geosite degradation in the semi-arid region of Errachidia, southeastern Morocco. The proposed approach considers the combined influence of intrinsic geological characteristics, environmental conditions, anthropogenic disturbances, tourism-related pressures, and existing protection measures. Particular attention is given to the interaction between natural degradation processes, including flash floods, wind erosion, thermal weathering, desertification, and sediment remobilization, and human-induced disturbances such as quarrying, unauthorized fossil collection, increasing visitor pressure, waste accumulation, and urban expansion. The methodological framework combines systematic field surveys, Geographic Information Systems (GIS), expert-based assessments, and a multicriteria scoring system. Its application to thirteen geosites identified along a regional geotourism itinerary includes the case of Jbel Aferdou, which illustrates the coexistence of natural and anthropogenic degradation pressures, particularly weathering, waste accumulation, and increasing urbanization. This case provides an opportunity to examine how multiple degradation factors interact and potentially threaten geological heritage values. The assessment of the thirteen geosites provides a basis for evaluating their relative vulnerability, identifying major degradation factors, and establishing conservation priorities. Ultimately, this integrated framework seeks to support effective conservation strategies, monitoring programmes, and sustainable geotourism development in semi-arid landscapes, while offering methodological insights applicable to other regions facing comparable environmental and management challenges."
  },
  {
   "id": "c050",
@@ -925,12 +1029,14 @@
   "title": "TRACES FOSSILES D’INVERTÉBRÉES DU JURASSIQUE MOYEN DANS LE DISTRICT D’IMILCHIL, HAUT ATLAS CENTRAL, MAROC : IMPLICATIONS PALÉOENVIRONNEMENTALES",
   "authors": "Hicham ASSAFAR, Omar AIT HADDOU, Abdelkbir HMINNA, Mohammed FERGOUGUI, Tariq ZOUHEIR, Abdelouahed LAGNAOUI et Hafid SABER",
   "keywords": [
-   "Thermal springs",
-   "South Rifian Ridges",
-   "Hydrogeochemistry",
-   "Structural control",
-   "Stable isotopes"
-  ]
+   "Haut Atlas central",
+   "Imilchil",
+   "invertébrés",
+   "ichnofacies",
+   "paléoenvironnement"
+  ],
+  "page": 40,
+  "abstract": "Les séries sédimentaires du Jurassique moyen du district d’Imilchil (Haut-Atlas central, Maroc) présentent un intérêt ichnologique majeur pour la compréhension des écosystèmes anciens et de leur évolution. Alors que les études antérieures se sont concentrées principalement sur l'ichnofaune vertébrée, celle de l'ichnofaune invertébrée demeurent peu documentées. Une étude récente a mis en évidence une diversité de structures biogéniques dans les formations d’Imilchil et d’Isli, offrant de nouvelles perspectives pour la reconstitution des paléoenvironnement. L’assemblage ichnologique comprend notament les ichnogenres : Asteriacites, Cruziana, Diplocraterion, Kauphichnium, Palaeophycus, Planolites, Protovirgularia, Rhizocorallium, Selenichnites, et Thalassinoides. L’analyse associée aux caractéristiques sédimentologiques, permet d’explorer les interactions entre les organismes et leur substrat, ainsi que les conditions environnementales ayant influencé leur distribution et leur préservation. La formation d’Imilchil, caractérisée par des sédiments de transition marine-continentale, s’est déposée dans un environnement côtier régressif, relativement chaud et à faible énergie, au sein d’une mer ouverte peu profonde. Cet environnement est attesté par l’ichnofaciès Cruziana, caractérisé par des galeries d’habitation horizontales et verticales. En revanche, la formation d’Isli, composée de couches rouges continentales, reflète un environnement continental à faible énergie avec des conditions subaériennes saisonnières, comme l’indique la présence de l’ichnofaciès de Scoyenia. Ces résultats enrichissent considérablement nos connaissances sur l'ichnofaune des invertébrés du Jurassique dans la région d'Imilchil et fournissent des informations précieuses sur les environnements de sédimentation des formations d'Imilchil et d'Isli."
  },
  {
   "id": "c051",
@@ -948,7 +1054,9 @@
    "Groundwater",
    "Structural lineaments",
    "Ouled Bou Sbaa Basin Morocco"
-  ]
+  ],
+  "page": 46,
+  "abstract": "Water scarcity in the semi-arid regions of Morocco underscores the need for a better understanding of aquifer systems and their hydrogeological functioning. In this context, geophysical methods provide valuable tools for groundwater exploration, particularly in areas where hydrogeological information remains limited due to the rareness of borehole data. This study focuses on the Ouled Bou Sbaa Basin, located in the Chichaoua region of central Morocco, with the objective of identifying the geological structures controlling aquifer geometry, groundwater recharge, flow, and storage. To achieve this objective, a multidisciplinary approach integrating remote sensing, gravity data, and transient electromagnetic (TEM) soundings was adopted. Landsat imagery was exploited to map lithological units and structural lineaments, gravity data were used to investigate the deep architecture of the basin, and TEM soundings provided resistivity-depth models of the shallow subsurface. The results reveal two dominant tectonic trends (NE–SW and NW–SE), which control the structural framework of the basin and influence groundwater circulation. Lineament analysis derived from Landsat imagery indicates that zones of high fault and fracture density coincide with carbonate formations, identifying favorable areas for groundwater recharge. Negative gravity anomalies are interpreted as sediment-filled depressions that constitute potential groundwater storage zones, whereas positive anomalies correspond to anticlinal structures where aquifer units outcrop, thereby delineating preferential recharge areas. The TEM data enabled the construction of subsurface resistivity models to depths of approximately 300 m, revealing tectonic deformation characterized by slight folding and normal faulting. The resistivity distribution further allowed the identification of potential aquifer horizons and the characterization of their thickness and lateral continuity. Finally, a synthesis map integrating the results obtained from the different datasets was produced. This map provides new insights into the structural and hydrogeological framework of the Ouled Bou Sbaa Basin and constitutes a useful document for future groundwater exploration and sustainable water resource management in this semi-arid region."
  },
  {
   "id": "c052",
@@ -967,7 +1075,9 @@
    "Maximum likelihood",
    "Support vector machine",
    "Ifni inlier"
-  ]
+  ],
+  "page": 54,
+  "abstract": "The Ifni inlier, at the western end of the Anti-Atlas, exposes a Palaeoproterozoic basement, Neoproterozoic quartzitic sandstones, volcano-sedimentary series and granitoids, and a carbonate cover. The inlier remains poorly studied structurally and metallogenically, and no lithological map based on remote sensing is available for it. The present study investigates the potential of ASTER (2002) and Landsat 8 OLI (2017) imagery for distinguishing the main lithological units exposed in the Ifni inlier. Practically, after atmospheric correction, the collected images were enhanced using colour composites selected with the Optimum Index Factor (OIF), principal component analysis (PCA) and the Minimum Noise Fraction (MNF) transform. Maximum likelihood (MLC) and support vector machine (SVM) supervised classifications were then applied. Training samples were selected with reference to the existing geological map and field observations. Classification performance was evaluated using confusion matrices and the Kappa coefficient. As results, PCA and MNF colour composites enhance the spectral contrasts between the main lithological units and guided the definition of training classes. The supervised classification results show a satisfactory correspondence with the main geological units. For the OLI-based MLC classification, class accuracies range from 71 to 91%. The main limitations arise from surficial formations, such as Quaternary deposits and granitic arenas, which derive from the underlying rocks and reduce spectral contrasts, and from mixed pixels at the 30 m scale. As conclusion, ASTER and OLI play complementary roles: ASTER SWIR bands target hydroxyl and carbonate bearing units, while OLI ensures a consistent and recent spectral coverage. The resulting lithological map represents a useful reference for further investigations of hydrothermal alteration, structural features and mineral exploration within the Ifni inlier."
  },
  {
   "id": "c053",
@@ -986,7 +1096,9 @@
    "Lithostratigraphy",
    "Continental rifting",
    "CAMP basalts"
-  ]
+  ],
+  "page": 55,
+  "abstract": "The southern flank of the Central High Atlas (Morocco) provides an exceptional exposure of the Permian–Triassic lithostratigraphy of North Africa, preserving a well-developed continental succession that records the early stages of Mesozoic rifting and associated tectono-sedimentary dynamics. Detailed geological mapping enables subdivision of this succession into three major lithostratigraphic groups – Tanoumri, Timenkar, and Rhojdama–each characterized by distinct lithological features, significant lateral and vertical facies variations, and separated by angular or erosional unconformities.The Tanoumri Group (Permian) unconformably overlies the Paleozoic basement and is dominated by coarse-grained polymictic conglomerates and cross-bedded sandstones, interpreted as deposits of high-energy alluvial fan to braided river systems. It comprises two formations: the basal Tamsammat Formation (T1), composed mainly of conglomerates, and the overlying Iminigou Formation (T2), consisting of sandy– silty deposits with interbedded fluvial channels and paleosol horizons.The overlying Timenkar Group (Lower to Middle Triassic) marks a transition toward more extensive fluvio-lacustrine environments. It includes three formations: the basal Issfoula Formation (T3), representing braided fluvial deposits; the Timalizène Formation (T4), a thick unit of reddish siltstones and fine sandstones displaying desiccation cracks, ripple marks, plant remains, and both invertebrate and vertebrate trace fossils; and the upper Oukaimden Formation (T5), composed of bioturbated sandy–silty deposits with sparse conglomeratic channels.The Rhojdama Group (Upper Triassic) reflects a shift to low-energy continental environments under increasingly arid conditions. It consists of the Tafilalt Formation (T6), dominated by fluvial sandstones; the Abadou Formation (T7), characterized by cyclic alternations of reddish siltstones and fine-grained sandstones; and the Ait Aadel Formation (T8), enriched in evaporites (notably gypsum) and iron–manganese oxides, indicative of ephemeral lacustrine to sabkha environments. The Permian–Triassic succession is overlain by up to 150 m of tholeiitic basalt flows attributed to the Central Atlantic Magmatic Province (CAMP), marking a major volcanic phase associated with the initial breakup of Pangea. Overall, this lithostratigraphic framework records a progressive environmental evolution from proximal high-energy alluvial systems to distal floodplain and ephemeral lacustrine settings, culminating in widespread volcanic activity. It therefore constitutes a key archive for reconstructing the tectonic, sedimentological, and paleoclimatic evolution of the region during the Permian–Triassic transition."
  },
  {
   "id": "c054",
@@ -1002,7 +1114,9 @@
    "Hydrothermal deposit",
    "Mn mineralisation",
    "Tizi-n-Isdid deposit"
-  ]
+  ],
+  "page": 59,
+  "abstract": "The Tizi-n-Isdid manganese deposit, located between the Central Anti-Atlas and the Ounein High Atlas in Morocco, represents a significant occurrence of stratiform manganese mineralization within the Cambrian succession of the Ouarzazate Manganese Field. This study aims to constrain the geological setting and genetic evolution of this mineralization through an integrated investigation of its geological framework, mineralogy, and geochemistry. The mineralization is hosted by reddish-brown claystones of the Tabia Member, at the base of the Taroudant Group and immediately beneath the Tamjout dolostones. The stratigraphic framework and available geochronological constraints place the mineralization within an age interval of approximately 541–529 Ma, spanning the transition between the terminal Ediacaran and the Early Cambrian. The mineralization extends for approximately 6 km along a north–south trend and occurs as stratiform to lenticular ore bodies ranging in thickness from a few centimetres to approximately 3 m. Three main ore facies are recognized: massive (F1), banded (F2), and brecciated (F3), with the banded facies being the most widespread. The ore mineral assemblage is dominated by braunite, accompanied by piemontite, hollandite-group minerals, neltnerite, pyrolusite, jacobsite, rhodochrosite, and kutnohorite. The gangue consists mainly of claystone fragments, calcite, and quartz, with minor amounts of barite. Fe distribution relative to Mn varies systematically among the different mineralization facies. The massive facies (F1) exhibits higher Mn/Fe ratios and corresponds to relatively Mn-rich, high-purity ore, indicating limited incorporation of Fe from the iron-rich claystone host rocks. In contrast, the banded and brecciated facies (F2 and F3) contain higher proportions of host-rock-derived material, resulting in comparatively lower Mn/Fe ratios. The mineralogical and geochemical characteristics indicate that the Tizi-n-Isdid mineralization formed through synsedimentary hydrothermal processes. Trace-element distributions and Mn/Fe relationships are consistent with a SEDEX-type exhalative system in which Mn-rich hydrothermal fluids interacted with a shallow-marine sedimentary environment. Mineralization was likely controlled by extensional faults that acted as conduits for hydrothermal fluid circulation, whereas a direct volcanic contribution is not required to explain the observed geochemical characteristics. The fluids may have resulted from mixing between magmatic-hydrothermal and meteoric components, with part of the Mn supplied through fluid–basement interaction and leaching of the underlying basement rocks. Post-depositional processes were relatively limited, although they induced mineralogical transformations and recrystallization of Mn-bearing phases. Overall, the geological, mineralogical, and geochemical evidence supports a SEDEX-type hydrothermal model for the formation of the stratiform manganese mineralization at Tizi-n-Isdid. This model highlights the role of synsedimentary hydrothermal fluid circulation, extensional structures, and fluid– sediment interaction in controlling Mn accumulation. It also provides a regional framework for understanding comparable stratiform manganese deposits within the Ouarzazate Manganese Field."
  },
  {
   "id": "c055",
@@ -1015,13 +1129,14 @@
   "title": "ICHNOLOGIE ET SEDIMENTOLOGIE DE LA FORMATION DE TILOUGGUIT (BAJOCIEN SUPERIEUR–BATHONIEN INFERIEUR) A MSEMRIR, HAUT ATLAS CENTRAL, MAROC : RESULTATS PRELIMINAIRES",
   "authors": "Mohamed AROUCH, Omar AIT HADDOU Abdelkbir HMINNA, Abdelouahed LAGNAOUI, Tariq ZOUHEIR et Hicham ASSAFAR.",
   "keywords": [
-   "Hyperspectral remote sensing",
-   "Geomatics",
-   "PRISMA",
-   "Hydrothermal alteration",
-   "Tizert",
-   "Morocco"
-  ]
+   "Mesmrir",
+   "Formation de Tilougguit",
+   "Ichnologie",
+   "Bajocien supérieur–bathonien inférieur",
+   "Haut Atlas Central"
+  ],
+  "page": 64,
+  "abstract": "Dans le Haut Atlas central marocain, les recherches ichnologiques ont principalement porté sur les formations continentales (les couches rouges), tandis que les séries marines et de transition restent peu documentées. Dans le synclinal de Msemrir, les études antérieures ont essentiellement signalé des traces fossiles dans la Formation de Guettioua. La présente étude vise à caractériser l’ichnofaune de la Formation de Tilougguit (Bajocien supérieur–Bathonien inférieur), constituée principalement de calcaires marneux, de calcaires gréseux à la base et de niveaux gréseux au sommet, localement associés à des conglomérats. L’assemblage ichnologique comprend les ichnotaxons suivants : cf. Carmelopodus untermannorum Hamipes, Helminthoidichnites, Hexapodichnus, Kauphichnium, Merostomichnites, Monocraterion, Lockeia, et Sinusichnus. Ces traces fossiles sont localement associées à des structures sédimentaires d’origine microbienne, à des fentes de dessiccation et à des rides de courant. La diversité de cet assemblage ichnologique met en évidence une ichnodiversité encore peu documentée dans la région et témoigne de la diversité des environnements de dépôt, depuis les milieux marins peu profonds, notamment subtidaux, jusqu’aux milieux de transition entre les domaines marin et continental. Ces résultats enrichissent les connaissances sur l’ichnologie du Jurassique moyen marocain et contribuent à affiner les interprétations paléoenvironnementales de la Formation de Tilougguit."
  },
  {
   "id": "c056",
@@ -1040,7 +1155,9 @@
    "lithostratigraphy",
    "fluvial sedimentation",
    "palaeoenvironmental evolution"
-  ]
+  ],
+  "page": 66,
+  "abstract": "The Triassic deposits of the Central High Atlas (Morocco) provide valuable records of continental sedimentation within an intra-montane rift setting, offering insights into fluvial depositional systems, facies distribution and variability, and the tectonic and climatic controls on sediment accumulation. In the Amezri area (Toundoute region), the Triassic succession is characterized by predominantly siliciclastic sedimentation, mainly represented by fluvial deposits that locally record the development of alluvial-plain and evaporitic environments. Detailed geological mapping has enabled the subdivision of this succession into two main lithostratigraphic groups: The Timenkar Group and the Rhojdama Group. The Timenkar Group rests unconformably on the Palaeozoic basement and is represented exclusively by the Oukeimden Formation (150–210 m), whereas the Issfoula and Timalizène formations are absent, indicating a significant stratigraphic gap compared with the more complete Triassic successions documented in adjacent areas. The Oukeimden Formation consists mainly of red siltstones and fine- to medium-grained sandstones arranged in coarsening-upward sequences. It exhibits a variety of sedimentary structures, including horizontal lamination, trough and planar cross-bedding, current ripples, desiccation cracks and erosional scours. The occurrence of invertebrate trace fossils and fossilized wood provides additional evidence of biological activity within these depositional environments. The Rhojdama Group is widely exposed in the Toundoute area and comprises three formations: Abadou (21–25 m), Tafilalt (50–60 m) and Aït Aadel (approximately 60 m). The Abadou Formation is dominated by fluvial sandstones with intercalated channelized conglomeratic and microconglomeratic deposits. The Tafilalt Formation consists of cyclic alternations of reddishbrown siltstones and fine- grained sandstones, locally displaying current ripples. The Aït Aadel Formation is characterized by alternating cycles of pinkish siltstones and fine-grained sandstones, with intercalations of microconglomerates and gypsum-bearing layers. The succession is capped by several basaltic lava flows attributed to the Late Triassic_Early Jurassic. Overall, the Amezri succession records a palaeoenvironmental evolution from predominantly fluvial siliciclastic sedimentation towards increasingly arid conditions, reflected by the development of evaporitic deposits, followed by a Late Triassic_Early Jurassic basaltic volcanic episode. The absence of the Issfoula and Timalizène formations further highlights the stratigraphic incompleteness and local variability of Triassic sedimentation in the Central High Atlas."
  },
  {
   "id": "c057",
@@ -1058,7 +1175,9 @@
    "Lineaments",
    "Hydrothermal alteration",
    "Saghro - Eastern Anti-Atlas"
-  ]
+  ],
+  "page": 67,
+  "abstract": "To characterize the structural control of polymetallic mineralization in northeastern Saghro, an integrated approach combining remote sensing, lineament analysis, and field structural observations was implemented. The interpretation of satellite imagery enabled the identification of the main hydrothermal alteration zones and the mapping of the structural lineament network. Statistical analysis of their orientations led to the creation of a rose diagram characterizing the principal sets of discontinuities at a regional scale. These findings were cross-checked with field structural measurements—notably the orientations of fractures, faults, and other tectonic structures—synthesized into a field rose diagram. Comparing the two datasets helps refine the dominant structural orientations and strengthens the interpretation of the regional tectonic framework. The spatial overlay of hydrothermal alteration zones with major structural corridors highlights a close relationship between fracturing and the distribution of alteration. Overall, the results suggest that major tectonic structures acted as preferential pathways for hydrothermal fluid circulation, thereby playing a key role in controlling the localization of polymetallic mineralization. This integrated approach provides a better constraint on the role of fracturing in fluid migration and the emplacement of mineralization in the northeastern Saghro massif."
  },
  {
   "id": "c058",
@@ -1072,7 +1191,9 @@
   "authors": "Youssef BEN DAOUD, Othmane BOUALLA and Belkacem KABBACHI.",
   "keywords": [
    "Fri Cave - Fossil bones - Taxonomie -Photogrammétrie 3D - Safi"
-  ]
+  ],
+  "page": 83,
+  "abstract": "The Fri Cave, located in the Mouissat Plateau within the Moroccan Coastal Meseta, approximately 50 km southeast of Safi, is part of an extensive gypsum karst system developed in Upper Jurassic calcareous and gypsiferous rocks. The site is of major palaeontological interest for understanding Quaternary mammal faunas in Morocco. The fossil bone assemblage discovered in this cave raises several questions concerning its taxonomic identification, state of preservation, and the diversity of mammals that inhabited the region during the Quaternary. This study focuses on the taxonomic analysis of the fossil bone assemblage collected from the cave, as well as on its three-dimensional documentation through photogrammetry. The main objectives are to characterise the faunal diversity represented in the assemblage, to identify the taxa present on the basis of anatomical, dental and craniometric criteria, and to assess the contribution of photogrammetry to the study, virtual conservation and future taphonomic analysis of the material. The taxonomic study enabled the identification of six mammal families: Canidae, Hyaenidae, Suidae, Bovidae, Camelidae and Equidae. Anatomical, dental and craniometric comparisons led to the identification of several taxa, including Canis lupus familiaris, Hyaena hyaena, Sus scrofa, Bos taurus, Camelus dromedarius, Camelus thomasi and Equus asinus. The analysis of dental characters, particularly the morphology and arrangement of cusps, proved particularly useful for distinguishing between families and refining the taxonomic affinities of the specimens. A mandibular fragment displaying particularly pronounced pachyostosis was also tentatively assigned to Camelus thomasi, a species known from the Pleistocene of Morocco and characterised by marked thickening of the mandible. Photogrammetry enabled the production of three-dimensional models of the bones from series of photographs. This approach provides a tool for the virtual conservation of fossil material, facilitates its sharing among researchers, and allows a more detailed examination of wear marks and morphological features that are difficult to observe with the naked eye. These digital models may also support future taphonomic analyses aimed at identifying the agents responsible for the accumulation of the bones within the cave. In addition, they provide a reproducible documentary basis for future comparative studies. These preliminary results contribute to a better understanding of the diversity of mammals that inhabited the Mouissat region during the Quaternary and highlight the palaeontological importance of the Fri Cave for research in Morocco. They also demonstrate the complementarity between traditional taxonomic approaches and digital tools in the study, conservation and valorisation of palaeontological heritage."
  },
  {
   "id": "c059",
@@ -1085,36 +1206,15 @@
   "title": "CONTRIBUTION À L’ÉTUDE GÉOLOGIQUE ET STRUCTURALE DE LA PROSPECTION CUPRIFÈRE DE JBEL LAASSEL OUEST (BOUTONNIÈRE DE BOU-AZZER EL GRAARA, ANTI-ATLAS CENTRAL, MAROC)",
   "authors": "Mohamed OULHAJ, Amal EL ARBAOUI, Samira ADIL, Hassan ADMOU, El Mostafa MOUGUINA, Safouane ADMOU, Abdelhak KARFAL et Lhou MAACHA.",
   "keywords": [
-   "Quaternary",
-   "Agadir-Essaouira Basin",
-   "marine terraces",
-   "palaeoshorelines",
-   "chronostratigraphy. References: [1] El-Gharbaoui",
-   "A. et al",
-   "1994. Datation de deux niveaux marins sur la côte du Haut Atlas atlantique à 275 000 ans et à 120 000 ans. Cahiers de Géographie du Québec",
-   "38(104)",
-   "241–247. https://doi.org/10.7202/022449ar [2] Balescu",
-   "S. et al",
-   "2017. Pleistocene high sea level stands in the Agadir area: Review of available chronological data. L'Anthropologie",
-   "121(1-2)",
-   "102-111. https://doi.org/10.1016/j.anthro.2017.03.010 [3] Weisrock",
-   "A.L",
-   "2003. About the dating of Upper-Pleistocene fluvial deposits in the arid zone of Morocco: comparative data of radiocarbon",
-   "optic stimulation luminescence and uranium/thorium methods. Comptes Rendus Géoscience",
-   "335(3)",
-   "277-278.10. https://doi.org/1016/S1631-0713(03)00048-8 [4] Gamez",
-   "P",
-   "Weisrock",
-   "A",
-   "1978. La Grotte de Tiguert : un exemple de spéléogénèse littorale au quaternaire récent dans l'Atlas Atlantique Marocain. Méditerranée",
-   "32(1-2)",
-   "57-69. https://doi.org/10.3406/medit.1978.1770 [5] El-Baghdady",
-   "H. et al",
-   "2016. Quaternary of the Oued Tamri (Western High Atlas",
-   "Morocco): Environmental significance of facies and geodynamic implications of sedimentary sequences. Proceedings of the Geologists' Association",
-   "137(3)",
-   "101185. https://doi.org/10.1016/j.pgeola.2026.101185"
-  ]
+   "Anti-Atlas central",
+   "boutonnière de Bou-Azzer El Graara",
+   "Jbel Laassel Ouest",
+   "Cuivre",
+   "contrôle structural",
+   "minéralisation hydrothermale"
+  ],
+  "page": 84,
+  "abstract": "La zone d’étude se situe dans la boutonnière précambrienne de Bou-Azzer El Graara, dans l’Anti-Atlas central, au Maroc. Elle concerne l’indice cuprifère de Jbel Laassel Ouest, localisé à environ 277 km au Nord-Est du district minier de Bleïda, connu pour ses nombreuses occurrences de cuivre. Sur le plan géologique, la zone étudiée appartient à la couverture volcano-sédimentaire du Cambrien inférieur, communément désignée sous le nom de couverture adoudounienne. Celle-ci comprend deux ensembles lithostratigraphiques : (i) le groupe de Taroudant, représenté par des grès inférieurs ; (ii) le groupe de Tata, constitué principalement de calcaires. Ces formations sont affectées par une déformation cassante intense, matérialisée par des failles, des fractures, des filonnets et des diaclases, probablement liée aux tectoniques hercynienne et alpine. La minéralisation cuprifère de l’indice ouest de Jbel Laassel se présente sous forme de carbonates de cuivre, notamment la malachite, et de sulfures tels que la chalcopyrite, la chalcocite, la bornite et la pyrite. Elle est encaissée dans les carbonates, en particulier les dolomies noires, ainsi que dans les siltites verdâtres. Les observations macroscopiques et microscopiques des structures minéralisées mettent en évidence deux types de minéralisation : une minéralisation disséminée dans les formations encaissantes, la plus abondante, et une minéralisation fissurale, associée à un réseau de fractures, de fissures et de veines. La répartition des minéralisations montre une concentration préférentielle dans une brèche tectonique située au nord d’une faille de direction NE-SW, tandis que leur abondance diminue vers le sud. Ces observations soulignent le rôle majeur des structures cassantes dans la localisation de la minéralisation. La géométrie des veines et veinules anastomosées suggère une possible mise en place épigénétique liée à des circulations hydrothermales, hypothèse qui reste à préciser par des études minéralogiques et géochimiques complémentaires."
  },
  {
   "id": "c060",
@@ -1127,10 +1227,13 @@
   "title": "ÉTUDE DE L'INSTABILITÉ DES TERRAINS ROCHEUX DANS LES EXCAVATIONS SOUTERRAINES DE LAMINE DE BOU-AZZER: APPROCHE GÉOLOGIQUE ET GÉOTECHNIQUE",
   "authors": "Khadija BEN HADDAD, Abderrahmane WANAIM et Anas DRIOUCH.",
   "keywords": [
-   "Instabilité des terrains rocheux",
-   "Excavations souterraines",
-   "Bou-Azzer",
-   "Géotechnique"
-  ]
+   "Bou Azzer",
+   "serpentinite",
+   "stabilité",
+   "géomécanique",
+   "soutènement minier"
+  ],
+  "page": 92,
+  "abstract": "La stabilité des excavations souterraines est un enjeu primordial pour la sécurité du personnel et la pérennité des exploitations minières. Ce travail s'inscrit dans le cadre de l'évaluation géomécanique des instabilités observées au niveau de la mine de Bou Azzer Est (Puits 6). L'objectif principal de cette étude est d'identifier les mécanismes responsables des dégradations du massif rocheux et de proposer des solutions de soutènement ainsi que des séquences d'exploitation optimisées, adaptées aux conditions géologiques et géotechniques locales. L'approche adoptée repose sur des investigations géologiques et structurales, des levés géomécaniques de terrain, une caractérisation pétrographique des principales lithologies, ainsi que sur l'application des classifications géomécaniques RMR, Q-System et GSI. En complément, des modélisations numériques bidimensionnelles par éléments finis (logiciel RS 2) ont été menées pour évaluer la redistribution des contraintes, les déplacements induits et l'évolution des facteurs de sécurité sous différentes variantes de remblayage. Les analyses démontrent que les serpentinites constituent les formations les plus sensibles aux instabilités en raison de leur forte fracturation, de leur altération et de leurs faibles caractéristiques mécaniques, entraînant des ruptures par cisaillement, des chutes de blocs et des phénomènes de convergence. Les simulations numériques mettent également en évidence l'efficacité du remblai cimenté, qui améliore significativement la stabilité des ouvrages en réduisant les concentrations de contraintes. L'optimisation conjointe des systèmes de soutènement et des séquences d'extraction par chambres remblayées permet de garantir la stabilité à long terme des chantiers d'abattage à Bou Azzer Est tout en sécurisant les opérations minières."
  }
 ]
