@@ -34,7 +34,11 @@ body.video #ctl,body.video #ui,body.video #hint{display:none}body.video #cap,bod
 #card,#q{-webkit-user-select:text;user-select:text}
 #card{position:fixed;z-index:6;background:rgba(10,24,41,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 14px 50px #000a;display:none;overflow:auto}
 @media(min-width:760px){#card{right:18px;top:74px;width:380px;max-height:calc(100vh - 150px)}}
-@media(max-width:759px){#card{left:8px;right:8px;bottom:8px;max-height:58vh}}
+@media(max-width:759px){#card{left:8px;right:8px;bottom:8px;height:50vh;padding-top:26px;padding-bottom:0;transition:height .25s ease;overflow:hidden;flex-direction:column}#card.drag{transition:none}
+  #cardb{flex:1;min-height:0;overflow:auto;padding-bottom:16px}#x{z-index:3}
+  #grab{position:absolute;left:0;right:0;top:0;height:30px;display:flex;justify-content:center;align-items:center;cursor:grab;touch-action:none;z-index:2}
+  #grab span{width:44px;height:5px;border-radius:3px;background:#ffffff55}.prog span{display:none}}
+@media(min-width:760px){#grab{display:none}}
 #card .tag{display:inline-flex;gap:7px;align-items:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 #card .tag i{width:9px;height:9px;border-radius:50%}
 #card h2{font-family:"Fraunces",Georgia,serif;font-size:18px;line-height:1.25;margin:.5em 0 .5em;font-weight:600}
@@ -57,9 +61,9 @@ body.explore #hint{opacity:1}
 <div id="ui">
   <div class="brand">CIG 2026<small>Constellation scientifique</small></div>
   <input id="q" type="search" placeholder="Rechercher un auteur, un mot-clé, un lieu…" autocomplete="off">
-  <span id="legend"></span><a class="chip" href="programme.html" style="text-decoration:none">☰ Programme</a>
+  <span id="legend"></span><a class="chip prog" href="programme.html" style="text-decoration:none" aria-label="Programme">☰ <span>Programme</span></a>
 </div>
-<div id="card"><button id="x" aria-label="Fermer">×</button><div id="cardb"></div></div>
+<div id="card"><div id="grab" aria-label="Faire glisser la fiche"><span></span></div><button id="x" aria-label="Fermer">×</button><div id="cardb"></div></div>
 <div id="hint">Touchez une étoile : vous verrez qui présente quoi, où et quand — et les trois travaux les plus proches.</div>
 <div id="ctl"><button id="bReplay">↺ Revoir l'ouverture</button><button id="bFs">⛶ Plein écran</button></div>
 <script>
@@ -92,12 +96,13 @@ const EDGES=[];const seen=new Set();
 NEI.forEach((l,i)=>l.forEach(j=>{const k=Math.min(i,j)+'-'+Math.max(i,j);if(!seen.has(k)&&SIM[i][j]>0.06){seen.add(k);EDGES.push([i,j,SIM[i][j]])}}));
 
 /* ---------- layout (seeded, recomputed on resize) ---------- */
-let P=[],PD=[],ST=[],K=0,Kt=0;
+let P=[],PD=[],ST=[],K=0,Kt=0,LB=null,CH=0;
 function rng(s){return()=>(s=(s*1664525+1013904223)>>>0)/4294967296}
 function layout(){
   const R=rng(7),pad=Math.min(W,H)*0.08,top=W<760?215:100,bot=W<760?H*0.36:H*0.15;
   const x0=pad,x1=W-pad,y0=top+30,y1=H-bot;
   const portrait=W<H*0.9,A=portrait?{IA:[.28,.08],FA:[.5,.86],EM:[.74,.34]}:{IA:[.16,.18],FA:[.5,.84],EM:[.84,.18]};
+  LB={x0,x1,y0,y1};
   const anc=k=>[x0+(x1-x0)*A[k][0],y0+(y1-y0)*A[k][1]];
   P=TALKS.map((t,i)=>{const a=anc(t.axis);return{x:a[0]+(R()-.5)*60,y:a[1]+(R()-.5)*60,vx:0,vy:0}});
   const dmin=Math.max(15,Math.min(W,H)*.04);
@@ -140,7 +145,11 @@ function draw(){
   cx.setTransform(DPR,0,0,DPR,0,0);
   const g=cx.createRadialGradient(W*.5,H*.35,0,W*.5,H*.35,Math.max(W,H)*.8);g.addColorStop(0,'#0e2540');g.addColorStop(1,'#050d18');cx.fillStyle=g;cx.fillRect(0,0,W,H);
   K+=(Kt-K)*0.14;if(Math.abs(Kt-K)<.002)K=Kt;
-  {const pad=Math.min(W,H)*0.08,R1=W-pad,R2=W-440,sx=(R2-pad)/(R1-pad);PD=P.map(p=>({x:mix(p.x,pad+(p.x-pad)*sx,K),y:p.y}))}
+  // fiche ouverte : la constellation se resserre dans l'espace libre (à gauche sur ordinateur, au-dessus sur mobile)
+  {const b=LB||{x0:0,x1:W,y0:0,y1:H};let tx0=b.x0,tx1=b.x1,ty0=b.y0,ty1=b.y1;
+   if(W>=760)tx1=W-440;else{ty0=Math.min(b.y0,175);ty1=Math.max(ty0+120,H-CH-22)}
+   const sx=(tx1-tx0)/(b.x1-b.x0),sy=(ty1-ty0)/(b.y1-b.y0);
+   PD=P.map(p=>({x:mix(p.x,tx0+(p.x-b.x0)*sx,K),y:mix(p.y,ty0+(p.y-b.y0)*sy,K)}))}
   const t=tNow;
   // strata
   const bandAlpha=1-clamp((t-T.morph[0]-1500)/6500);
@@ -164,7 +173,7 @@ function draw(){
   if(lAl>0){cx.textAlign='center';['IA','FA','EM'].forEach(k=>{if(!axOn[k])return;const ids=TALKS.map((x,i)=>i).filter(i=>TALKS[i].axis===k);
     const mx=ids.reduce((s,i)=>s+PD[i].x,0)/ids.length,my=Math.min(...ids.map(i=>PD[i].y))-26;
     cx.fillStyle=AX[k].c;cx.globalAlpha=lAl*.95;cx.font=`600 ${W<600?11:14}px "IBM Plex Sans",system-ui,sans-serif`;
-    const lab=AX[k].n.toUpperCase();cx.fillText(lab+'  ·  '+ids.length,mx,my);cx.globalAlpha=1})}
+    const lab=W<760?{IA:'IA',FA:'FONDAMENTALES',EM:'EMPLOI'}[k]:AX[k].n.toUpperCase();cx.fillText(lab+'  ·  '+ids.length,mx,my);cx.globalAlpha=1})}
   // stars
   const tw=t/500;
   for(let i=0;i<N;i++){const s=ST[i],p=PD[i],ts=T.morph[0]+i*130,q=ease(clamp((t-ts)/3200));
@@ -207,19 +216,28 @@ function cap1(s){return s.toLowerCase().replace(/(^|[\s(\-–:])(\p{L})/gu,(m,a,
 const ACR=new Set('AI IA GIS AHP EPM ERT VES PRISMA EMIT ASTER OLI SAR DEM MOMEPY CAMP MIF MN SW NE A5 II 2D 1D 3D UAV GEOAI AIRQ+ LANDSAT'.split(' '));
 const SMALL=new Set('of the and in on at to for from with by a an de la le les du des et au aux par sur dans en un une as or'.split(' '));
 function sentence(s){let first=true;return s.replace(/[\p{L}\p{N}+δ¹⁸²]+/gu,(w,off)=>{const u=w.toUpperCase();let r;if(/['’]/.test(s[off-1]||'')&&!ACR.has(u))r=w.toLowerCase();else if(ACR.has(u)||/\d/.test(w)&&w.length<4)r=u==='GEOAI'?'GeoAI':u==='LANDSAT'?'Landsat':u==='AIRQ+'?'AirQ+':u;else if(!first&&SMALL.has(w.toLowerCase()))r=w.toLowerCase();else r=w.charAt(0)+w.slice(1).toLowerCase();first=false;return r})}
-function show(i,fromHash){sel=i;Kt=W>=760?1:0;const t=TALKS[i],a=AX[t.axis];
+function show(i,fromHash){sel=i;Kt=1;const t=TALKS[i],a=AX[t.axis];
   $('#cardb').innerHTML=`<div class="tag"><i style="background:${a.c}"></i>${a.n} · ${t.type==='poster'?'Poster':'Communication orale'}</div>
   <h2>${sentence(t.title)}</h2><div class="au">${t.authors.replace(/\.$/,'')}</div>
   <div class="when">${when(t)}</div>
   ${t.keywords.length?`<div class="kw">${t.keywords.map(k=>`<span>${k}</span>`).join('')}</div>`:''}
   <a class="nb" style="text-decoration:none;text-align:center;margin-top:12px" href="programme.html#${t.id}">📄 Résumé et programme →</a><h3>Travaux proches — à rencontrer</h3>
   ${NEI[i].map(j=>{const u=TALKS[j];return`<button class="nb" data-i="${j}">${sentence(short(u))}<small>${u.authors.split(/,| and | et /)[0]} · ${u.type==='poster'?'Poster':DAYS[u.day]+' '+u.time.split('-')[0]+' · '+u.room}</small></button>`}).join('')}`;
-  $('#card').style.display='block';$('#card').scrollTop=0;
+  $('#card').style.display=W<760?'flex':'block';$('#card').scrollTop=0;$('#cardb').scrollTop=0;if(W<760&&!$('#card').style.height)$('#card').style.height=Math.round(H*.5)+'px';CH=$('#card').offsetHeight;
   history.replaceState(null,'','#'+t.id);
 }
-function hide(){sel=-1;Kt=0;$('#card').style.display='none';history.replaceState(null,'',location.pathname+location.search)}
+function hide(){sel=-1;Kt=0;if(W<760)$('#card').style.height='';$('#card').style.display='none';history.replaceState(null,'',location.pathname+location.search)}
 $('#cardb').addEventListener('click',e=>{const b=e.target.closest('.nb');if(b)show(+b.dataset.i)});
 $('#x').onclick=hide;
+(()=>{const card=$('#card'),g=$('#grab');let y0=0,h0=0,drag=false,moved=false;
+ const stops=()=>[118,Math.round(H*.5),Math.round(H*.86)];
+ const setH=h=>{card.style.height=h+'px';CH=h};
+ g.addEventListener('pointerdown',e=>{drag=true;moved=false;y0=e.clientY;h0=card.offsetHeight;card.classList.add('drag');g.setPointerCapture(e.pointerId)});
+ g.addEventListener('pointermove',e=>{if(!drag)return;const dy=e.clientY-y0;if(Math.abs(dy)>4)moved=true;setH(Math.max(90,Math.min(H*.9,h0-dy)))});
+ const end=e=>{if(!drag)return;drag=false;card.classList.remove('drag');const h=card.offsetHeight,s=stops();
+   let tgt;if(!moved){tgt=h<s[1]-10?s[1]:s[0]}else{if(h<s[0]-14){hide();return}tgt=s.reduce((a,b)=>Math.abs(b-h)<Math.abs(a-h)?b:a)}
+   setH(tgt)};
+ g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end)})();
 
 /* ---------- input ---------- */
 function pick(x,y){let b=-1,bd=Infinity;for(let i=0;i<N;i++){if(!on(i))continue;const d=Math.hypot(PD[i].x-x,PD[i].y-y);if(d<bd){bd=d;b=i}}return bd<(W<760?26:18)?b:-1}
