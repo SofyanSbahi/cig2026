@@ -142,7 +142,7 @@ function hexRgb(h){h=h.replace('#','');return[parseInt(h.slice(0,2),16),parseInt
 function mixc(a,b,t){const A=hexRgb(a),B=hexRgb(b);return`rgb(${A.map((v,i)=>Math.round(mix(v,B[i],t))).join(',')})`}
 function setCap(i){if(i===capIdx)return;capIdx=i;const el=$('#cap');el.style.opacity=0;setTimeout(()=>{const c=CAPS[i];el.innerHTML=c.h?`<div class="k">${c.k}</div>${c.h}`:'';el.style.opacity=c.h?1:0},explore?0:450)}
 function figs(){const o=TALKS.filter(t=>t.type==='oral').length,p=TALKS.length-o;
-  $('#figs').innerHTML=`<div><strong>${o}</strong><span>orales</span></div><div><strong>${p}</strong><span>posters</span></div><div><strong>6</strong><span>plénières</span></div><div><strong>3</strong><span>axes</span></div>`}
+  $('#figs').innerHTML=`<div><strong>${o}</strong><span>orales</span></div><div><strong>${p}</strong><span>posters</span></div><div><strong>7</strong><span>plénières</span></div><div><strong>3</strong><span>axes</span></div>`}
 figs();
 
 /* ---------- state ---------- */
