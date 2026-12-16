@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Constellation du CIG 2026 — De la roche à la donnée</title>
+<link rel="stylesheet" href="media/fonts.css">
 <meta name="description" content="Chaque communication du CIG 2026 est une étoile. Explorez les travaux, leurs voisins scientifiques, l'heure et la salle.">
 <style>
 :root{--bg:#07121f;--ink:#eef3f8;--mute:#8da2b8;--ia:#5ad1ff;--fa:#f0a35e;--em:#a6e57f;--line:rgba(255,255,255,.14)}
@@ -55,7 +56,17 @@ body.video #ctl,body.video #ui,body.video #hint{display:none}body.video #cap,bod
 #tip .r{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:4px;display:flex;gap:6px;align-items:center}
 #tip .r i{width:8px;height:8px;border-radius:50%}
 #tip .tt{font-weight:600;color:#fff}#tip .w{color:#a9bccf;margin-top:4px}#tip .kc{color:#e9d9a6;margin-top:5px}#tip .go{margin-top:6px;color:#7fc8f0;font-weight:600}
-body.video #tip{display:none}
+body.video:not(.loop) #tip{display:none}body.loop #tip{transition:none;zoom:1.55}
+.ar{font-family:"Noto Sans Arabic",sans-serif;font-weight:600}
+#endcard{position:fixed;inset:0;z-index:8;display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:radial-gradient(ellipse at center,rgba(7,18,31,.72),rgba(5,13,24,.94));opacity:0;text-align:center}
+body.video:not(.loop) #endcard{display:flex}
+#endcard .big{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:96px;line-height:1;color:#fff;letter-spacing:.01em}
+#endcard .sub{font-size:26px;color:#dbe6f1}#endcard .meta{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:#f0a35e}
+#endcard .band{margin-top:14px;background:#fff;border-radius:22px;padding:22px 40px;display:flex;gap:46px;align-items:center;box-shadow:0 20px 60px #0008}
+#endcard .band img{height:118px;width:auto;display:block}#endcard .band img.w{height:96px}
+#endcard .org{font-size:16px;color:#a9bccf;max-width:1100px;line-height:1.5}
+#qr{position:fixed;right:48px;bottom:48px;z-index:8;display:none;align-items:center;gap:18px;background:#fff;border-radius:18px;padding:16px 22px 16px 16px;color:#0b2239;box-shadow:0 14px 50px #000a}
+body.loop #qr{display:flex}#qr img{width:170px;height:170px;display:block}#qr b{display:block;font-size:24px;font-family:"Fraunces",Georgia,serif}#qr span{font-size:16px;line-height:1.5;color:#40566c}
 @media(max-width:759px){#tip{max-width:235px;font-size:11.5px;padding:8px 10px}#tip .r{font-size:9.5px}}
 #hint{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;font-size:12px;color:var(--mute);opacity:0;transition:opacity .8s;pointer-events:none;text-align:center;width:90%}
 body.explore #hint{opacity:1}
@@ -65,6 +76,11 @@ body.explore #hint{opacity:1}
 <canvas id="c"></canvas>
 <div id="cap"></div>
 <div id="figs"></div><div id="fade"></div>
+<div id="endcard"><div class="meta">Agadir · 18–20 décembre 2026 · Format hybride</div><div class="big">CIG 2026</div>
+<div class="sub">Congrès International sur les Géosciences — Les Sciences de la Terre à l’ère de l’Intelligence Artificielle</div>
+<div class="band"><img src="media/logos/universite-ibnou-zohr.jpg" class="w" alt="Université Ibnou Zohr"><img src="media/logos/faculte-sciences-agadir.jpg" class="w" alt="Faculté des Sciences d'Agadir"><img src="media/logos/laboratoire-geg.png" alt="Laboratoire GEG"><img src="media/logos/aos-safi.jpg" alt="Association Océan de Spéléologie Safi"><img src="media/logos/cnrst.png" alt="CNRST"></div>
+<div class="org">Organisé par le Laboratoire Géosciences, Environnement et Géomatique (GEG), Faculté des Sciences, Université Ibnou Zohr, en collaboration avec l’Association Océan de Spéléologie de Safi (AOS)</div></div>
+<div id="qr"><img src="media/qr-programme.svg" alt="QR code du programme"><div><b>Programme & résumés</b><span>Program & abstracts<br><span class="ar">البرنامج والملخصات</span></span></div></div>
 <div id="ui">
   <div class="brand">CIG 2026<small>Constellation scientifique</small></div>
   <input id="q" type="search" placeholder="Rechercher un auteur, un mot-clé, un lieu…" autocomplete="off">
@@ -83,7 +99,7 @@ const MODE={'In-Person':'en présentiel','online':'en ligne','Hybride':'hybride'
 const $=s=>document.querySelector(s);
 const cv=$('#c'),cx=cv.getContext('2d');
 const params=new URLSearchParams(location.search);
-const VIDEO=params.has('video');if(VIDEO)document.body.classList.add('video');
+const LOOP=params.has('loop'),VIDEO=params.has('video')||LOOP;if(VIDEO)document.body.classList.add('video');if(LOOP)document.body.classList.add('loop');
 let W=0,H=0,DPR=1;
 
 /* ---------- similarity ---------- */
@@ -133,7 +149,7 @@ const CAPS=[
  {t:6500,k:'Les Sciences de la Terre',h:'<span class="t">Des strates, des millions d’années,<br>une mémoire à lire.</span>'},
  {t:13000,k:'À l’ère de l’intelligence artificielle',h:'<span class="t">…à la <b>donnée</b>.</span><div class="s">Chaque couche devient un point. Chaque point, une communication.</div>'},
  {t:24500,k:'Nouveaux horizons et intégration des connaissances',h:'<span class="t">Des travaux qui se répondent.</span><div class="s">Les liens sont calculés à partir des mots-clés des résumés.</div>'},
- {t:32500,k:'Trois axes, une communauté',h:'<span class="t">Bienvenue au CIG 2026.</span><div class="s">Hybride · Faculté des Sciences · Université Ibnou Zohr · Agadir</div>'},
+ {t:32500,k:'Trois axes, une communauté',h:'<span class="t">Bienvenue · Welcome · <span class="ar">مرحبا</span></span><div class="s">CIG 2026 · Hybride · Faculté des Sciences · Université Ibnou Zohr · Agadir</div>'},
  {t:44000,k:'',h:''}
 ];
 let tNow=0,playing=true,last=0,capIdx=-1,explore=false;
@@ -157,7 +173,7 @@ function draw(){
    if(W>=760)tx1=W-440;else{ty0=Math.min(b.y0,175);ty1=Math.max(ty0+120,H-CH-22)}
    const sx=(tx1-tx0)/(b.x1-b.x0),sy=(ty1-ty0)/(b.y1-b.y0);
    PD=P.map(p=>({x:mix(p.x,tx0+(p.x-b.x0)*sx,K),y:mix(p.y,ty0+(p.y-b.y0)*sy,K)}))}
-  const t=tNow;
+  const LDUR=48000,t=LOOP?40000:tNow;
   // strata
   const bandAlpha=1-clamp((t-T.morph[0]-1500)/6500);
   if(bandAlpha>0){const n=BAND.length,top=H*.30,bh=(H*.70)/n;
@@ -186,7 +202,7 @@ function draw(){
     cx.fillStyle=AX[k].c;cx.globalAlpha=lAl*.95;cx.font=`600 ${W<600?11:14}px "IBM Plex Sans",system-ui,sans-serif`;
     const lab=W<760?{IA:'IA',FA:'FONDAMENTALES',EM:'EMPLOI'}[k]:AX[k].n.toUpperCase();cx.fillText(lab+'  ·  '+ids.length,mx,my);cx.globalAlpha=1})}
   // stars
-  const tw=t/500;
+  const tw=LOOP?(tNow/LDUR)*Math.PI*2*8:t/500;
   for(let i=0;i<N;i++){const s=ST[i],p=PD[i],ts=T.morph[0]+i*130,q=ease(clamp((t-ts)/3200));
     const col=AX[TALKS[i].axis].c;
     let x,y;if(q<=0){x=s.x;y=s.y}else{const mx=(s.x+p.x)/2,my=Math.min(s.y,p.y)-90*Math.sin(Math.PI*q);
@@ -204,17 +220,35 @@ function draw(){
     if(isel||nb){cx.strokeStyle='#fff';cx.lineWidth=isel?2:1.2;cx.beginPath();cx.arc(x,y,r+5,0,7);cx.stroke()}
     cx.globalAlpha=1}
   // captions & figures
+  if(LOOP){loopOverlay(tNow);return}
   if(VIDEO){videoOverlay(t);return}
   if(!explore){let ci=0;CAPS.forEach((c,k)=>{if(t>=c.t)ci=k});setCap(ci);$('#figs').style.opacity=(t>T.clusters[0]+1500&&t<T.end)?1:0}
   if(!explore&&t>=T.end){enterExplore()}
 }
 // Mode vidéo : sous-titres et fondus calculés image par image (capture déterministe)
-const VDUR=48000;
+const VDUR=LOOP?48000:54000,ENDC=44500;
 function videoOverlay(t){let ci=0;CAPS.forEach((c,k)=>{if(t>=c.t&&c.h)ci=k});const c=CAPS[ci],nx=CAPS.slice(ci+1).find(x=>x.h);
   const el=$('#cap');if(capIdx!==ci){capIdx=ci;el.innerHTML=`<div class="k">${c.k}</div>${c.h}`}
-  let o=clamp((t-c.t-250)/900);if(nx)o*=clamp((nx.t-t)/450);el.style.opacity=o;
-  $('#figs').style.opacity=clamp((t-T.clusters[0]-1500)/1000);
-  $('#fade').style.opacity=clamp((t-(VDUR-1600))/1500)}
+  const out=1-clamp((t-ENDC+600)/700);
+  let o=clamp((t-c.t-250)/900);if(nx)o*=clamp((nx.t-t)/450);el.style.opacity=o*out;
+  $('#figs').style.opacity=clamp((t-T.clusters[0]-1500)/1000)*out;
+  $('#endcard').style.opacity=ease(clamp((t-ENDC)/1500));
+  $('#fade').style.opacity=1-clamp(t/1200)}
+// Mode boucle (écran d'accueil) : une communication mise en avant toutes les 6 s, sous-titres FR/EN/AR, QR du programme
+const SPOT=(()=>{const by=k=>TALKS.map((t,i)=>i).filter(i=>TALKS[i].axis===k&&TALKS[i].type==='oral'),po=TALKS.map((t,i)=>i).filter(i=>TALKS[i].type==='poster');
+  const ev=(a,n)=>Array.from({length:n},(_,k)=>a[Math.floor((k+.5)*a.length/n)]);const ia=ev(by('IA'),2),fa=ev(by('FA'),2),em=ev(by('EM'),2),p=ev(po,2);
+  return[ia[0],fa[0],em[0],p[0],ia[1],fa[1],em[1],p[1]]})();
+const LCAPS=[['Bienvenue','<span class="t">Bienvenue au CIG 2026</span><div class="s">Congrès International sur les Géosciences · Agadir · 18–20 décembre 2026</div>'],
+ ['Welcome','<span class="t">Welcome to ICG 2026</span><div class="s">International Congress on Geosciences · Agadir · December 18–20, 2026</div>'],
+ ['CIG 2026','<div dir="rtl" style="text-align:left"><span class="t ar">مرحبا بكم</span><div class="s ar" style="font-weight:400">المؤتمر الدولي لعلوم الأرض · أكادير · 18–20 دجنبر 2026</div></div>'],
+ ['Chaque étoile est une communication','<span class="t">60 communications, 3 axes</span><div class="s">Scannez le QR code : programme, résumés et constellation sur votre téléphone</div>']];
+function loopOverlay(t){const L=48000;t=((t%L)+L)%L;
+  const ci=Math.floor(t/12000)%4,loc=t%12000,el=$('#cap');
+  if(capIdx!==ci){capIdx=ci;el.innerHTML=`<div class="k">${LCAPS[ci][0]}</div>${LCAPS[ci][1]}`}
+  el.style.opacity=clamp((loc-200)/800)*clamp((12000-loc)/600);
+  const k=Math.floor(t/6000)%8,lt=t%6000;sel=SPOT[k];tipI=SPOT[k];placeTip();
+  $('#tip').style.opacity=clamp((lt-300)/500)*clamp((6000-lt)/400);
+  $('#figs').style.opacity=0;$('#fade').style.opacity=0}
 let tipI=-1,tipShown=-1,lastPT='mouse';
 const TOUCH=matchMedia('(hover:none)').matches;
 function common(a,b){const A=TALKS[a].keywords.map(k=>[norm(k),k]),B=new Set(TALKS[b].keywords.map(norm));
@@ -228,7 +262,7 @@ function tipHTML(i){const t=TALKS[i],a=AX[t.axis],rank=sel>=0?NEI[sel].indexOf(i
   const w=t.type==='poster'?'Poster · session posters':`${DAYS[t.day]} · ${t.time.split('-')[0]} · ${t.room}`;
   const au=t.authors.split(/,| and | et /)[0].replace(/\.$/,'')+(t.authors.split(/,| and | et /).length>1?' et al.':'');
   const kc=rank>=0?common(sel,i):[];
-  return`<div class="r" style="color:${a.c}"><i style="background:${a.c}"></i>${rank>=0?'Travail proche n°'+(rank+1):(i===sel?'Étude sélectionnée':a.n)}</div>
+  return`<div class="r" style="color:${a.c}"><i style="background:${a.c}"></i>${rank>=0?'Travail proche n°'+(rank+1):(i===sel?(LOOP?'À découvrir · '+a.n:'Étude sélectionnée'):a.n)}</div>
    <div class="tt">${sentence(short(t))}</div><div class="w">${au}<br>${w}</div>${kc.length?`<div class="kc">En commun : ${kc.join(' · ')}</div>`:''}${lastPT!=='mouse'&&i!==sel?'<div class="go">Toucher pour ouvrir la fiche →</div>':''}`}
 function placeTip(){const el=$('#tip');
   if(tipI<0){if(tipShown>=0){el.classList.remove('on');tipShown=-1}return}
@@ -242,7 +276,7 @@ function placeTip(){const el=$('#tip');
 $('#tip').addEventListener('click',()=>{if(tipI>=0&&tipI!==sel){const i=tipI;tipI=-1;show(i)}});
 function on(i){return axOn[TALKS[i].axis]}
 function enterExplore(){if(VIDEO){tNow=T.clusters[0]+1;return}explore=true;document.body.classList.add('explore');$('#figs').style.opacity=0;setCap(CAPS.length-1);capIdx=-1;$('#cap').style.opacity=0;tNow=99999;playing=false;draw()}
-function loop(ts){if(!last)last=ts;const dt=ts-last;last=ts;if(playing&&!explore){tNow+=dt;if(VIDEO&&tNow>VDUR+500)tNow=0}draw();requestAnimationFrame(loop)}
+function loop(ts){if(!last)last=ts;const dt=ts-last;last=ts;if(playing&&!explore){tNow+=dt;if(VIDEO&&tNow>VDUR+(LOOP?0:500))tNow=LOOP?tNow-VDUR:0}draw();requestAnimationFrame(loop)}
 
 /* ---------- card ---------- */
 function when(t){if(t.type==='poster')return'<b>Poster</b> · session posters<br><span style="color:var(--mute)">Pauses café des 18 et 19 déc.</span>';

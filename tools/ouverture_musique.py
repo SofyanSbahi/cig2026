@@ -1,6 +1,6 @@
 # Musique originale (synthèse numpy) calée sur l'animation « De la roche à la donnée » — 48 s
 import numpy as np, wave
-SR=44100; DUR=48.0; N=int(SR*DUR)
+SR=44100; DUR=54.0; N=int(SR*DUR)
 L=np.zeros(N); R=np.zeros(N)
 rng=np.random.default_rng(2026)
 def f(note):  # 'D3' -> Hz
@@ -51,7 +51,7 @@ def crash(t0,gain=.10):
 # 1) Bourdon de la Terre (0–48 s)
 t=np.arange(N)/SR
 dr=(np.sin(2*np.pi*f('D2')*t)+.5*np.sin(2*np.pi*f('A2')*t)+.3*np.sin(2*np.pi*f('D1')*t))
-de=np.clip(t/6,0,1)*(1-np.clip((t-44.5)/3.5,0,1))*(0.55+0.15*np.sin(2*np.pi*t/9))
+de=np.clip(t/6,0,1)*(1-np.clip((t-50.0)/3.5,0,1))*(0.55+0.15*np.sin(2*np.pi*t/9))
 L+=dr*de*.10; R+=dr*de*.10
 # 2) Dépôt des strates : impacts sourds (une couche toutes les 0,7 s)
 for i in range(9): thud(i*0.7+1.1,gain=.22+.03*i)
@@ -62,7 +62,11 @@ pad(['F2','C3','A3','E4'],17.5,5.5,bright=3.5,gain=.022)
 pad(['C3','G3','D4','E4'],22.5,5.5,bright=4,gain=.024)
 pad(['Bb2','F3','D4','A4'],27.5,5.5,bright=4.5,gain=.024)
 pad(['G2','D3','B3','E4','A4'],32.5,6.0,bright=5,gain=.026,a=0.15)
-pad(['D2','A2','D3','F#3','A3','E4'],38.0,10.0,bright=5,gain=.028,a=1.0,r=4.5)
+pad(['D2','A2','D3','F#3','A3','E4'],38.0,15.5,bright=5,gain=.028,a=1.0,r=5.5)
+# 8) Plan final (logos, 44,5 s) : carillon en ré majeur
+thud(44.5,gain=.28,f0=80,f1=40)
+for k,(dt,nn) in enumerate([(0,'D6'),(.31,'A6'),(.62,'F#6'),(1.1,'D7'),(2.2,'A6')]):
+    bell(f(nn),44.55+dt,gain=.05,pan=(-.35 if k%2 else .35),dec=1.3)
 # 4) Transformation en données : arpège montant (96 BPM, croches)
 BEAT=60/96; E8=BEAT/2
 prog=[(12.5,['D4','F4','A4','C5','E5','A5']),(17.5,['D4','F4','Bb4','D5','F5','A5']),(22.5,['C4','F4','A4','C5','E5','G5']),
@@ -99,7 +103,7 @@ def reverb(sig,seed):
 wl,wr=reverb(L,1),reverb(R,2)
 L2=L*.78+wl*.30; R2=R*.78+wr*.30
 # Fondu de sortie et mastering
-fo=1-np.clip((t-46.0)/2.0,0,1); fi=np.clip(t/0.05,0,1)
+fo=1-np.clip((t-51.5)/2.5,0,1); fi=np.clip(t/0.05,0,1)
 L2*=fo*fi; R2*=fo*fi
 pk=max(np.abs(L2).max(),np.abs(R2).max()); L2=np.tanh(L2/pk*1.3)/np.tanh(1.3)*.89; R2=np.tanh(R2/pk*1.3)/np.tanh(1.3)*.89
 st=np.empty(2*N,dtype=np.int16); st[0::2]=(L2*32767).astype(np.int16); st[1::2]=(R2*32767).astype(np.int16)
