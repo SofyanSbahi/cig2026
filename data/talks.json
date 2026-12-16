@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "c001",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "11:30-11:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "AI-BASED HUMAN DETECTION AND AGENT-BASED TSUNAMI EVACUATION SIMULATION: AN INTEGRATED APPROACH IN SAÏDIA, MOROCCO",
+  "authors": "Salma BOUDIAF, Frédéric LEONE, Bendahhou ZOURARAH, Samira MELLAS, Khalid EL KHALIDI, Mathieu PEROCHE and Noé CARLES",
+  "keywords": [
+   "Groundwater potential mapping",
+   "Machine learning",
+   "Fuzzy logic",
+   "CART and SVM",
+   "Ksob Basin"
+  ]
+ },
+ {
+  "id": "c002",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "11:45-12:00",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "TOWARDS ADAPTIVE FLOOD HAZARD MAPPING USING ARTIFICIAL INTELLIGENCE AND REMOTE SENSING: THE LOUKKOS BASIN, MOROCCO",
+  "authors": "Oumaima DAHASS.",
+  "keywords": [
+   "Flood hazard",
+   "artificial intelligence",
+   "remote sensing",
+   "hydrodynamic modelling",
+   "Loukkos basin"
+  ]
+ },
+ {
+  "id": "c003",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "12:00-12:15",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "ASSESSING COLLAPSE DOLINES SUSCEPTIBILITY MAPPING IN THE MOROCCAN SAHEL-DOUKKALA KARST USING STATISTICAL AND RANDOM FOREST METHODS",
+  "authors": "Mohammed BOUZERDA, Khalid MEHDI, Othmane BOUALLA, Ahmed FADILI, Saliha NAJIB and Youssef SADIK.",
+  "keywords": [
+   "Sahel-Doukkala",
+   "Collapse dolines",
+   "Susceptibility maps",
+   "Statistical methods",
+   "Random Forest"
+  ]
+ },
+ {
+  "id": "c004",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "12:15-12:30",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "KARST COLLAPSE SUSCEPTIBILITY MAPPING USING THE ANALYTIC HIERARCHY PROCESS (AHP): A CASE STUDY OF THE ABDA REGION, MOROCCO",
+  "authors": "Mlaid ACHKOUR, Othmane BOUALLA, Ali AYDDA and Mohammed BOUZERDA.",
+  "keywords": [
+   "Sinkhole collapses",
+   "GIS",
+   "Analytic Hierarchy Process (AHP)",
+   "Abda",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c005",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "11:30-11:45",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "ÉVALUATION COMPARATIVE DE MODÈLES DE DEEP LEARNING POUR L’ANALYSE DE LA SUSCEPTIBILITÉ AUX GLISSEMENTS DE TERRAIN LE LONG DE L’AUTOROUTE A5, AU NORD DU MAROC",
+  "authors": "Amine ABOUAAL, Driss SADKAOUI, Hamza AIT-ICHOU, Brahim BENZOUGAGH, Hanane NAJEM et Mounir AKAZZIM.",
+  "keywords": [
+   "Seismic damage mapping",
+   "Urban morphology",
+   "Momepy",
+   "OpenStreetMap",
+   "Machine learning"
+  ]
+ },
+ {
+  "id": "c006",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "11:45-12:00",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "NEW INSIGHTS FROM ICHNOLOGICAL DATA IN THE SENHAJA BASIN (WESTERN MESETA, MOROCCO): IMPLICATIONS FOR PALAEOENVIRONMENT AND PALEOECOLOGY",
+  "authors": "Amal ZOUICHA, Gabriela CALÁBKOVÁ, Zouheir TARIQ, Hafid SABER, Ahmed ATTARI, Ausonio RONCHI and Roland NÁDASKAY.",
+  "keywords": [
+   "Vertebrate footprints",
+   "Invertebrates",
+   "Senhaja basins",
+   "Intermontane basin",
+   "Paleoenvironment",
+   "Paleoecology"
+  ]
+ },
+ {
+  "id": "c007",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "12:00-12:15",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "MAPPING WATER EROSION HOTSPOTS IN THE OURIKA WATERSHED (HIGH ATLAS OF MARRAKECH) USING THE EPM MODEL AND GEOSPATIAL TECHNOLOGIES",
+  "authors": "Khaoula JAMMAT, Ahmed ALGOUTI, Hafssa NACIRI, Said MOUJANE and Hayat GHACHOUI.",
+  "keywords": [
+   "Water erosion",
+   "EPM",
+   "GIS",
+   "Remote sensing",
+   "Geohazards"
+  ]
+ },
+ {
+  "id": "c008",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "12:15-12:30",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "AEROMAGNETIC CONTRIBUTION TO THE STUDY OF THE KERT BASIN (EASTERN RIF REGION, MOROCCO): STRUCTURAL IMPLICATIONSCASE OF THE CHÂABI AQUIFER",
+  "authors": "Kaoutar BENAISSA, Nordine NOUAYTI and Jamila ABDERBI.",
+  "keywords": [
+   "Aeromagnetism",
+   "Morocco",
+   "lineament",
+   "horizontal gradient",
+   "Euler deconvolution"
+  ]
+ },
+ {
+  "id": "c009",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "16:30-16:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "STRUCTURAL AND HYDROGEOLOGICAL CONTROL ON THE CIRCULATION OF HYDROTHERMAL FLUIDS AND THE EVOLUTION OF THEIR GEOCHEMICAL SIGNATURE: CASE OF THE SOUTH RIFIAN RIDGES HYDROTHERMAL SYSTEM (NORTHERN MOROCCO)",
+  "authors": "Mohamed LAHTANI, El Mehdi JEDDI, Ahmed NTARMOUCHANT, Maria DO ROSÁRIO CARVALHO Salma ZEROUALI MASROR, Telmo M. BENTO DOS SANTOS, Ayman AGHARABI, Nahla NTARMOUCHANT, Brahim MALI, Mustapha ELABOUYI, My Hachem SMAILI and Ouali HOUSSA.",
+  "keywords": [
+   "Thermal springs",
+   "South Rifian Ridges",
+   "Hydrogeochemistry",
+   "Structural control",
+   "Stable isotopes"
+  ]
+ },
+ {
+  "id": "c010",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "16:45-17:00",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "FAULT-CONTROLLED MAGMA ASCENT IN THE NORTHWESTERN MOROCCAN MESETA: IMPLICATIONS FOR CAMP EMPLACEMENT AND MESOZOIC BASIN EVOLUTION",
+  "authors": "Said OU MOUA, Bennacer MOUSSAID, Anas BAIDDER, Anouar TAIBOU, Nawal BOUYA, Muhammad OUABID, Ayoub AABI, Abdellah NAIT-BBA, Mohammad TAADID, Hassan IBOUH and Lahssen BAIDDER.",
+  "keywords": [
+   "Rift faulting",
+   "Magma-feeding zones",
+   "Pull-apart system",
+   "Berrechid and Rommani Khémisset basin",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c011",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:00-17:15",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "A HIGHLY DIVERSE ASSEMBLAGE OF TRACE FOSSILS FROM THE GUETTIOUA FORMATION (MIDDLE-? LATE JURASSIC), M’SEMRIR SYNCLINE, CENTRAL HIGH ATLAS (MOROCCO)",
+  "authors": "Omar AIT HADDOU, Abdelkbir HMINNA, Wahiba BEL HAOUZ, Mohamed AROUCH, Mohammed FERGOUGUI, Hicham ASSAFAR, Abdelouahed LAGNAOUI and Ikram IZAOUI.",
+  "keywords": [
+   "M’semrir",
+   "Guettioua Formation",
+   "Middle–Late Jurassic",
+   "trace fossils",
+   "Central High Atlas"
+  ]
+ },
+ {
+  "id": "c012",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:15-17:30",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "CONTRIBUTION OF LANDSAT 9 MULTISPECTRAL IMAGERY TO MINERAL EXPLORATION IN THE TATA REGION (ANTI-ATLAS, MOROCCO)",
+  "authors": "Mohamed BERAAOUZ, Khalid HAMMA, Abderrahmen CHAHBOUN, Nasser BOUCHIBA, Jijun MENG, Mohammed HSSAISOUNE and Mohammed EL HAFYANI.",
+  "keywords": [
+   "Landsat 9",
+   "hydrothermal alteration",
+   "iron oxides",
+   "remote sensing",
+   "mineral exploration"
+  ]
+ },
+ {
+  "id": "c013",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:30-17:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "SATELLITE-BASED ASSESSMENT OF COASTAL UPWELLING AND PHYTOPLANKTON VARIABILITY OF TIFNIT–DOUIRA, MOROCCO (1997⁠– ⁠2026)",
+  "authors": "Ahmed HARAT, Fatima BOUDARFA and El Mahjoub GALLOULI.",
+  "keywords": [
+   "Coastal upwelling",
+   "Chlorophyll-a",
+   "Remote sensing",
+   "Ekman transport",
+   "Canary Current"
+  ]
+ },
+ {
+  "id": "c014",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "16:30-16:45",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "ASSESSING SHORELINE DYNAMICS AND COASTAL VULNERABILITY UNDER SEA-LEVEL RISE SCENARIOS ALONG THE AZEMMOUR– JORF LASFAR COASTLINE (DOUKKALA COAST), ATLANTIC MOROCCO",
+  "authors": "Hajar OUDIL, Abdenaim MINOUBI, Youssef DALLAHI, Mohammed BOUCHKARA, Khalid EL KHALIDI, Abdilah MIHRAJ and Bendahhou ZOURARAH.",
+  "keywords": [
+   "Shoreline change",
+   "Sea-level rise",
+   "Coastal vulnerability",
+   "sediment dynamics",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c015",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "16:45-17:00",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "MINERALOGICAL AND PARAGENETIC CHARACTERIZATION OF MINERALIZATION IN THE ISSOUGRID AREA",
+  "authors": "Ilhame EL HAKIMI, Ahmed ATTOU, Houda BOUROUDA and Rachid AHMED.",
+  "keywords": [
+   "Issougrid",
+   "Mineralization",
+   "Mineralogy",
+   "Paragenesis",
+   "Copper"
+  ]
+ },
+ {
+  "id": "c016",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:00-17:15",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "COMPARATIVE ANALYSIS OF PRISMA AND EMIT HYPERSPECTRAL DATA FOR MAPPING HYDROTHERMAL ALTERATION IN THE TIZERT REGION (WESTERN ANTI-ATLAS, MOROCCO)",
+  "authors": "Ayoub NAJI, Abdessamad GHAFIRI, El Mehdi BENAMMI, Abdellah OUMMOUCH, Ayoub ET-TOUMI and Saida EL MOUTAKI.",
+  "keywords": [
+   "Hyperspectral remote sensing",
+   "Geomatics",
+   "PRISMA",
+   "Hydrothermal alteration",
+   "Tizert",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c017",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:15-17:30",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "GEOMECHANICAL DEGRADATION OF HOST ROCKS IN COPPER-MINERALIZED SETTINGS OF THE WESTERN ANTI-ATLAS, MOROCCO: THE ROLE OF FRACTURING, ALTERATION, AND FLUID CIRCULATION",
+  "authors": "Imad BEN BRAHIM, El Hafid BOUOUGRI, Khalid RKHA CHAHAM and Said RZIKI.",
+  "keywords": [
+   "Geomechanical degradation",
+   "carbonate formations",
+   "fracturing",
+   "karstification",
+   "RQD",
+   "RMR89",
+   "Western Anti-Atlas"
+  ]
+ },
+ {
+  "id": "c018",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:30-17:45",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "HYDRODYNAMIC MODELING OF SAFI ATLANTIC PORT, MOROCCO: APPLICATION TO COASTAL CIRCULATION AND SUSTAINABLE PORT MANAGEMENT",
+  "authors": "Abdelfatah BENFSSAHI, Khalid EL KHALIDI and Abdilah MIHRAJ.",
+  "keywords": [
+   "Hydrodynamic modeling",
+   "MIKE 21",
+   "Safi Atlantic Port",
+   "Coastal circulation",
+   "Marine geosciences"
+  ]
+ },
+ {
+  "id": "c019",
+  "type": "oral",
+  "day": "2026-12-18",
+  "time": "17:45-18:00",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "FA",
+  "title": "THE QUATERNARY OF THE AGADIR-ESSAOUIRA BASIN, MOROCCO: HISTORY OF RESEARCH AND MAJOR SCIENTIFIC ADVANCES",
+  "authors": "Amina ASBAA and Mohamed ABIOUI.",
+  "keywords": [
+   "Quaternary",
+   "Agadir-Essaouira Basin",
+   "marine terraces",
+   "palaeoshorelines",
+   "chronostratigraphy. References: [1] El-Gharbaoui",
+   "A. et al",
+   "1994. Datation de deux niveaux marins sur la côte du Haut Atlas atlantique à 275 000 ans et à 120 000 ans. Cahiers de Géographie du Québec",
+   "38(104)",
+   "241–247. https://doi.org/10.7202/022449ar [2] Balescu",
+   "S. et al",
+   "2017. Pleistocene high sea level stands in the Agadir area: Review of available chronological data. L'Anthropologie",
+   "121(1-2)",
+   "102-111. https://doi.org/10.1016/j.anthro.2017.03.010 [3] Weisrock",
+   "A.L",
+   "2003. About the dating of Upper-Pleistocene fluvial deposits in the arid zone of Morocco: comparative data of radiocarbon",
+   "optic stimulation luminescence and uranium/thorium methods. Comptes Rendus Géoscience",
+   "335(3)",
+   "277-278.10. https://doi.org/1016/S1631-0713(03)00048-8 [4] Gamez",
+   "P",
+   "Weisrock",
+   "A",
+   "1978. La Grotte de Tiguert : un exemple de spéléogénèse littorale au quaternaire récent dans l'Atlas Atlantique Marocain. Méditerranée",
+   "32(1-2)",
+   "57-69. https://doi.org/10.3406/medit.1978.1770 [5] El-Baghdady",
+   "H. et al",
+   "2016. Quaternary of the Oued Tamri (Western High Atlas",
+   "Morocco): Environmental significance of facies and geodynamic implications of sedimentary sequences. Proceedings of the Geologists' Association",
+   "137(3)",
+   "101185. https://doi.org/10.1016/j.pgeola.2026.101185"
+  ]
+ },
+ {
+  "id": "c020",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "MULTI-SENSOR REMOTE SENSING OF LITHOLOGY, STRUCTURE AND HYDROTHERMAL ALTERATION, WITH FIELD VALIDATION, AT THE MOUZAREF COPPER VEINS (EASTERN ANTI-ATLAS, MOROCCO)",
+  "authors": "Omar BEN YOUSSEF, Ahmed AKHSSAS, Hicham KHEBBI and Mohammed EL KHAYYARY.",
+  "keywords": [
+   "Eastern Anti-Atlas",
+   "vein-hosted copper",
+   "multi-sensor remote sensing",
+   "hydrothermal alteration",
+   "structural control"
+  ]
+ },
+ {
+  "id": "c021",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "EARTHQUAKE DAMAGE MAPPING AND URBAN MORPHOLOGY: INSIGHTS FROM MOMEPY INDICATORS AND MACHINE LEARNING IN KAHRAMANMARAŞ (TÜRKIYE, 6 FEBRUARY 2023 EARTHQUAKE)",
+  "authors": "Wardia BOUTALKHOUKHTE, Ahmed ALGOUTI and Fatiha HADACH",
+  "keywords": [
+   "Seismic damage mapping",
+   "Urban morphology",
+   "Momepy",
+   "OpenStreetMap",
+   "Machine learning"
+  ]
+ },
+ {
+  "id": "c022",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "SPATIO-TEMPORAL ANALYSIS OF URBAN EXPANSION IN LAAYOUNE, MOROCCO, USING REMOTE SENSING AND GEOGRAPHIC INFORMATION SYSTEMS (GIS)",
+  "authors": "Fatou ZRIBINA and Ahmed FEKRI.",
+  "keywords": [
+   "Urban Expansion",
+   "Remote Sensing",
+   "Geographic Information Systems (GIS)",
+   "Land Use/Land Cover Change",
+   "Sustainable Urban Planning"
+  ]
+ },
+ {
+  "id": "c023",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "URBAN PRESSURE IN GREATER TUNIS AND ITS ENVIRONMENTAL IMPACTS",
+  "authors": "Ibtihel ROUISSI.",
+  "keywords": [
+   "Greater Tunis",
+   "Urban pressure",
+   "Urban environment",
+   "Environmental balance",
+   "Sustainable development"
+  ]
+ },
+ {
+  "id": "c024",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "THE KARSTIC DAYA OF IMOUZZER IDA OU TANANE AS A GEOMORPHOSITE: MANIFESTATIONS OF DEGRADATION AND PROSPECTS FOR VALORISATION AND SUSTAINABILITY",
+  "authors": "Hafid AQORRO.",
+  "keywords": [
+   "Geomorphosites",
+   "Iggui el Behar",
+   "environmental management",
+   "sustainability",
+   "valorization"
+  ]
+ },
+ {
+  "id": "c025",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "MULTI-SOURCE GEOSPATIAL DATA INTEGRATION AND SPATIAL MODELING FOR STRUCTURAL LINEAMENT MAPPING: COMBINED ANALYSIS OF SENTINEL-1A SAR, LANDSAT, AND ALOS PALSAR DEM IN THE PALEOZOIC RABAT-TIFLET ZONE (NORTHWESTERN MOROCCAN MESETA)",
+  "authors": "Fatima BOURIH, Ayoub AABI and Sabah BENCHEKROUN.",
+  "keywords": [
+   "Sentinel-1A SAR",
+   "Landsat",
+   "ALOS PALSAR DEM",
+   "Lineament Density Modeling",
+   "Rabat- Tiflet Faults Zone"
+  ]
+ },
+ {
+  "id": "c026",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "INVESTIGATING GROUNDWATER CIRCULATION AND RECHARGE PROCESSES THROUGH δ¹⁸O AND δ²H SIGNATURES IN A SEMI-ARID MOUNTAIN–PIEDMONT SYSTEM",
+  "authors": "Salaheddine AIT AMI SAID, Mohammed ETTAKI and Sihame HAFIDI.",
+  "keywords": [
+   "Stable water isotopes",
+   "Groundwater circulation",
+   "δ¹⁸O",
+   "δ²H",
+   "Recharge processes",
+   "Mountain– piedmont aquifer",
+   "Semi-arid environments"
+  ]
+ },
+ {
+  "id": "c027",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "INVERTEBRATE AND VERTEBRATE TRACE FOSSILS FROM THE FAMENNIAN OF THE TAFILALET BASINS, EASTERN ANTI-ATLAS, MOROCCO: ICHNOLOGICAL AND PALEOENVIRONMENTAL IMPLICATIONS",
+  "authors": "Wahiba BEL HAOUZ, Abdelouahed LAGNAOUI, Christian KLUG and Mehdi MAANAN.",
+  "keywords": [
+   "Eifelian–Famennian",
+   "Eastern Anit-Atlas",
+   "Morocco",
+   "Invertebrate ichnofaunas",
+   "Ichnology"
+  ]
+ },
+ {
+  "id": "c028",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "SUBSURFACE CHARACTERIZATION OF CLAY-RICH SOILS USING ELECTRICAL RESISTIVITY TOMOGRAPHY AND GEOTECHNICAL INVESTIGATIONS IN OUARZAZATE, MOROCCO",
+  "authors": "Hamid ELACHGAR, Othmane BOUALLA, Ahmed FADILI and Youness MOUSSAID.",
+  "keywords": [
+   "Electrical resistivity tomography",
+   "Swelling clays",
+   "Geotechnical investigations",
+   "subsurface characterization",
+   "Ouarzazate"
+  ]
+ },
+ {
+  "id": "c029",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "THE ALLUVIAL DEPOSITS OF OUED TIOUT (MOROCCO): ARCHIVES OF QUATERNARY HYDROCLIMATIC FLUCTUATIONS",
+  "authors": "Hassan EL-BAGHDADY, Mouad BENSSAOU, Othmane BOUALLA and Mohamed ABIOUI.",
+  "keywords": [
+   "Oued Tiout",
+   "Quaternary",
+   "alluvial deposits",
+   "travertine",
+   "palaeocascades",
+   "torrential rainfall events"
+  ]
+ },
+ {
+  "id": "c030",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "ÉVIDENCES MINÉRALISANTES HERCYNIENNES DE L’OUZELLARH ORIENTAL, MAROC : CARTOGRAPHIE ET IDENTIFICATION PAR SIG ET TÉLÉDÉTECTION",
+  "authors": "Latifa ABOULKASIM et Abdelfattah ABOULFARAJ.",
+  "keywords": [
+   "Hydraulic erosion",
+   "Soil erosion susceptibility",
+   "MIF–GIS approach",
+   "Clay mineralogy",
+   "Amizmiz watershed"
+  ]
+ },
+ {
+  "id": "c031",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "ASSESSMENT AND MAPPING OF SOIL SUSCEPTIBILITY TO HYDRAULIC EROSION USING THE MIF–GIS APPROACH: CONTRIBUTION OF CLAY MINERALOGICAL VALIDATION IN THE AMIZMIZ WATERSHED (WESTERN HIGH ATLAS, MOROCCO)",
+  "authors": "Saloua AGLI, Ahmed ALGOUTI, Fatiha HADACH, Farah ABDELOUAHED, Hafssa NACIRI, jaouad AADAJ, Said MOUJANE and Hayat GHACHOUI.",
+  "keywords": [
+   "Hydraulic erosion",
+   "Soil erosion susceptibility",
+   "MIF–GIS approach",
+   "Clay mineralogy",
+   "Amizmiz watershed"
+  ]
+ },
+ {
+  "id": "c032",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "INTEGRATING MULTI-SENSOR REMOTE SENSING AND FIELD VALIDATION FOR STRUCTURAL MAPPING OF THE BOU AZZER INLIER IN ANTI-ATLAS, MOROCCO",
+  "authors": "Yahia LAADIMI, Abdelhalim TABIT, Ahmed ALGOUTI, Ali AYDDA, Mohamed LAKHLILI and Safaa CHARDI.",
+  "keywords": [
+   "Lineaments",
+   "multi-sensor",
+   "confusion matrix"
+  ]
+ },
+ {
+  "id": "c033",
+  "type": "poster",
+  "day": null,
+  "time": null,
+  "room": null,
+  "mode": null,
+  "axis": "FA",
+  "title": "EDUCATIONAL POTENTIAL AND DEGRADATION RISK OF GEOSITES IN AGADIR IDA OU TANANE, MOROCCO",
+  "authors": "Zakaria BOUKFAOUI, Ali AOULAD-SIDI-MHEND and Said CHAKIRI. Deuxième jour : Samedi 19 décembre 2026",
+  "keywords": [
+   "Geoheritage",
+   "geosites",
+   "educational potential",
+   "degradation risk",
+   "Agadir Ida Ou Tanane"
+  ]
+ },
+ {
+  "id": "c034",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:00-11:15",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "GROUNDWATER POTENTIAL MAPPING USING INTEGRATED MACHINE LEARNING AND FUZZY LOGIC: INSIGHTS FROM THE KSOB BASIN, MOROCCO",
+  "authors": "Mohamed IKANBANE, Mustapha IKIRRI, Bouchra DADI, Chaima EL KIHAL, Houssam AYT OUGOUGDAL and Kholoud KAHIME",
+  "keywords": [
+   "Groundwater potential mapping",
+   "Machine learning",
+   "Fuzzy logic",
+   "CART and SVM",
+   "Ksob Basin"
+  ]
+ },
+ {
+  "id": "c035",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:15-11:30",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "MAPPING GROUNDWATER POTENTIAL UNDER ARIDITY: A COMPARATIVE ASSESSMENT OF AHP–GIS AND EXTREME LEARNING MACHINE",
+  "authors": "Hayat GHACHOUI, Abdelhalim TABIT, Ahmed ALGOUTI, Maryam ERRAMI, Saloua AGLI and Said MOUJANE",
+  "keywords": [
+   "Groundwater potential",
+   "Analytic Hierarchy Process",
+   "Extreme Learning Machine",
+   "Drâa Basin",
+   "GIS"
+  ]
+ },
+ {
+  "id": "c036",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:30-11:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "DAILY STREAMFLOW FORECASTING IN THE UPPER DRÂA BASIN USING DEEP LEARNING: COMPARISON OF SEVEN ARCHITECTURES AND ROBUSTNESS TO INITIALIZATION",
+  "authors": "Khalid EN-NAGRE, Mourad AQNOUY, Ayoub OUARKA, Morad CHAHID and Jamal Eddine STITOU EL MESSARI",
+  "keywords": [
+   "deep learning",
+   "LSTM",
+   "streamflow forecasting",
+   "Upper Drâa Basin",
+   "arid climate"
+  ]
+ },
+ {
+  "id": "c037",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:45-12:00",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "MACHINE LEARNING FOR REVERSE OSMOSIS MEMBRANE FOULING PREDICTION: A SYSTEMATIC LITERATURE REVIEW AND STRUCTURED DATABASE ANALYSIS",
+  "authors": "Zakia BENLABSIR, Mohammed BOUKENDIL and Sofyan SBAHI.",
+  "keywords": [
+   "Reverse osmosis",
+   "membrane fouling",
+   "machine learning",
+   "systematic literature review",
+   "structured database analysis",
+   "Random Forest",
+   "fouling classification",
+   "hybrid modeling"
+  ]
+ },
+ {
+  "id": "c038",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:00-12:15",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "MACHINE LEARNING FOR COPPER MINERALIZATION SPATIAL MODELING: A CASE STUDY OF THE OUARZAZATE-TIZGUI AREA (EASTERN ANTI-ATLAS, MOROCCO)",
+  "authors": "Reda TANTOUNI, Ali AYDDA and Mohammed OUCHCHEN.",
+  "keywords": [
+   "Mineral spatial modeling",
+   "Machine Learning",
+   "GIS",
+   "Stream sediment geochemistry",
+   "Anti- Atlas"
+  ]
+ },
+ {
+  "id": "c039",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:15-12:30",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "FROM 1D SOUNDINGS TO 2D IMAGING: ELECTRICAL GEOPHYSICS (VES, ERT) FOR AQUIFER CHARACTERIZATION IN MOROCCO",
+  "authors": "Youness MOUSSAID, Belkacem KABBACHI and Mohamed AIT HADDOU.",
+  "keywords": [
+   "Electrical Geophysics",
+   "VES",
+   "ERT",
+   "Aquifer characterization",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c040",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:30-12:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "IA",
+  "title": "DYNAMIQUE SPATIO-TEMPORELLE DE L'EXPLOITATION DU GYPSE DANS LE COULOIR D'ARGANA (MAROC) : ÉVALUATION GÉOSPATIALE DES IMPACTS GÉOENVIRONNEMENTAUX PAR TÉLÉDÉTECTION ET SIG (2000-2024)",
+  "authors": "Tariq JARMOUNI, Mohamed AIT HADDOU et Belkacem KABBACHI.",
+  "keywords": [
+   "Fri Cave - Fossil bones - Taxonomie -Photogrammétrie 3D - Safi"
+  ]
+ },
+ {
+  "id": "c041",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:00-11:15",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "IA",
+  "title": "MULTITEMPORAL SENTINEL- 2 ANALYSIS FOR MAPPING POTENTIAL HYDROTHERMAL ALTERATION IN THE MOROCCAN MIDDLE ATLAS",
+  "authors": "Hanane AIT HADDOU, Youssef HAHOU, Slimane SASSIOUI and Fatima BOURIH.",
+  "keywords": [
+   "Hydrothermal alteration",
+   "Sentinel-2",
+   "multitemporal analysis",
+   "Google Earth Engine",
+   "Middle Atlas"
+  ]
+ },
+ {
+  "id": "c042",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:15-11:30",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "ASSESSMENT OF GROUNDWATER QUALITY IN THE IRRIGATED PLAIN OF DOUKKALA (MOROCCO)",
+  "authors": "Hasna JAMAA, Abderrahim EL ACHHEB, Khalid IBNO NAMR and Lhoussaine BOUCHAOU.",
+  "keywords": [
+   "Groundwater Quality",
+   "Doukkala plain",
+   "Morocco",
+   "Drought",
+   "GWQI"
+  ]
+ },
+ {
+  "id": "c043",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:30-11:45",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "USE OF GEOGRAPHIC INFORMATION SYSTEMS TO ANALYZE HYDRO-GEOTECHNICAL HAZARDS AND ASSOCIATED RISKS ON THE COASTAL CLIFF OF AL HOCEIMA, NORTHEM MOROCCO",
+  "authors": "Mouhssine OULMAMOUN, Said CHAKIRI, Sliman HITOURI, Allal LABRIKI and Hajar CHEKKOUCH.",
+  "keywords": [
+   "GIS",
+   "Geotechnics",
+   "Hydrology",
+   "Landslides",
+   "Geomorphology",
+   "Al Hoceima"
+  ]
+ },
+ {
+  "id": "c044",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "11:45-12:00",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "FLOOD INVENTORY GENERATION IN THE AKKA SUB-WATERSHED (SW OF MOROCCO) USING SENTINEL-1 SAR DATA",
+  "authors": "Khawla RAMOUCH, Ali AYDDA, Ahmed ALGOUTI and Mohamed OURAA.",
+  "keywords": [
+   "Flood inventory",
+   "Sentinel-1 SAR",
+   "backscatter change detection",
+   "slope threshold",
+   "Akka subwatershed"
+  ]
+ },
+ {
+  "id": "c045",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:00-12:15",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "GEOPHYSICAL CHARACTERIZATION OF THE TAMAZERT (TAMAZEGHT) ALKALINE CARBONATITE COMPLEX (HIGH ATLAS, MOROCCO)",
+  "authors": "Mohamed AZMI, Mustapha BOUJAMAOUI, Oualid EL AMRAOUI, Carla BRAITENBERG, Gerardo MAURIZIO, Nasrrddine YOUBI, Hassan IBOUH, Ibtissam REZOUKI and Moulay AHMED BOUMEHDI.",
+  "keywords": [
+   "Tamazert",
+   "Airborne Magnetic",
+   "Gamma-Ray Spectrometric",
+   "High Atlas",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c046",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:15-12:30",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "MULTISCALE EVALUATION OF GRIDDED PRECIPITATION AND TEMPERATURE IN THE HIGH ATLAS (MOROCCO)",
+  "authors": "Omar ZEMRANI, Mohamed ELMEHDI SAIDI, Sara BOUGHDADI, Mariame RACHDANE, El Mahdi EL KHALKI, Sergiy LYUBCHYK and Hassan IBOUH.",
+  "keywords": [
+   "Gridded climate products",
+   "Precipitation",
+   "Temperature",
+   "High Atlas",
+   "Validation"
+  ]
+ },
+ {
+  "id": "c047",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:30-12:45",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "AEROMAGNETIC INTERPRETATION OF THE STRUCTURAL FRAMEWORK OF THE PRECAMBRIAN BASEMENT IN THE AFOUZAR REGION, WESTERN ANTIATLAS, MOROCCO",
+  "authors": "Houda BOUROUDA, Ahmed ATTOU, Lahsen ACHKOUCH, Younesse EL CHEIKH, Mohammad TAADID, Ilhame EL HAKIMI and Ahmed RACHID.",
+  "keywords": [
+   "Aeromagnetic data",
+   "Tilt Angle",
+   "magnetic lineaments",
+   "Afouzar",
+   "Anti-Atlas"
+  ]
+ },
+ {
+  "id": "c048",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "12:45-13:00",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "HYDROLOGICAL DYNAMICS AND CLIMATE VARIABILITY IN A SEMI-ARID KARST SYSTEM: INSIGHTS FROM THE CHIKER POLJE, SOUTHWESTERN TAZA, MOROCCO",
+  "authors": "Safae El HATMI, Jamal NAOURA and Mahmoud ZEMZAMI.",
+  "keywords": [
+   "Karst aquifer",
+   "Hydrological dynamics",
+   "Climate variability",
+   "Hydrograph recession",
+   "Chiker Polje"
+  ]
+ },
+ {
+  "id": "c049",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "13:00-13:15",
+  "room": "Salle 131",
+  "mode": "online",
+  "axis": "FA",
+  "title": "A MULTICRITERIA APPROACH TO EVALUATING GEOSITE DEGRADATION RISK IN SEMI-ARID LANDSCAPES: INSIGHTS FROM ERRACHIDIA, SOUTHEASTERN MOROCCO",
+  "authors": "Abdelouahed SOLTANI, Bouchra BOUGARIANE, Mourad AQNOUY, Hicham SI MHAMDI and Amar ALALI.",
+  "keywords": [
+   "Geoheritage",
+   "Geosite degradation",
+   "Risk assessment",
+   "Multicriteria analysis",
+   "Natural and anthropogenic pressures",
+   "Geoconservation",
+   "Semi-arid environments",
+   "Errachidia",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c050",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "16:30-16:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "TRACES FOSSILES D’INVERTÉBRÉES DU JURASSIQUE MOYEN DANS LE DISTRICT D’IMILCHIL, HAUT ATLAS CENTRAL, MAROC : IMPLICATIONS PALÉOENVIRONNEMENTALES",
+  "authors": "Hicham ASSAFAR, Omar AIT HADDOU, Abdelkbir HMINNA, Mohammed FERGOUGUI, Tariq ZOUHEIR, Abdelouahed LAGNAOUI et Hafid SABER",
+  "keywords": [
+   "Thermal springs",
+   "South Rifian Ridges",
+   "Hydrogeochemistry",
+   "Structural control",
+   "Stable isotopes"
+  ]
+ },
+ {
+  "id": "c051",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "16:45-17:00",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "CONTRIBUTION OF REMOTE SENSING FROM SPACE AND GEOPHYSICAL PROSPECTING TO THE STUDY OF THE OULED BOU SBAA BASIN (CHICHAOUA, MOROCCO): STRUCTURAL CHARACTERIZATION AND HYDROGEOLOGICAL IMPLICATIONS",
+  "authors": "Ali EL HAMOUI, Majid EL BAROUDI, Hassan IBOUH, Mohammed JAFFAL and Najib EL GOUMI.",
+  "keywords": [
+   "Remote Sensing",
+   "Transient Electromagnetic Method",
+   "Groundwater",
+   "Structural lineaments",
+   "Ouled Bou Sbaa Basin Morocco"
+  ]
+ },
+ {
+  "id": "c052",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:00-17:15",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "INTEGRATED ASTER AND LANDSAT 8 OLI MULTISPECTRAL DATA FOR LITHOLOGICAL MAPPING OF THE IFNI INLIER (WESTERN ANTIATLAS, MOROCCO)",
+  "authors": "Abdelhaq HABIBI, Ali AYDDA and Khawla RAMOUCH.",
+  "keywords": [
+   "Lithological mapping",
+   "ASTER",
+   "Landsat 8 OLI",
+   "Maximum likelihood",
+   "Support vector machine",
+   "Ifni inlier"
+  ]
+ },
+ {
+  "id": "c053",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:15-17:30",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "LITHOSTRATIGRAPHIC AND SEDIMENTOLOGICAL FRAMEWORK OF THE PERMIAN–TRIASSIC NON-MARINE RED BEDS OF THE SOUTHERN FLANK OF THE CENTRAL HIGH ATLAS (AIT TAMLIL, MOROCCO)",
+  "authors": "Mohamed MEDIANI, Abdelkbir HMINNA, Hicham ASSAFAR, Mohammed FERGOUGUI, Abdelilah FEKKAK, Omar AIT HADDOU, Abdelhak JIDA, Abdelkrim AFENZAR and Tariq ZOUHEIR.",
+  "keywords": [
+   "Permian",
+   "Triassic",
+   "Central High Atlas",
+   "Lithostratigraphy",
+   "Continental rifting",
+   "CAMP basalts"
+  ]
+ },
+ {
+  "id": "c054",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:30-17:45",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "MINERALOGY, PARAGENESIS, AND GEOCHEMICAL EVOLUTION OF THE HYDROTHERMAL STRATIFORM MN MINERALIZATION AT THE TIZI-N-ISDID DEPOSIT, MOROCCO",
+  "authors": "Imad AFLLA, Said ILMEN, Mustapha SOUHASSOU, Augustin DEKONINCKD, Ismail BOUSKRI, Zoubair EL OUAD, Marieme JABBOUR, Moha IKENNE, Mohamed ZOUHAIR, Lhou MAACHA, Shuraik KADER and Brahim BENZOUGAGH.",
+  "keywords": [
+   "Hydrothermal deposit",
+   "Mn mineralisation",
+   "Tizi-n-Isdid deposit"
+  ]
+ },
+ {
+  "id": "c055",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:45-18:00",
+  "room": "Amphi 1",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "ICHNOLOGIE ET SEDIMENTOLOGIE DE LA FORMATION DE TILOUGGUIT (BAJOCIEN SUPERIEUR–BATHONIEN INFERIEUR) A MSEMRIR, HAUT ATLAS CENTRAL, MAROC : RESULTATS PRELIMINAIRES",
+  "authors": "Mohamed AROUCH, Omar AIT HADDOU Abdelkbir HMINNA, Abdelouahed LAGNAOUI, Tariq ZOUHEIR et Hicham ASSAFAR.",
+  "keywords": [
+   "Hyperspectral remote sensing",
+   "Geomatics",
+   "PRISMA",
+   "Hydrothermal alteration",
+   "Tizert",
+   "Morocco"
+  ]
+ },
+ {
+  "id": "c056",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "16:30-16:45",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "LITHOSTRATIGRAPHIC AND PALEOENVIRONNEMENTAL EVOLUTION OF THE TRIASSIC NON-MARINE RED BEDS OF THE AMEZRI (TOUNDOUTE, CENTRAL HIGH ATLAS, MOROCCO): PRELIMINARY RESULTS",
+  "authors": "Abdelhak JIDA, Abdelkbir HMINNA, Hicham ASSAFAR, Mohammed FERGOUGUI, Abdelilah FEKKAK, Tariq ZOUHEIR, Omar AIT HADDOU, Mohamed MEDIANI and Abdelkrim AFENZAR.",
+  "keywords": [
+   "Triassic",
+   "Central High Atlas",
+   "Amezri",
+   "lithostratigraphy",
+   "fluvial sedimentation",
+   "palaeoenvironmental evolution"
+  ]
+ },
+ {
+  "id": "c057",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "16:45-17:00",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "CONTRIBUTION OF REMOTE SENSING TO THE CHARACTERIZATION OF POLYMETALLIC MINERALIZATION IN THE NORTHEASTERN SAGHRO MASSIF (EASTERN ANTI-ATLAS, MOROCCO)",
+  "authors": "Rachid BOUH and Rachid ZAHOUR.",
+  "keywords": [
+   "Structural control",
+   "Remote sensing",
+   "Lineaments",
+   "Hydrothermal alteration",
+   "Saghro - Eastern Anti-Atlas"
+  ]
+ },
+ {
+  "id": "c058",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:00-17:15",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "TAXONOMIC AND PHOTOGRAMMETRIC STUDY OF FOSSIL VERTEBRATES OF QUATERNARY MAMMALS: CASE OF THE FRI CAVE IN THE SAFI REGION, WESTERN MESETA, MOROCCO",
+  "authors": "Youssef BEN DAOUD, Othmane BOUALLA and Belkacem KABBACHI.",
+  "keywords": [
+   "Fri Cave - Fossil bones - Taxonomie -Photogrammétrie 3D - Safi"
+  ]
+ },
+ {
+  "id": "c059",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:15-17:30",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "CONTRIBUTION À L’ÉTUDE GÉOLOGIQUE ET STRUCTURALE DE LA PROSPECTION CUPRIFÈRE DE JBEL LAASSEL OUEST (BOUTONNIÈRE DE BOU-AZZER EL GRAARA, ANTI-ATLAS CENTRAL, MAROC)",
+  "authors": "Mohamed OULHAJ, Amal EL ARBAOUI, Samira ADIL, Hassan ADMOU, El Mostafa MOUGUINA, Safouane ADMOU, Abdelhak KARFAL et Lhou MAACHA.",
+  "keywords": [
+   "Quaternary",
+   "Agadir-Essaouira Basin",
+   "marine terraces",
+   "palaeoshorelines",
+   "chronostratigraphy. References: [1] El-Gharbaoui",
+   "A. et al",
+   "1994. Datation de deux niveaux marins sur la côte du Haut Atlas atlantique à 275 000 ans et à 120 000 ans. Cahiers de Géographie du Québec",
+   "38(104)",
+   "241–247. https://doi.org/10.7202/022449ar [2] Balescu",
+   "S. et al",
+   "2017. Pleistocene high sea level stands in the Agadir area: Review of available chronological data. L'Anthropologie",
+   "121(1-2)",
+   "102-111. https://doi.org/10.1016/j.anthro.2017.03.010 [3] Weisrock",
+   "A.L",
+   "2003. About the dating of Upper-Pleistocene fluvial deposits in the arid zone of Morocco: comparative data of radiocarbon",
+   "optic stimulation luminescence and uranium/thorium methods. Comptes Rendus Géoscience",
+   "335(3)",
+   "277-278.10. https://doi.org/1016/S1631-0713(03)00048-8 [4] Gamez",
+   "P",
+   "Weisrock",
+   "A",
+   "1978. La Grotte de Tiguert : un exemple de spéléogénèse littorale au quaternaire récent dans l'Atlas Atlantique Marocain. Méditerranée",
+   "32(1-2)",
+   "57-69. https://doi.org/10.3406/medit.1978.1770 [5] El-Baghdady",
+   "H. et al",
+   "2016. Quaternary of the Oued Tamri (Western High Atlas",
+   "Morocco): Environmental significance of facies and geodynamic implications of sedimentary sequences. Proceedings of the Geologists' Association",
+   "137(3)",
+   "101185. https://doi.org/10.1016/j.pgeola.2026.101185"
+  ]
+ },
+ {
+  "id": "c060",
+  "type": "oral",
+  "day": "2026-12-19",
+  "time": "17:30-17:45",
+  "room": "Salle 131",
+  "mode": "In-Person",
+  "axis": "EM",
+  "title": "ÉTUDE DE L'INSTABILITÉ DES TERRAINS ROCHEUX DANS LES EXCAVATIONS SOUTERRAINES DE LAMINE DE BOU-AZZER: APPROCHE GÉOLOGIQUE ET GÉOTECHNIQUE",
+  "authors": "Khadija BEN HADDAD, Abderrahmane WANAIM et Anas DRIOUCH.",
+  "keywords": [
+   "Instabilité des terrains rocheux",
+   "Excavations souterraines",
+   "Bou-Azzer",
+   "Géotechnique"
+  ]
+ }
+]
